@@ -1,7 +1,115 @@
 {
- "checkedAt": "2026-11-29T07:06:15+09:00",
+ "checkedAt": "2026-11-29T20:47:28+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/younganimal/b7095b9a09c9f",
+   "title": "放課後のアイドルには秘密がある",
+   "site": "ヤングアニマルWeb",
+   "thumbFile": "data/thumbs/148610.jpg",
+   "publisherUrl": "https://younganimal.com/series/b7095b9a09c9f",
+   "comicNo": 148610,
+   "history": [
+    {
+     "date": "2026-11-29",
+     "label": "第96話 黒宮さんと名前と読み方",
+     "title": "第96話 黒宮さんと名前と読み方",
+     "url": "https://younganimal.com/episodes/fcea6f99129d7"
+    },
+    {
+     "date": "2026-11-17",
+     "label": "第95話 昼野くんの告白",
+     "title": "第95話 昼野くんの告白",
+     "url": "https://younganimal.com/episodes/7bfd07af57eb5"
+    },
+    {
+     "date": "2026-11-01",
+     "label": "第94話 昼野くんと保健室の先生",
+     "title": "第94話 昼野くんと保健室の先生",
+     "url": "https://younganimal.com/episodes/3e256aabf8e6b"
+    },
+    {
+     "date": "2026-10-18",
+     "label": "第93話 鈴木まおの怒り",
+     "title": "第93話 鈴木まおの怒り",
+     "url": "https://younganimal.com/episodes/86fa20dc3e6e8"
+    },
+    {
+     "date": "2026-10-04",
+     "label": "第92話 黒宮さんの嫉妬",
+     "title": "第92話 黒宮さんの嫉妬",
+     "url": "https://younganimal.com/episodes/dc2600adf2aa4"
+    },
+    {
+     "date": "2026-09-20",
+     "label": "第91話 茂川さんの画策",
+     "title": "第91話 茂川さんの画策",
+     "url": "https://younganimal.com/episodes/f95ed4cfe5b3d"
+    },
+    {
+     "date": "2026-09-06",
+     "label": "第90話 黒宮さんの直感",
+     "title": "第90話 黒宮さんの直感",
+     "url": "https://younganimal.com/episodes/9ec8b316985d2"
+    },
+    {
+     "date": "2026-08-23",
+     "label": "第89話 昼野くんと茂川さん",
+     "title": "第89話 昼野くんと茂川さん",
+     "url": "https://younganimal.com/episodes/19249a92e606c"
+    },
+    {
+     "date": "2026-08-09",
+     "label": "第88話 あかりちゃんの青春",
+     "title": "第88話 あかりちゃんの青春",
+     "url": "https://younganimal.com/episodes/c632de4087ce4"
+    },
+    {
+     "date": "2026-07-28",
+     "label": "第87話 黒宮さんたちの新しい一年",
+     "title": "第87話 黒宮さんたちの新しい一年",
+     "url": "https://younganimal.com/episodes/64f8cc587c3c9"
+    },
+    {
+     "date": "2026-07-14",
+     "label": "第86話 日和ちゃんのママ",
+     "title": "第86話 日和ちゃんのママ",
+     "url": "https://younganimal.com/episodes/d96595a1294a1"
+    },
+    {
+     "date": "2026-06-30",
+     "label": "第85話 黒宮さんとバレンタインデー②",
+     "title": "第85話 黒宮さんとバレンタインデー②",
+     "url": "https://younganimal.com/episodes/73f81f4533ae0"
+    },
+    {
+     "date": "2026-06-16",
+     "label": "第84話 黒宮さんとバレンタインデー",
+     "title": "第84話 黒宮さんとバレンタインデー",
+     "url": "https://younganimal.com/episodes/58f9e2143a7fd"
+    },
+    {
+     "date": "2026-06-01",
+     "label": "第83話 黒宮さんと鈴木まお",
+     "title": "第83話 黒宮さんと鈴木まお",
+     "url": "https://younganimal.com/episodes/821d6d73cd5e3"
+    },
+    {
+     "date": "2026-05-17",
+     "label": "第82話 昼野くんの服",
+     "title": "第82話 昼野くんの服",
+     "url": "https://younganimal.com/episodes/7025e496c73a6"
+    }
+   ],
+   "latest": {
+    "date": "2026-11-29",
+    "label": "第96話 黒宮さんと名前と読み方",
+    "title": "第96話 黒宮さんと名前と読み方",
+    "url": "https://younganimal.com/episodes/fcea6f99129d7"
+   },
+   "paidHashes": null,
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/shonenjump-plus/16457717013869519536",
    "title": "ふつうの軽音部",
@@ -335,7 +443,7 @@
    "comicNo": 218523,
    "history": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-28",
      "label": "【漫画】グラスハート 第10回 「かっこいいよ、売れるよそれ」天才たちが少し音を変えただけで、曲が別物に…女子高生ドラマーが触れたプロの世界",
      "title": "【漫画】グラスハート 第10回 「かっこいいよ、売れるよそれ」天才たちが少し音を変えただけで、曲が別物に…女子高生ドラマーが触れたプロの世界",
      "url": "https://news.mynavi.jp/article/glassheart-10/"
@@ -390,7 +498,7 @@
     }
    ],
    "latest": {
-    "date": "2026-11-29",
+    "date": "2026-11-28",
     "label": "【漫画】グラスハート 第10回 「かっこいいよ、売れるよそれ」天才たちが少し音を変えただけで、曲が別物に…女子高生ドラマーが触れたプロの世界",
     "title": "【漫画】グラスハート 第10回 「かっこいいよ、売れるよそれ」天才たちが少し音を変えただけで、曲が別物に…女子高生ドラマーが触れたプロの世界",
     "url": "https://news.mynavi.jp/article/glassheart-10/"
@@ -407,7 +515,7 @@
    "comicNo": 104565,
    "history": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-28",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/2551460909859040083"
@@ -499,7 +607,7 @@
     }
    ],
    "latest": {
-    "date": "2026-11-29",
+    "date": "2026-11-28",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/2551460909859040083"
@@ -516,7 +624,7 @@
    "comicNo": 191756,
    "history": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-28",
      "label": "第15話-2",
      "title": "第15話-2",
      "url": "https://comic-walker.com/detail/KC_006739_S/episodes/KC_0067390001900021_E?episodeType=latest"
@@ -609,7 +717,7 @@
     }
    ],
    "latest": {
-    "date": "2026-11-29",
+    "date": "2026-11-28",
     "label": "第15話-2",
     "title": "第15話-2",
     "url": "https://comic-walker.com/detail/KC_006739_S/episodes/KC_0067390001900021_E?episodeType=latest"
@@ -626,7 +734,7 @@
    "comicNo": 209635,
    "history": [
     {
-     "date": "2026-11-29",
+     "date": "2026-11-28",
      "label": "第26話 筋肉の悪魔 夜守八千留",
      "title": "第26話 筋肉の悪魔 夜守八千留",
      "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/87861fbad0bc80588fc57e520baa70fb"
@@ -718,7 +826,7 @@
     }
    ],
    "latest": {
-    "date": "2026-11-29",
+    "date": "2026-11-28",
     "label": "第26話 筋肉の悪魔 夜守八千留",
     "title": "第26話 筋肉の悪魔 夜守八千留",
     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/87861fbad0bc80588fc57e520baa70fb"
@@ -14780,114 +14888,6 @@
     "label": "2026/11/17 更新",
     "title": "2026/11/17 更新",
     "url": "https://manga.nicovideo.jp/comic/46452/new"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/younganimal/b7095b9a09c9f",
-   "title": "放課後のアイドルには秘密がある",
-   "site": "ヤングアニマルWeb",
-   "thumbFile": "data/thumbs/148610.jpg",
-   "publisherUrl": "https://younganimal.com/series/b7095b9a09c9f",
-   "comicNo": 148610,
-   "history": [
-    {
-     "date": "2026-11-17",
-     "label": "第95話 昼野くんの告白",
-     "title": "第95話 昼野くんの告白",
-     "url": "https://younganimal.com/episodes/7bfd07af57eb5"
-    },
-    {
-     "date": "2026-11-01",
-     "label": "第94話 昼野くんと保健室の先生",
-     "title": "第94話 昼野くんと保健室の先生",
-     "url": "https://younganimal.com/episodes/3e256aabf8e6b"
-    },
-    {
-     "date": "2026-10-18",
-     "label": "第93話 鈴木まおの怒り",
-     "title": "第93話 鈴木まおの怒り",
-     "url": "https://younganimal.com/episodes/86fa20dc3e6e8"
-    },
-    {
-     "date": "2026-10-04",
-     "label": "第92話 黒宮さんの嫉妬",
-     "title": "第92話 黒宮さんの嫉妬",
-     "url": "https://younganimal.com/episodes/dc2600adf2aa4"
-    },
-    {
-     "date": "2026-09-20",
-     "label": "第91話 茂川さんの画策",
-     "title": "第91話 茂川さんの画策",
-     "url": "https://younganimal.com/episodes/f95ed4cfe5b3d"
-    },
-    {
-     "date": "2026-09-06",
-     "label": "第90話 黒宮さんの直感",
-     "title": "第90話 黒宮さんの直感",
-     "url": "https://younganimal.com/episodes/9ec8b316985d2"
-    },
-    {
-     "date": "2026-08-23",
-     "label": "第89話 昼野くんと茂川さん",
-     "title": "第89話 昼野くんと茂川さん",
-     "url": "https://younganimal.com/episodes/19249a92e606c"
-    },
-    {
-     "date": "2026-08-09",
-     "label": "第88話 あかりちゃんの青春",
-     "title": "第88話 あかりちゃんの青春",
-     "url": "https://younganimal.com/episodes/c632de4087ce4"
-    },
-    {
-     "date": "2026-07-28",
-     "label": "第87話 黒宮さんたちの新しい一年",
-     "title": "第87話 黒宮さんたちの新しい一年",
-     "url": "https://younganimal.com/episodes/64f8cc587c3c9"
-    },
-    {
-     "date": "2026-07-14",
-     "label": "第86話 日和ちゃんのママ",
-     "title": "第86話 日和ちゃんのママ",
-     "url": "https://younganimal.com/episodes/d96595a1294a1"
-    },
-    {
-     "date": "2026-06-30",
-     "label": "第85話 黒宮さんとバレンタインデー②",
-     "title": "第85話 黒宮さんとバレンタインデー②",
-     "url": "https://younganimal.com/episodes/73f81f4533ae0"
-    },
-    {
-     "date": "2026-06-16",
-     "label": "第84話 黒宮さんとバレンタインデー",
-     "title": "第84話 黒宮さんとバレンタインデー",
-     "url": "https://younganimal.com/episodes/58f9e2143a7fd"
-    },
-    {
-     "date": "2026-06-01",
-     "label": "第83話 黒宮さんと鈴木まお",
-     "title": "第83話 黒宮さんと鈴木まお",
-     "url": "https://younganimal.com/episodes/821d6d73cd5e3"
-    },
-    {
-     "date": "2026-05-17",
-     "label": "第82話 昼野くんの服",
-     "title": "第82話 昼野くんの服",
-     "url": "https://younganimal.com/episodes/7025e496c73a6"
-    },
-    {
-     "date": "2026-05-04",
-     "label": "第81話 黒宮さんと第三言語②",
-     "title": "第81話 黒宮さんと第三言語②",
-     "url": "https://younganimal.com/episodes/0b5ffe559a482"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-17",
-    "label": "第95話 昼野くんの告白",
-    "title": "第95話 昼野くんの告白",
-    "url": "https://younganimal.com/episodes/7bfd07af57eb5"
    },
    "paidHashes": null,
    "error": null
