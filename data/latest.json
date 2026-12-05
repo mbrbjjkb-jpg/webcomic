@@ -1,7 +1,441 @@
 {
- "checkedAt": "2026-12-05T02:52:53+09:00",
+ "checkedAt": "2026-12-05T11:51:24+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/seiga/67976",
+   "title": "男子高校生だけどギャルにTSしました",
+   "site": "ニコニコ漫画",
+   "thumbFile": "data/thumbs/166246.jpg",
+   "publisherUrl": "https://manga.nicovideo.jp/comic/67976",
+   "comicNo": 166246,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "2026/12/05 更新",
+     "title": "2026/12/05 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "2026/11/21 更新",
+     "title": "2026/11/21 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "2026/11/07 更新",
+     "title": "2026/11/07 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "2026/10/24 更新",
+     "title": "2026/10/24 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-10-10",
+     "label": "2026/10/10 更新",
+     "title": "2026/10/10 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-10-06",
+     "label": "2026/10/06 更新",
+     "title": "2026/10/06 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-10-03",
+     "label": "2026/10/03 更新",
+     "title": "2026/10/03 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-09-19",
+     "label": "2026/09/19 更新",
+     "title": "2026/09/19 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-08-22",
+     "label": "2026/08/22 更新",
+     "title": "2026/08/22 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-08-08",
+     "label": "2026/08/08 更新",
+     "title": "2026/08/08 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-07-18",
+     "label": "2026/07/18 更新",
+     "title": "2026/07/18 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-07-04",
+     "label": "2026/07/04 更新",
+     "title": "2026/07/04 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-06-20",
+     "label": "2026/06/20 更新",
+     "title": "2026/06/20 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-06-06",
+     "label": "2026/06/06 更新",
+     "title": "2026/06/06 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    },
+    {
+     "date": "2026-05-23",
+     "label": "2026/05/23 更新",
+     "title": "2026/05/23 更新",
+     "url": "https://manga.nicovideo.jp/comic/67976/new"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "2026/12/05 更新",
+    "title": "2026/12/05 更新",
+    "url": "https://manga.nicovideo.jp/comic/67976/new"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/yanmaga/MADE_IN_YAMATO",
+   "title": "MADE IN YAMATO",
+   "site": "ヤンマガWeb",
+   "thumbFile": "data/thumbs/209635.jpg",
+   "publisherUrl": "https://yanmaga.jp/comics/MADE_IN_YAMATO",
+   "comicNo": 209635,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "第27話 信濃川大和VS.夜守八千留",
+     "title": "第27話 信濃川大和VS.夜守八千留",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/46c7e87426f03bd8a5e43047627b2244"
+    },
+    {
+     "date": "2026-11-28",
+     "label": "第26話 筋肉の悪魔 夜守八千留",
+     "title": "第26話 筋肉の悪魔 夜守八千留",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/87861fbad0bc80588fc57e520baa70fb"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "第25話 キレ喰いの恐怖",
+     "title": "第25話 キレ喰いの恐怖",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/693915a992fae04a314f63840b9ddc06"
+    },
+    {
+     "date": "2026-11-14",
+     "label": "第24話 禁断症状を乗り越えろ",
+     "title": "第24話 禁断症状を乗り越えろ",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/910c2be2a8e6ad89512738b59f17595b"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "第23話 山は脂肪を落とす突起である",
+     "title": "第23話 山は脂肪を落とす突起である",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/68962d53b487a5ca8f8c9a1995c9bea9"
+    },
+    {
+     "date": "2026-10-31",
+     "label": "第22話 大和VS.健康診断",
+     "title": "第22話 大和VS.健康診断",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/13be539a19ad22b0d96648690e69fcdd"
+    },
+    {
+     "date": "2026-10-17",
+     "label": "第21話 激突!関東女子フィジーク後編",
+     "title": "第21話 激突!関東女子フィジーク後編",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/a78eaef6b2eff16b9c382b9b7741f42d"
+    },
+    {
+     "date": "2026-10-10",
+     "label": "第20話 激突!関東女子フィジーク前編",
+     "title": "第20話 激突!関東女子フィジーク前編",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/22c25afc395a530069b7ab85d5e181a0"
+    },
+    {
+     "date": "2026-10-03",
+     "label": "第19話 密着! 減量末期",
+     "title": "第19話 密着! 減量末期",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/de88e2b47c813b6b230fa004e2e34520"
+    },
+    {
+     "date": "2026-09-26",
+     "label": "第18話 宗教弾圧!?",
+     "title": "第18話 宗教弾圧!?",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/21be124c150d23c094522ff9acf4111b"
+    },
+    {
+     "date": "2026-09-19",
+     "label": "第17話 筋肉センサーを信じろ",
+     "title": "第17話 筋肉センサーを信じろ",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/4e4ce800ab8201a77ce51f5b2ca6c960"
+    },
+    {
+     "date": "2026-09-12",
+     "label": "第16話 バズる筋肉",
+     "title": "第16話 バズる筋肉",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/c32392985c2d4f865615c1dba73779d3"
+    },
+    {
+     "date": "2026-09-05",
+     "label": "単行本宣伝話",
+     "title": "単行本宣伝話",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/ea0bb408644127221dbb90d9cb7f656e",
+     "extra": true
+    },
+    {
+     "date": "2026-09-05",
+     "label": "第15話 重りの流儀",
+     "title": "第15話 重りの流儀",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/fd40ef7ac3e294ed0802c81ddd6d79ab"
+    },
+    {
+     "date": "2026-08-29",
+     "label": "第14話 筋肉の女神、白寺まりあ",
+     "title": "第14話 筋肉の女神、白寺まりあ",
+     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/ca64e55ab76f9f9c924d8a663adc4ebf"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "第27話 信濃川大和VS.夜守八千留",
+    "title": "第27話 信濃川大和VS.夜守八千留",
+    "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/46c7e87426f03bd8a5e43047627b2244"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/mangabox/78226",
+   "title": "俺んちに来た女騎士と田舎暮らしすることになった件",
+   "site": "マンガボックス",
+   "thumbFile": "data/thumbs/77767.jpg",
+   "publisherUrl": "https://www.mangabox.me/reader/78226/",
+   "comicNo": 77767,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "第186話",
+     "title": "第186話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/226755/"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "第185話",
+     "title": "第185話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/225638/"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "第184話",
+     "title": "第184話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/224612/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第1話",
+     "title": "第1話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31374/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第2話",
+     "title": "第2話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31375/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第3話",
+     "title": "第3話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31376/"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "第183話",
+     "title": "第183話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/223154/"
+    },
+    {
+     "date": "2026-09-26",
+     "label": "第182話",
+     "title": "第182話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/220997/"
+    },
+    {
+     "date": "2026-09-12",
+     "label": "第181話",
+     "title": "第181話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/219010/"
+    },
+    {
+     "date": "2026-08-15",
+     "label": "第180話",
+     "title": "第180話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/216349/"
+    },
+    {
+     "date": "2026-08-01",
+     "label": "第179話",
+     "title": "第179話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/215336/"
+    },
+    {
+     "date": "2026-07-18",
+     "label": "第178話",
+     "title": "第178話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/214647/"
+    },
+    {
+     "date": "2026-07-04",
+     "label": "第177話",
+     "title": "第177話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/213274/"
+    },
+    {
+     "date": "2026-06-20",
+     "label": "第176話",
+     "title": "第176話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/212151/"
+    },
+    {
+     "date": "2026-06-06",
+     "label": "第175話",
+     "title": "第175話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/210687/"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "第186話",
+    "title": "第186話",
+    "url": "https://www.mangabox.me/reader/78226/episodes/226755/"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/yanmaga/E88196E381AAE3828BE4B999E5A5B3",
+   "title": "聖なる乙女と秘めごとを",
+   "site": "ヤンマガWeb",
+   "thumbFile": "data/thumbs/172524.jpg",
+   "publisherUrl": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92",
+   "comicNo": 172524,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "第122話 乙女の奥へ繋げたら",
+     "title": "第122話 乙女の奥へ繋げたら",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/a1f9c143a638418b305a7e0c2a70c063"
+    },
+    {
+     "date": "2026-11-28",
+     "label": "第121話 地下に眠りし湿った筒を",
+     "title": "第121話 地下に眠りし湿った筒を",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/c27d4b7b7fc52d5660ae0b427e428ae4"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "第120話 年の瀬の乙女たち",
+     "title": "第120話 年の瀬の乙女たち",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/21fcaae54f534192d30a846e3439c6c8"
+    },
+    {
+     "date": "2026-11-14",
+     "label": "100万部突破記念宣伝マンガ",
+     "title": "100万部突破記念宣伝マンガ",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/add68a7289f78278efc2831c97c38f6f",
+     "extra": true
+    },
+    {
+     "date": "2026-11-14",
+     "label": "第119話 神より恵みを賜れば",
+     "title": "第119話 神より恵みを賜れば",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/3b7e55092a5e917ad03237f02fcb64da"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "第118話 柔肌を包む黒色を",
+     "title": "第118話 柔肌を包む黒色を",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/b4df897a288116ab6bfb520535189ab9"
+    },
+    {
+     "date": "2026-10-31",
+     "label": "第117話 めんどうくささと可愛げと",
+     "title": "第117話 めんどうくささと可愛げと",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/6eb4a24b34de78724f328dc482627793"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "第116話 眠りの奇蹟を試すなら",
+     "title": "第116話 眠りの奇蹟を試すなら",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/55889a88caa7eb92879a0674fe03eec0"
+    },
+    {
+     "date": "2026-10-17",
+     "label": "第115話 傷んだ心をあやせたら",
+     "title": "第115話 傷んだ心をあやせたら",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/35f0673e37fc4e5170ca5f003cd93166"
+    },
+    {
+     "date": "2026-10-10",
+     "label": "第114話 寒空の下を歩こう",
+     "title": "第114話 寒空の下を歩こう",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/b6590d7631f5562d71363e5a1021cb89"
+    },
+    {
+     "date": "2026-10-03",
+     "label": "特別編 研究員の秘めごと",
+     "title": "特別編 研究員の秘めごと",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/177ec194375c5d3fa8a646e796ba4b4b"
+    },
+    {
+     "date": "2026-09-26",
+     "label": "第113話 秘密は甘い罪の味",
+     "title": "第113話 秘密は甘い罪の味",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/06d3b9ab9fad6d974db4d27882caa99f"
+    },
+    {
+     "date": "2026-09-19",
+     "label": "第112話 日記を持つ乙女",
+     "title": "第112話 日記を持つ乙女",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/5a69072f9259dc7ff47d74a227490bf6"
+    },
+    {
+     "date": "2026-09-12",
+     "label": "第111話 それは降り積もる雪のように",
+     "title": "第111話 それは降り積もる雪のように",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/52e40d152fa2eac9e0ff5ec5ca434a69"
+    },
+    {
+     "date": "2026-09-05",
+     "label": "第110話 そして花開く",
+     "title": "第110話 そして花開く",
+     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/90e5d31359075d0ef02bdc8e5603e050"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "第122話 乙女の奥へ繋げたら",
+    "title": "第122話 乙女の奥へ繋げたら",
+    "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/a1f9c143a638418b305a7e0c2a70c063"
+   },
+   "paidHashes": null,
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/ciaocomi/00577",
    "title": "上杉くんは女の子をやめたい",
@@ -1821,7 +2255,7 @@
    "comicNo": 146375,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "更新",
      "title": "更新",
      "url": "https://pocket.shonenmagazine.com/title/02048/episode/446746"
@@ -1912,7 +2346,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "更新",
     "title": "更新",
     "url": "https://pocket.shonenmagazine.com/title/02048/episode/446746"
@@ -8853,115 +9287,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/yanmaga/MADE_IN_YAMATO",
-   "title": "MADE IN YAMATO",
-   "site": "ヤンマガWeb",
-   "thumbFile": "data/thumbs/209635.jpg",
-   "publisherUrl": "https://yanmaga.jp/comics/MADE_IN_YAMATO",
-   "comicNo": 209635,
-   "history": [
-    {
-     "date": "2026-11-28",
-     "label": "第26話 筋肉の悪魔 夜守八千留",
-     "title": "第26話 筋肉の悪魔 夜守八千留",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/87861fbad0bc80588fc57e520baa70fb"
-    },
-    {
-     "date": "2026-11-21",
-     "label": "第25話 キレ喰いの恐怖",
-     "title": "第25話 キレ喰いの恐怖",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/693915a992fae04a314f63840b9ddc06"
-    },
-    {
-     "date": "2026-11-14",
-     "label": "第24話 禁断症状を乗り越えろ",
-     "title": "第24話 禁断症状を乗り越えろ",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/910c2be2a8e6ad89512738b59f17595b"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "第23話 山は脂肪を落とす突起である",
-     "title": "第23話 山は脂肪を落とす突起である",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/68962d53b487a5ca8f8c9a1995c9bea9"
-    },
-    {
-     "date": "2026-10-31",
-     "label": "第22話 大和VS.健康診断",
-     "title": "第22話 大和VS.健康診断",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/13be539a19ad22b0d96648690e69fcdd"
-    },
-    {
-     "date": "2026-10-17",
-     "label": "第21話 激突!関東女子フィジーク後編",
-     "title": "第21話 激突!関東女子フィジーク後編",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/a78eaef6b2eff16b9c382b9b7741f42d"
-    },
-    {
-     "date": "2026-10-10",
-     "label": "第20話 激突!関東女子フィジーク前編",
-     "title": "第20話 激突!関東女子フィジーク前編",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/22c25afc395a530069b7ab85d5e181a0"
-    },
-    {
-     "date": "2026-10-03",
-     "label": "第19話 密着! 減量末期",
-     "title": "第19話 密着! 減量末期",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/de88e2b47c813b6b230fa004e2e34520"
-    },
-    {
-     "date": "2026-09-26",
-     "label": "第18話 宗教弾圧!?",
-     "title": "第18話 宗教弾圧!?",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/21be124c150d23c094522ff9acf4111b"
-    },
-    {
-     "date": "2026-09-19",
-     "label": "第17話 筋肉センサーを信じろ",
-     "title": "第17話 筋肉センサーを信じろ",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/4e4ce800ab8201a77ce51f5b2ca6c960"
-    },
-    {
-     "date": "2026-09-12",
-     "label": "第16話 バズる筋肉",
-     "title": "第16話 バズる筋肉",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/c32392985c2d4f865615c1dba73779d3"
-    },
-    {
-     "date": "2026-09-05",
-     "label": "単行本宣伝話",
-     "title": "単行本宣伝話",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/ea0bb408644127221dbb90d9cb7f656e",
-     "extra": true
-    },
-    {
-     "date": "2026-09-05",
-     "label": "第15話 重りの流儀",
-     "title": "第15話 重りの流儀",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/fd40ef7ac3e294ed0802c81ddd6d79ab"
-    },
-    {
-     "date": "2026-08-29",
-     "label": "第14話 筋肉の女神、白寺まりあ",
-     "title": "第14話 筋肉の女神、白寺まりあ",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/ca64e55ab76f9f9c924d8a663adc4ebf"
-    },
-    {
-     "date": "2026-08-22",
-     "label": "第13話 ライバルと新商品",
-     "title": "第13話 ライバルと新商品",
-     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/922c71dc782038361bcb6dba392fa20f"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-28",
-    "label": "第26話 筋肉の悪魔 夜守八千留",
-    "title": "第26話 筋肉の悪魔 夜守八千留",
-    "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/87861fbad0bc80588fc57e520baa70fb"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/manga-one/277699",
    "title": "ミハルの戦場",
    "site": "マンガワン",
@@ -9066,115 +9391,6 @@
     "label": "5巻コミックPR",
     "title": "5巻コミックPR",
     "url": "https://manga-one.com/manga/26481/chapter/362776"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/yanmaga/E88196E381AAE3828BE4B999E5A5B3",
-   "title": "聖なる乙女と秘めごとを",
-   "site": "ヤンマガWeb",
-   "thumbFile": "data/thumbs/172524.jpg",
-   "publisherUrl": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92",
-   "comicNo": 172524,
-   "history": [
-    {
-     "date": "2026-11-28",
-     "label": "第121話 地下に眠りし湿った筒を",
-     "title": "第121話 地下に眠りし湿った筒を",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/c27d4b7b7fc52d5660ae0b427e428ae4"
-    },
-    {
-     "date": "2026-11-21",
-     "label": "第120話 年の瀬の乙女たち",
-     "title": "第120話 年の瀬の乙女たち",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/21fcaae54f534192d30a846e3439c6c8"
-    },
-    {
-     "date": "2026-11-14",
-     "label": "100万部突破記念宣伝マンガ",
-     "title": "100万部突破記念宣伝マンガ",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/add68a7289f78278efc2831c97c38f6f",
-     "extra": true
-    },
-    {
-     "date": "2026-11-14",
-     "label": "第119話 神より恵みを賜れば",
-     "title": "第119話 神より恵みを賜れば",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/3b7e55092a5e917ad03237f02fcb64da"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "第118話 柔肌を包む黒色を",
-     "title": "第118話 柔肌を包む黒色を",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/b4df897a288116ab6bfb520535189ab9"
-    },
-    {
-     "date": "2026-10-31",
-     "label": "第117話 めんどうくささと可愛げと",
-     "title": "第117話 めんどうくささと可愛げと",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/6eb4a24b34de78724f328dc482627793"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "第116話 眠りの奇蹟を試すなら",
-     "title": "第116話 眠りの奇蹟を試すなら",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/55889a88caa7eb92879a0674fe03eec0"
-    },
-    {
-     "date": "2026-10-17",
-     "label": "第115話 傷んだ心をあやせたら",
-     "title": "第115話 傷んだ心をあやせたら",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/35f0673e37fc4e5170ca5f003cd93166"
-    },
-    {
-     "date": "2026-10-10",
-     "label": "第114話 寒空の下を歩こう",
-     "title": "第114話 寒空の下を歩こう",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/b6590d7631f5562d71363e5a1021cb89"
-    },
-    {
-     "date": "2026-10-03",
-     "label": "特別編 研究員の秘めごと",
-     "title": "特別編 研究員の秘めごと",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/177ec194375c5d3fa8a646e796ba4b4b"
-    },
-    {
-     "date": "2026-09-26",
-     "label": "第113話 秘密は甘い罪の味",
-     "title": "第113話 秘密は甘い罪の味",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/06d3b9ab9fad6d974db4d27882caa99f"
-    },
-    {
-     "date": "2026-09-19",
-     "label": "第112話 日記を持つ乙女",
-     "title": "第112話 日記を持つ乙女",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/5a69072f9259dc7ff47d74a227490bf6"
-    },
-    {
-     "date": "2026-09-12",
-     "label": "第111話 それは降り積もる雪のように",
-     "title": "第111話 それは降り積もる雪のように",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/52e40d152fa2eac9e0ff5ec5ca434a69"
-    },
-    {
-     "date": "2026-09-05",
-     "label": "第110話 そして花開く",
-     "title": "第110話 そして花開く",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/90e5d31359075d0ef02bdc8e5603e050"
-    },
-    {
-     "date": "2026-08-29",
-     "label": "第109話 夢から覚めた日常を",
-     "title": "第109話 夢から覚めた日常を",
-     "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/26481eae9a87465cd0400dc804d21900"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-28",
-    "label": "第121話 地下に眠りし湿った筒を",
-    "title": "第121話 地下に眠りし湿った筒を",
-    "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92/c27d4b7b7fc52d5660ae0b427e428ae4"
    },
    "paidHashes": null,
    "error": null
@@ -16204,222 +16420,6 @@
     "label": "11/21 更新",
     "title": "11/21 更新",
     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/122"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/seiga/67976",
-   "title": "男子高校生だけどギャルにTSしました",
-   "site": "ニコニコ漫画",
-   "thumbFile": "data/thumbs/166246.jpg",
-   "publisherUrl": "https://manga.nicovideo.jp/comic/67976",
-   "comicNo": 166246,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "label": "2026/11/21 更新",
-     "title": "2026/11/21 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "2026/11/07 更新",
-     "title": "2026/11/07 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "2026/10/24 更新",
-     "title": "2026/10/24 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-10-10",
-     "label": "2026/10/10 更新",
-     "title": "2026/10/10 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-10-06",
-     "label": "2026/10/06 更新",
-     "title": "2026/10/06 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-10-03",
-     "label": "2026/10/03 更新",
-     "title": "2026/10/03 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-09-19",
-     "label": "2026/09/19 更新",
-     "title": "2026/09/19 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-08-22",
-     "label": "2026/08/22 更新",
-     "title": "2026/08/22 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-08-08",
-     "label": "2026/08/08 更新",
-     "title": "2026/08/08 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-07-18",
-     "label": "2026/07/18 更新",
-     "title": "2026/07/18 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-07-04",
-     "label": "2026/07/04 更新",
-     "title": "2026/07/04 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-06-20",
-     "label": "2026/06/20 更新",
-     "title": "2026/06/20 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-06-06",
-     "label": "2026/06/06 更新",
-     "title": "2026/06/06 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-05-23",
-     "label": "2026/05/23 更新",
-     "title": "2026/05/23 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    },
-    {
-     "date": "2026-05-09",
-     "label": "2026/05/09 更新",
-     "title": "2026/05/09 更新",
-     "url": "https://manga.nicovideo.jp/comic/67976/new"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-21",
-    "label": "2026/11/21 更新",
-    "title": "2026/11/21 更新",
-    "url": "https://manga.nicovideo.jp/comic/67976/new"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/mangabox/78226",
-   "title": "俺んちに来た女騎士と田舎暮らしすることになった件",
-   "site": "マンガボックス",
-   "thumbFile": "data/thumbs/77767.jpg",
-   "publisherUrl": "https://www.mangabox.me/reader/78226/",
-   "comicNo": 77767,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "label": "第185話",
-     "title": "第185話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/225638/"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "第184話",
-     "title": "第184話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/224612/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第1話",
-     "title": "第1話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31374/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第2話",
-     "title": "第2話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31375/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第3話",
-     "title": "第3話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31376/"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "第183話",
-     "title": "第183話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/223154/"
-    },
-    {
-     "date": "2026-09-26",
-     "label": "第182話",
-     "title": "第182話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/220997/"
-    },
-    {
-     "date": "2026-09-12",
-     "label": "第181話",
-     "title": "第181話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/219010/"
-    },
-    {
-     "date": "2026-08-15",
-     "label": "第180話",
-     "title": "第180話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/216349/"
-    },
-    {
-     "date": "2026-08-01",
-     "label": "第179話",
-     "title": "第179話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/215336/"
-    },
-    {
-     "date": "2026-07-18",
-     "label": "第178話",
-     "title": "第178話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/214647/"
-    },
-    {
-     "date": "2026-07-04",
-     "label": "第177話",
-     "title": "第177話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/213274/"
-    },
-    {
-     "date": "2026-06-20",
-     "label": "第176話",
-     "title": "第176話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/212151/"
-    },
-    {
-     "date": "2026-06-06",
-     "label": "第175話",
-     "title": "第175話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/210687/"
-    },
-    {
-     "date": "2026-05-23",
-     "label": "第174話",
-     "title": "第174話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/209852/"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-21",
-    "label": "第185話",
-    "title": "第185話",
-    "url": "https://www.mangabox.me/reader/78226/episodes/225638/"
    },
    "paidHashes": null,
    "error": null
