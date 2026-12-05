@@ -1,7 +1,441 @@
 {
- "checkedAt": "2026-12-05T11:51:24+09:00",
+ "checkedAt": "2026-12-05T15:58:32+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_005544_S",
+   "title": "クセ強彼女は床にいざなう",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/168589.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_005544_S",
+   "comicNo": 168589,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "第27話後半",
+     "title": "第27話後半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004700021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "第27話前半",
+     "title": "第27話前半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004700011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-06",
+     "label": "コミックス告知",
+     "title": "コミックス告知",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004600011_E?episodeType=latest",
+     "extra": true
+    },
+    {
+     "date": "2026-10-31",
+     "label": "番外編",
+     "title": "番外編",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004500011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-17",
+     "label": "第26話後半",
+     "title": "第26話後半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004400031_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-03",
+     "label": "第26話前半",
+     "title": "第26話前半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-12",
+     "label": "第25話後半",
+     "title": "第25話後半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004300021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-29",
+     "label": "第25話前半",
+     "title": "第25話前半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004300011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-15",
+     "label": "休載イラスト",
+     "title": "休載イラスト",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004200011_E?episodeType=latest",
+     "extra": true
+    },
+    {
+     "date": "2026-08-01",
+     "label": "第24話後半",
+     "title": "第24話後半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004100021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-18",
+     "label": "第24話前半",
+     "title": "第24話前半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004100011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-04",
+     "label": "第23話後半",
+     "title": "第23話後半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004000021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-20",
+     "label": "第23話前半",
+     "title": "第23話前半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004000011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-06",
+     "label": "第22話後半",
+     "title": "第22話後半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440003900021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-05-23",
+     "label": "第22話前半",
+     "title": "第22話前半",
+     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440003900011_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "第27話後半",
+    "title": "第27話後半",
+    "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004700021_E?episodeType=latest"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_004390_S",
+   "title": "召喚された賢者は異世界を往く～最強なのは不要在庫のアイテムでした～",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/87641.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_004390_S",
+   "comicNo": 87641,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "第64話①",
+     "title": "第64話①",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-20",
+     "label": "第63話②",
+     "title": "第63話②",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006500021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-06",
+     "label": "第63話①",
+     "title": "第63話①",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006500011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-07",
+     "label": "第62話②",
+     "title": "第62話②",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006400021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-16",
+     "label": "第62話①",
+     "title": "第62話①",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-05",
+     "label": "第61話②",
+     "title": "第61話②",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006300021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-24",
+     "label": "第61話",
+     "title": "第61話",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006300011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-05-10",
+     "label": "第60話",
+     "title": "第60話",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006200011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-04-08",
+     "label": "第59話",
+     "title": "第59話",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006100011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-03-10",
+     "label": "第58話②",
+     "title": "第58話②",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006000021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-02-27",
+     "label": "第58話①",
+     "title": "第58話①",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006000011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-01-24",
+     "label": "第57話②",
+     "title": "第57話②",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005900021_E?episodeType=latest"
+    },
+    {
+     "date": "2025-12-25",
+     "label": "第57話①",
+     "title": "第57話①",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005900011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-11-14",
+     "label": "第56話",
+     "title": "第56話",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005800011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-10-10",
+     "label": "第55話",
+     "title": "第55話",
+     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005700011_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "第64話①",
+    "title": "第64話①",
+    "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600011_E?episodeType=latest"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_002182_S",
+   "title": "宝くじで40億当たったんだけど異世界に移住する",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/58767.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_002182_S",
+   "comicNo": 58767,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "第106話-1",
+     "title": "第106話-1",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820011000021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-30",
+     "label": "第105話",
+     "title": "第105話",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010900011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-06",
+     "label": "第104話-2",
+     "title": "第104話-2",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010800021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-30",
+     "label": "第104話-1",
+     "title": "第104話-1",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010800011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-13",
+     "label": "第103話-2",
+     "title": "第103話-2",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010700021_E?co=true&episodeType=latest"
+    },
+    {
+     "date": "2026-07-30",
+     "label": "第103話-1",
+     "title": "第103話-1",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010700011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-07",
+     "label": "第102話-2 そんなのダメだよ",
+     "title": "第102話-2 そんなのダメだよ",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010600021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-30",
+     "label": "第102話-1 そんなのダメだよ",
+     "title": "第102話-1 そんなのダメだよ",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010600011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-06",
+     "label": "第101話-2 誤解を生むひと",
+     "title": "第101話-2 誤解を生むひと",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010500021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-05-30",
+     "label": "第101話-1 誤解を生むひと",
+     "title": "第101話-1 誤解を生むひと",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010500011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-04-15",
+     "label": "第100話 密談",
+     "title": "第100話 密談",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-01-30",
+     "label": "第99話 その少女が作るものは",
+     "title": "第99話 その少女が作るものは",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010300011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-12-30",
+     "label": "第98話 神様として",
+     "title": "第98話 神様として",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010200011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-11-07",
+     "label": "第97話-2 王子の本心",
+     "title": "第97話-2 王子の本心",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010100021_E?episodeType=latest"
+    },
+    {
+     "date": "2025-10-31",
+     "label": "第97話-1 王子の本心",
+     "title": "第97話-1 王子の本心",
+     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010100011_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "第106話-1",
+    "title": "第106話-1",
+    "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820011000021_E?episodeType=latest"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/gaugau/615fb9d577656145b30c0000",
+   "title": "与えられたスキルを使って稼いで異世界美女達とイチャイチャしたい",
+   "site": "がうがうモンスター",
+   "thumbFile": "data/thumbs/129711.jpg",
+   "publisherUrl": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000",
+   "comicNo": 129711,
+   "history": [
+    {
+     "date": "2026-12-05",
+     "label": "12/5 更新",
+     "title": "12/5 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/123"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "11/21 更新",
+     "title": "11/21 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/122"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "11/7 更新",
+     "title": "11/7 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/121"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "10/24 更新",
+     "title": "10/24 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-10",
+     "label": "10/10 更新",
+     "title": "10/10 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-19",
+     "label": "9/19 更新",
+     "title": "9/19 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-12",
+     "label": "9/12 更新",
+     "title": "9/12 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-05",
+     "label": "9/5 更新",
+     "title": "9/5 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-29",
+     "label": "8/29 更新",
+     "title": "8/29 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-22",
+     "label": "8/22 更新",
+     "title": "8/22 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-15",
+     "label": "8/15 更新",
+     "title": "8/15 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-08",
+     "label": "8/8 更新",
+     "title": "8/8 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-01",
+     "label": "8/1 更新",
+     "title": "8/1 更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-25",
+     "label": "7/25 更新",
+     "title": "7/25 更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-18",
+     "label": "7/18 更新",
+     "title": "7/18 更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-05",
+    "label": "12/5 更新",
+    "title": "12/5 更新",
+    "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/123"
+   },
+   "paidHashes": null,
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/seiga/67976",
    "title": "男子高校生だけどギャルにTSしました",
@@ -845,7 +1279,7 @@
    "comicNo": 139282,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "第94話 才媛?",
      "title": "第94話 才媛?",
      "url": "https://comic-walker.com/detail/KC_002683_S/episodes/KC_0026830010000011_E?episodeType=latest"
@@ -937,7 +1371,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "第94話 才媛?",
     "title": "第94話 才媛?",
     "url": "https://comic-walker.com/detail/KC_002683_S/episodes/KC_0026830010000011_E?episodeType=latest"
@@ -954,7 +1388,7 @@
    "comicNo": 111992,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "第3章[30]前半",
      "title": "第3章[30]前半",
      "url": "https://comic-walker.com/detail/KC_000336_S/episodes/KC_0003360007600011_E?episodeType=latest"
@@ -1045,7 +1479,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "第3章[30]前半",
     "title": "第3章[30]前半",
     "url": "https://comic-walker.com/detail/KC_000336_S/episodes/KC_0003360007600011_E?episodeType=latest"
@@ -1062,7 +1496,7 @@
    "comicNo": 211866,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "第19話",
      "title": "第19話",
      "url": "https://comic-walker.com/detail/KC_019052_S/episodes/KC_0190520002200011_E?episodeType=latest"
@@ -1153,7 +1587,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "第19話",
     "title": "第19話",
     "url": "https://comic-walker.com/detail/KC_019052_S/episodes/KC_0190520002200011_E?episodeType=latest"
@@ -1170,7 +1604,7 @@
    "comicNo": 161462,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "第30話③",
      "title": "第30話③",
      "url": "https://comic-walker.com/detail/KC_005278_S/episodes/KC_0052780005200031_E?episodeType=latest"
@@ -1261,7 +1695,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "第30話③",
     "title": "第30話③",
     "url": "https://comic-walker.com/detail/KC_005278_S/episodes/KC_0052780005200031_E?episodeType=latest"
@@ -1278,7 +1712,7 @@
    "comicNo": 158374,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "休載イラスト",
      "title": "休載イラスト",
      "url": "https://comic-walker.com/detail/KC_005090_S/episodes/KC_0050900004200011_E?episodeType=latest",
@@ -1389,7 +1823,7 @@
    "comicNo": 142271,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "第43話",
      "title": "第43話",
      "url": "https://comic-walker.com/detail/KC_003301_S/episodes/KC_0033010005600011_E?episodeType=latest"
@@ -1481,7 +1915,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "第43話",
     "title": "第43話",
     "url": "https://comic-walker.com/detail/KC_003301_S/episodes/KC_0033010005600011_E?episodeType=latest"
@@ -1498,7 +1932,7 @@
    "comicNo": 102040,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "130.5話",
      "title": "130.5話",
      "url": "https://takecomic.jp/episodes/d66fe919d2d52"
@@ -1590,7 +2024,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "130.5話",
     "title": "130.5話",
     "url": "https://takecomic.jp/episodes/d66fe919d2d52"
@@ -1607,7 +2041,7 @@
    "comicNo": 182683,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "更新",
      "title": "更新",
      "url": "https://kuragebunch.com/episode/12207421984255680281"
@@ -1698,7 +2132,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "更新",
     "title": "更新",
     "url": "https://kuragebunch.com/episode/12207421984255680281"
@@ -1715,7 +2149,7 @@
    "comicNo": 168153,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "更新",
      "title": "更新",
      "url": "https://kuragebunch.com/episode/12207421984443404233"
@@ -1806,7 +2240,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "更新",
     "title": "更新",
     "url": "https://kuragebunch.com/episode/12207421984443404233"
@@ -1823,7 +2257,7 @@
    "comicNo": 105468,
    "history": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-04",
      "label": "最新話を読む",
      "title": "最新話を読む",
      "url": "https://comic-action.com/episode/12207421984308701757"
@@ -1914,7 +2348,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-04",
     "label": "最新話を読む",
     "title": "最新話を読む",
     "url": "https://comic-action.com/episode/12207421984308701757"
@@ -13032,6 +13466,114 @@
    "error": null
   },
   {
+   "detailUrl": "https://webcomics.jp/seiga/69536",
+   "title": "貧乏騎士に嫁入りしたはずが!? 〜野人令嬢は皇太子妃になっても竜を狩りたい〜",
+   "site": "ニコニコ漫画",
+   "thumbFile": "data/thumbs/178043.jpg",
+   "publisherUrl": "https://manga.nicovideo.jp/comic/69536",
+   "comicNo": 178043,
+   "history": [
+    {
+     "date": "2026-11-26",
+     "label": "2026/11/26 更新",
+     "title": "2026/11/26 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-11-12",
+     "label": "2026/11/12 更新",
+     "title": "2026/11/12 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "2026/10/22 更新",
+     "title": "2026/10/22 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-10-08",
+     "label": "2026/10/08 更新",
+     "title": "2026/10/08 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-09-16",
+     "label": "2026/09/16 更新",
+     "title": "2026/09/16 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-09-03",
+     "label": "2026/09/03 更新",
+     "title": "2026/09/03 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-08-27",
+     "label": "2026/08/27 更新",
+     "title": "2026/08/27 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-09-25",
+     "label": "2025/09/25 更新",
+     "title": "2025/09/25 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-09-18",
+     "label": "2025/09/18 更新",
+     "title": "2025/09/18 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-09-04",
+     "label": "2025/09/04 更新",
+     "title": "2025/09/04 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-08-28",
+     "label": "2025/08/28 更新",
+     "title": "2025/08/28 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-08-21",
+     "label": "2025/08/21 更新",
+     "title": "2025/08/21 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-08-14",
+     "label": "2025/08/14 更新",
+     "title": "2025/08/14 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-08-07",
+     "label": "2025/08/07 更新",
+     "title": "2025/08/07 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-07-31",
+     "label": "2025/07/31 更新",
+     "title": "2025/07/31 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    }
+   ],
+   "latest": {
+    "date": "2026-11-26",
+    "label": "2026/11/26 更新",
+    "title": "2026/11/26 更新",
+    "url": "https://manga.nicovideo.jp/comic/69536/new"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
    "detailUrl": "https://webcomics.jp/comic-ryu/9bfabbed18a82",
    "title": "勇者の母ですが、魔王軍の幹部になりました。",
    "site": "COMICリュウライブ",
@@ -16207,224 +16749,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_005544_S",
-   "title": "クセ強彼女は床にいざなう",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/168589.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_005544_S",
-   "comicNo": 168589,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "label": "第27話前半",
-     "title": "第27話前半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004700011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-11-06",
-     "label": "コミックス告知",
-     "title": "コミックス告知",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004600011_E?episodeType=latest",
-     "extra": true
-    },
-    {
-     "date": "2026-10-31",
-     "label": "番外編",
-     "title": "番外編",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004500011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-17",
-     "label": "第26話後半",
-     "title": "第26話後半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004400031_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-03",
-     "label": "第26話前半",
-     "title": "第26話前半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004400011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-12",
-     "label": "第25話後半",
-     "title": "第25話後半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004300021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-29",
-     "label": "第25話前半",
-     "title": "第25話前半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004300011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-15",
-     "label": "休載イラスト",
-     "title": "休載イラスト",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004200011_E?episodeType=latest",
-     "extra": true
-    },
-    {
-     "date": "2026-08-01",
-     "label": "第24話後半",
-     "title": "第24話後半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004100021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-18",
-     "label": "第24話前半",
-     "title": "第24話前半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004100011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-04",
-     "label": "第23話後半",
-     "title": "第23話後半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004000021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-20",
-     "label": "第23話前半",
-     "title": "第23話前半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004000011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-06",
-     "label": "第22話後半",
-     "title": "第22話後半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440003900021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-05-23",
-     "label": "第22話前半",
-     "title": "第22話前半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440003900011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-05-09",
-     "label": "第21話後半",
-     "title": "第21話後半",
-     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440003700021_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-21",
-    "label": "第27話前半",
-    "title": "第27話前半",
-    "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004700011_E?episodeType=latest"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/gaugau/615fb9d577656145b30c0000",
-   "title": "与えられたスキルを使って稼いで異世界美女達とイチャイチャしたい",
-   "site": "がうがうモンスター",
-   "thumbFile": "data/thumbs/129711.jpg",
-   "publisherUrl": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000",
-   "comicNo": 129711,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "label": "11/21 更新",
-     "title": "11/21 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/122"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "11/7 更新",
-     "title": "11/7 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/121"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "10/24 更新",
-     "title": "10/24 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/120"
-    },
-    {
-     "date": "2026-10-10",
-     "label": "10/10 更新",
-     "title": "10/10 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-19",
-     "label": "9/19 更新",
-     "title": "9/19 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-12",
-     "label": "9/12 更新",
-     "title": "9/12 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-05",
-     "label": "9/5 更新",
-     "title": "9/5 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-29",
-     "label": "8/29 更新",
-     "title": "8/29 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-22",
-     "label": "8/22 更新",
-     "title": "8/22 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-15",
-     "label": "8/15 更新",
-     "title": "8/15 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-08",
-     "label": "8/8 更新",
-     "title": "8/8 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-01",
-     "label": "8/1 更新",
-     "title": "8/1 更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-25",
-     "label": "7/25 更新",
-     "title": "7/25 更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-18",
-     "label": "7/18 更新",
-     "title": "7/18 更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-04",
-     "label": "7/4 更新",
-     "title": "7/4 更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-11-21",
-    "label": "11/21 更新",
-    "title": "11/21 更新",
-    "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/122"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/nova/orcsen",
    "title": "オルクセン王国史 ～野蛮なオークの国は、如何にして平和なエルフの国を焼き払うに至ったか～",
    "site": "コミックノヴァ",
@@ -16641,114 +16965,6 @@
     "label": "異世界還りのおっさんは終末世界で無双する 第40話",
     "title": "異世界還りのおっさんは終末世界で無双する 第40話",
     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006af2a8e46e8f7_40"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_004390_S",
-   "title": "召喚された賢者は異世界を往く～最強なのは不要在庫のアイテムでした～",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/87641.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_004390_S",
-   "comicNo": 87641,
-   "history": [
-    {
-     "date": "2026-11-20",
-     "label": "第63話②",
-     "title": "第63話②",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006500021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-11-06",
-     "label": "第63話①",
-     "title": "第63話①",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006500011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-07",
-     "label": "第62話②",
-     "title": "第62話②",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006400021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-16",
-     "label": "第62話①",
-     "title": "第62話①",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006400011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-05",
-     "label": "第61話②",
-     "title": "第61話②",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006300021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-24",
-     "label": "第61話",
-     "title": "第61話",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006300011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-05-10",
-     "label": "第60話",
-     "title": "第60話",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006200011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-04-08",
-     "label": "第59話",
-     "title": "第59話",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006100011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-03-10",
-     "label": "第58話②",
-     "title": "第58話②",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006000021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-02-27",
-     "label": "第58話①",
-     "title": "第58話①",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006000011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-01-24",
-     "label": "第57話②",
-     "title": "第57話②",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005900021_E?episodeType=latest"
-    },
-    {
-     "date": "2025-12-25",
-     "label": "第57話①",
-     "title": "第57話①",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005900011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-11-14",
-     "label": "第56話",
-     "title": "第56話",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005800011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-10-10",
-     "label": "第55話",
-     "title": "第55話",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005700011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-08-20",
-     "label": "第54話②",
-     "title": "第54話②",
-     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900005600021_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-20",
-    "label": "第63話②",
-    "title": "第63話②",
-    "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006500021_E?episodeType=latest"
    },
    "paidHashes": null,
    "error": null
@@ -22795,114 +23011,6 @@
     "label": "2026/10/31 更新",
     "title": "2026/10/31 更新",
     "url": "https://manga.nicovideo.jp/comic/31616/new"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_002182_S",
-   "title": "宝くじで40億当たったんだけど異世界に移住する",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/58767.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_002182_S",
-   "comicNo": 58767,
-   "history": [
-    {
-     "date": "2026-10-30",
-     "label": "第105話",
-     "title": "第105話",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010900011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-06",
-     "label": "第104話-2",
-     "title": "第104話-2",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010800021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-30",
-     "label": "第104話-1",
-     "title": "第104話-1",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010800011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-13",
-     "label": "第103話-2",
-     "title": "第103話-2",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010700021_E?co=true&episodeType=latest"
-    },
-    {
-     "date": "2026-07-30",
-     "label": "第103話-1",
-     "title": "第103話-1",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010700011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-07",
-     "label": "第102話-2 そんなのダメだよ",
-     "title": "第102話-2 そんなのダメだよ",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010600021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-30",
-     "label": "第102話-1 そんなのダメだよ",
-     "title": "第102話-1 そんなのダメだよ",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010600011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-06",
-     "label": "第101話-2 誤解を生むひと",
-     "title": "第101話-2 誤解を生むひと",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010500021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-05-30",
-     "label": "第101話-1 誤解を生むひと",
-     "title": "第101話-1 誤解を生むひと",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010500011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-04-15",
-     "label": "第100話 密談",
-     "title": "第100話 密談",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010400011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-01-30",
-     "label": "第99話 その少女が作るものは",
-     "title": "第99話 その少女が作るものは",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010300011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-12-30",
-     "label": "第98話 神様として",
-     "title": "第98話 神様として",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010200011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-11-07",
-     "label": "第97話-2 王子の本心",
-     "title": "第97話-2 王子の本心",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010100021_E?episodeType=latest"
-    },
-    {
-     "date": "2025-10-31",
-     "label": "第97話-1 王子の本心",
-     "title": "第97話-1 王子の本心",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010100011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-10-07",
-     "label": "第96話-2 久しぶりのお茶時間",
-     "title": "第96話-2 久しぶりのお茶時間",
-     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010000021_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-10-30",
-    "label": "第105話",
-    "title": "第105話",
-    "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820010900011_E?episodeType=latest"
    },
    "paidHashes": null,
    "error": null
