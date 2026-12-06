@@ -1,7 +1,239 @@
 {
- "checkedAt": "2026-12-06T07:15:12+09:00",
+ "checkedAt": "2026-12-06T20:44:41+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comic-days/13932016480029480667",
+   "title": "K2",
+   "site": "コミックDAYS",
+   "thumbFile": "data/thumbs/107068.jpg",
+   "publisherUrl": "https://comic-days.com/episode/13932016480029480667",
+   "comicNo": 107068,
+   "history": [
+    {
+     "date": "2026-12-06",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983947538316",
+     "epNo": 533
+    },
+    {
+     "date": "2026-11-15",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983947538313",
+     "epNo": 532
+    },
+    {
+     "date": "2026-11-01",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983947538305",
+     "epNo": 531
+    },
+    {
+     "date": "2026-10-18",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584077",
+     "epNo": 530
+    },
+    {
+     "date": "2026-10-04",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584073",
+     "epNo": 529
+    },
+    {
+     "date": "2026-09-20",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584070",
+     "epNo": 528
+    },
+    {
+     "date": "2026-09-06",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584067",
+     "epNo": 527
+    },
+    {
+     "date": "2026-08-28",
+     "label": "第1話 消えた傷",
+     "title": "第1話 消えた傷",
+     "url": "https://comic-days.com/episode/13932016480029480667",
+     "epNo": 1
+    },
+    {
+     "date": "2026-08-16",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584064",
+     "epNo": 526
+    },
+    {
+     "date": "2026-08-16",
+     "label": "第25話 継承(後編)",
+     "title": "第25話 継承(後編)",
+     "url": "https://comic-days.com/episode/13932016480029500381",
+     "epNo": 25
+    },
+    {
+     "date": "2026-08-02",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584061",
+     "epNo": 525
+    },
+    {
+     "date": "2026-07-19",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584058",
+     "epNo": 524
+    },
+    {
+     "date": "2026-07-05",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584054",
+     "epNo": 523
+    },
+    {
+     "date": "2026-06-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584051",
+     "epNo": 522
+    },
+    {
+     "date": "2026-06-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379584048",
+     "epNo": 521
+    }
+   ],
+   "latest": {
+    "date": "2026-12-06",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://comic-days.com/episode/12207421983947538316",
+    "epNo": 533
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/gaugau/5e7071c67765616ed4070000",
+   "title": "おっさん底辺治癒士と愛娘の辺境ライフ ～中年男が回復スキルに覚醒して、英雄へ成り上がる～",
+   "site": "がうがうモンスター",
+   "thumbFile": "data/thumbs/103123.jpg",
+   "publisherUrl": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000",
+   "comicNo": 103123,
+   "history": [
+    {
+     "date": "2026-12-06",
+     "label": "12/6 更新",
+     "title": "12/6 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/261"
+    },
+    {
+     "date": "2026-11-29",
+     "label": "11/29 更新",
+     "title": "11/29 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/260"
+    },
+    {
+     "date": "2026-11-22",
+     "label": "11/22 更新",
+     "title": "11/22 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/259"
+    },
+    {
+     "date": "2026-11-15",
+     "label": "11/15 更新",
+     "title": "11/15 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-08",
+     "label": "11/8 更新",
+     "title": "11/8 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-01",
+     "label": "11/1 更新",
+     "title": "11/1 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-25",
+     "label": "10/25 更新",
+     "title": "10/25 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-18",
+     "label": "10/18 更新",
+     "title": "10/18 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-11",
+     "label": "10/11 更新",
+     "title": "10/11 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-04",
+     "label": "10/4 更新",
+     "title": "10/4 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-27",
+     "label": "9/27 更新",
+     "title": "9/27 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-20",
+     "label": "9/20 更新",
+     "title": "9/20 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-13",
+     "label": "9/13 更新",
+     "title": "9/13 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-06",
+     "label": "9/6 更新",
+     "title": "9/6 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-30",
+     "label": "8/30 更新",
+     "title": "8/30 更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-06",
+    "label": "12/6 更新",
+    "title": "12/6 更新",
+    "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/261"
+   },
+   "paidHashes": null,
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/magapoke/02368",
    "title": "魔女と傭兵",
@@ -335,7 +567,7 @@
    "comicNo": 168589,
    "history": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "label": "第27話後半",
      "title": "第27話後半",
      "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004700021_E?episodeType=latest"
@@ -428,7 +660,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-06",
+    "date": "2026-12-05",
     "label": "第27話後半",
     "title": "第27話後半",
     "url": "https://comic-walker.com/detail/KC_005544_S/episodes/KC_0055440004700021_E?episodeType=latest"
@@ -445,7 +677,7 @@
    "comicNo": 87641,
    "history": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "label": "第64話①",
      "title": "第64話①",
      "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600011_E?episodeType=latest"
@@ -536,7 +768,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-06",
+    "date": "2026-12-05",
     "label": "第64話①",
     "title": "第64話①",
     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600011_E?episodeType=latest"
@@ -553,7 +785,7 @@
    "comicNo": 58767,
    "history": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "label": "第106話-1",
      "title": "第106話-1",
      "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820011000021_E?episodeType=latest"
@@ -644,7 +876,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-06",
+    "date": "2026-12-05",
     "label": "第106話-1",
     "title": "第106話-1",
     "url": "https://comic-walker.com/detail/KC_002182_S/episodes/KC_0021820011000021_E?episodeType=latest"
@@ -661,7 +893,7 @@
    "comicNo": 129711,
    "history": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "label": "12/5 更新",
      "title": "12/5 更新",
      "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/123"
@@ -752,7 +984,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-06",
+    "date": "2026-12-05",
     "label": "12/5 更新",
     "title": "12/5 更新",
     "url": "https://gaugau.futabanet.jp/list/work/615fb9d577656145b30c0000/episodes/123"
@@ -877,7 +1109,7 @@
    "comicNo": 209635,
    "history": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "label": "第27話 信濃川大和VS.夜守八千留",
      "title": "第27話 信濃川大和VS.夜守八千留",
      "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/46c7e87426f03bd8a5e43047627b2244"
@@ -969,7 +1201,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-06",
+    "date": "2026-12-05",
     "label": "第27話 信濃川大和VS.夜守八千留",
     "title": "第27話 信濃川大和VS.夜守八千留",
     "url": "https://yanmaga.jp/comics/MADE_IN_YAMATO/46c7e87426f03bd8a5e43047627b2244"
@@ -9106,114 +9338,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/gaugau/5e7071c67765616ed4070000",
-   "title": "おっさん底辺治癒士と愛娘の辺境ライフ ～中年男が回復スキルに覚醒して、英雄へ成り上がる～",
-   "site": "がうがうモンスター",
-   "thumbFile": "data/thumbs/103123.jpg",
-   "publisherUrl": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000",
-   "comicNo": 103123,
-   "history": [
-    {
-     "date": "2026-11-29",
-     "label": "11/29 更新",
-     "title": "11/29 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/260"
-    },
-    {
-     "date": "2026-11-22",
-     "label": "11/22 更新",
-     "title": "11/22 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/259"
-    },
-    {
-     "date": "2026-11-15",
-     "label": "11/15 更新",
-     "title": "11/15 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/258"
-    },
-    {
-     "date": "2026-11-08",
-     "label": "11/8 更新",
-     "title": "11/8 更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-01",
-     "label": "11/1 更新",
-     "title": "11/1 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-25",
-     "label": "10/25 更新",
-     "title": "10/25 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-18",
-     "label": "10/18 更新",
-     "title": "10/18 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-11",
-     "label": "10/11 更新",
-     "title": "10/11 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-04",
-     "label": "10/4 更新",
-     "title": "10/4 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-27",
-     "label": "9/27 更新",
-     "title": "9/27 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-20",
-     "label": "9/20 更新",
-     "title": "9/20 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-13",
-     "label": "9/13 更新",
-     "title": "9/13 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-06",
-     "label": "9/6 更新",
-     "title": "9/6 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-30",
-     "label": "8/30 更新",
-     "title": "8/30 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-23",
-     "label": "8/23 更新",
-     "title": "8/23 更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-11-29",
-    "label": "11/29 更新",
-    "title": "11/29 更新",
-    "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/260"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/younganimal/b7095b9a09c9f",
    "title": "放課後のアイドルには秘密がある",
    "site": "ヤングアニマルWeb",
@@ -11558,6 +11682,114 @@
     "label": "エピソード10 (前編)",
     "title": "エピソード10 (前編)",
     "url": "https://comic-walker.com/detail/KC_006137_S/episodes/KC_0061370001200011_E?episodeType=latest"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/tonarinoyj/2551460909675347886",
+   "title": "高みの鷹見さん",
+   "site": "となりのヤングジャンプ",
+   "thumbFile": "data/thumbs/195894.jpg",
+   "publisherUrl": "https://tonarinoyj.jp/episode/2551460909675347886",
+   "comicNo": 195894,
+   "history": [
+    {
+     "date": "2026-11-27",
+     "label": "11.27(金)",
+     "title": "11.27(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984575672838"
+    },
+    {
+     "date": "2026-10-23",
+     "label": "10.23(金)",
+     "title": "10.23(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984410795761"
+    },
+    {
+     "date": "2026-10-09",
+     "label": "10.09(金)",
+     "title": "10.09(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984340720069"
+    },
+    {
+     "date": "2026-09-18",
+     "label": "09.18(金)",
+     "title": "09.18(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984242199379"
+    },
+    {
+     "date": "2026-09-11",
+     "label": "09.11(金)",
+     "title": "09.11(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984212870790"
+    },
+    {
+     "date": "2026-09-04",
+     "label": "09.04(金)",
+     "title": "09.04(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984182248875"
+    },
+    {
+     "date": "2026-08-28",
+     "label": "08.28(金)",
+     "title": "08.28(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984144786353"
+    },
+    {
+     "date": "2026-08-14",
+     "label": "08.14(金)",
+     "title": "08.14(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984089655695"
+    },
+    {
+     "date": "2026-08-07",
+     "label": "08.07(金)",
+     "title": "08.07(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984056355604"
+    },
+    {
+     "date": "2026-07-31",
+     "label": "07.31(金)",
+     "title": "07.31(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421984027215021"
+    },
+    {
+     "date": "2026-07-17",
+     "label": "07.17(金)",
+     "title": "07.17(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421983972478451"
+    },
+    {
+     "date": "2026-06-26",
+     "label": "06.26(金)",
+     "title": "06.26(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421983890471928"
+    },
+    {
+     "date": "2026-06-12",
+     "label": "06.12(金)",
+     "title": "06.12(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421983828651077"
+    },
+    {
+     "date": "2026-05-29",
+     "label": "05.29(金)",
+     "title": "05.29(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421983777374789"
+    },
+    {
+     "date": "2026-05-22",
+     "label": "05.22(金)",
+     "title": "05.22(金)",
+     "url": "https://tonarinoyj.jp/episode/12207421983749561545"
+    }
+   ],
+   "latest": {
+    "date": "2026-11-27",
+    "label": "11.27(金)",
+    "title": "11.27(金)",
+    "url": "https://tonarinoyj.jp/episode/12207421984575672838"
    },
    "paidHashes": null,
    "error": null
@@ -18439,6 +18671,54 @@
    "error": null
   },
   {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_021505_S",
+   "title": "お姉さん派の俺がなぜちっちゃい君を好きになったのか?",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/216921.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_021505_S",
+   "comicNo": 216921,
+   "history": [
+    {
+     "date": "2026-11-17",
+     "label": "第3話②",
+     "title": "第3話②",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000400021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-03",
+     "label": "第3話①",
+     "title": "第3話①",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "第2話②",
+     "title": "第2話②",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000300021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-21",
+     "label": "第2話①",
+     "title": "第2話①",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000300011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-20",
+     "label": "第1話",
+     "title": "第1話",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000200011_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-11-17",
+    "label": "第3話②",
+    "title": "第3話②",
+    "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000400021_E?episodeType=latest"
+   },
+   "paidHashes": null,
+   "error": null
+  },
+  {
    "detailUrl": "https://webcomics.jp/mangacross/452b0e17e1bf3",
    "title": "僕の心のヤバイやつ ラブコメディが始まらない",
    "site": "チャンピオンクロス",
@@ -19151,130 +19431,6 @@
     "label": "第45話",
     "title": "第45話",
     "url": "https://comicpash.jp/episodes/5fe1b7f37a30d"
-   },
-   "paidHashes": null,
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-days/13932016480029480667",
-   "title": "K2",
-   "site": "コミックDAYS",
-   "thumbFile": "data/thumbs/107068.jpg",
-   "publisherUrl": "https://comic-days.com/episode/13932016480029480667",
-   "comicNo": 107068,
-   "history": [
-    {
-     "date": "2026-11-15",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983947538313",
-     "epNo": 532
-    },
-    {
-     "date": "2026-11-01",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983947538305",
-     "epNo": 531
-    },
-    {
-     "date": "2026-10-18",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584077",
-     "epNo": 530
-    },
-    {
-     "date": "2026-10-04",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584073",
-     "epNo": 529
-    },
-    {
-     "date": "2026-09-20",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584070",
-     "epNo": 528
-    },
-    {
-     "date": "2026-09-06",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584067",
-     "epNo": 527
-    },
-    {
-     "date": "2026-08-28",
-     "label": "第1話 消えた傷",
-     "title": "第1話 消えた傷",
-     "url": "https://comic-days.com/episode/13932016480029480667",
-     "epNo": 1
-    },
-    {
-     "date": "2026-08-16",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584064",
-     "epNo": 526
-    },
-    {
-     "date": "2026-08-16",
-     "label": "第25話 継承(後編)",
-     "title": "第25話 継承(後編)",
-     "url": "https://comic-days.com/episode/13932016480029500381",
-     "epNo": 25
-    },
-    {
-     "date": "2026-08-02",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584061",
-     "epNo": 525
-    },
-    {
-     "date": "2026-07-19",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584058",
-     "epNo": 524
-    },
-    {
-     "date": "2026-07-05",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584054",
-     "epNo": 523
-    },
-    {
-     "date": "2026-06-21",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584051",
-     "epNo": 522
-    },
-    {
-     "date": "2026-06-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983379584048",
-     "epNo": 521
-    },
-    {
-     "date": "2026-05-17",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909501894924",
-     "epNo": 520
-    }
-   ],
-   "latest": {
-    "date": "2026-11-15",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://comic-days.com/episode/12207421983947538313",
-    "epNo": 532
    },
    "paidHashes": null,
    "error": null
