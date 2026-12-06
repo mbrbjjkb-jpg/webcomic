@@ -56,7 +56,6 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 LIBRARY_PATH = os.path.join(DATA_DIR, "library.json")
 LATEST_PATH = os.path.join(DATA_DIR, "latest.json")
-RYU_PAID_PATH = os.path.join(DATA_DIR, "ryu_paid.json")
 THUMBS_DIR = os.path.join(DATA_DIR, "thumbs")
 
 # 作品詳細ページ: https://webcomics.jp/<サイト略称>/<作品ID>
@@ -1300,6 +1299,9 @@ def _episode_number_key(entry):
 def select_latest_ryu(history):
     """COMICリュウ用：話数が最大の本編エントリを latest とする。
 
+    リュウは最新話が有料先行で webcomics.jp の履歴に入らず、
+    無料化した話（＝無料の最新話）が履歴に現れるため、履歴中の
+    話数最大がそのまま無料最新になる（詳細は下の節のコメント）。
     話数が読み取れる本編エントリが無ければ None（呼び出し側で
     通常の select_latest にフォールバックする）。同点の場合は
     日付が新しい方を採る。
@@ -1309,8 +1311,6 @@ def select_latest_ryu(history):
     for entry in history or []:
         if is_extra_entry(entry):
             continue
-        if entry.get("paid"):
-            continue  # 有料の話は最新話の候補にしない
         key = _episode_number_key(entry)
         if key is None:
             continue
@@ -1340,111 +1340,24 @@ def select_latest_for_work(history, site, publisher_url):
 
 
 # ---------------------------------------------------------------- COMICリュウの無料／有料
-# COMICリュウは最新話が有料（先行配信）で、その1つ前が無料という
-# 構成が基本（2026-11-15 に本人が3作品ともそうなっていると確認）。
-# 話数最大の話がそのまま最新話の飛び先になると、有料ページに飛んで
-# しまう（『ヒトミ先生の保健室』第109話が有料で無料最新は第108話、
-# 『モンスター娘のいる日常』第97話が有料で無料最新は第96話）。
+# COMICリュウライブの構成（2026-12-06 に公式の話一覧で確認）：
+# 最新話は有料の先行配信で、その1つ前だけが無料、それより古い話は
+# 再び有料に戻る（冒頭3話は常時無料）。webcomics.jp の履歴には
+# 話が無料化したタイミングで現れるため（例：『セントールの悩み』
+# 第215話は2026-10-30公開・第216話が出た2026-11-30に無料化し、
+# 履歴の日付は2026-12-01）、履歴中の話数最大がそのまま無料の
+# 最新話になる。有料の最新話は履歴に含まれないので、有料印や
+# ローテーション判定は不要（select_latest_ryu の話数最大選択だけ
+# で足りる）。
 #
-# 当初は公式の作品ページから無料／有料を自動で読み取る方式を実装
-# したが、COMICリュウはチェック実行環境（GitHub Actions）からの
-# アクセスを通信環境ごと制限しており（urllib・curl・プロキシ経由
-# すべて「アクセスを制限しております」ページか403）、自動取得は
-# 不可能と判明した（2026-11-15）。そのため、有料の話は手動リスト
-# data/ryu_paid.json（話URLのhashの一覧）で管理し、チェッカーは
-# それを参照して履歴エントリに "paid": true の印を付ける方式に
-# 切り替えた（本人が方式を承認）。最新話の選択は、無料の話の中
-# から話数最大を選ぶ（select_latest_ryu）。リストから外れた話の
-# 印は消えるので、無料化した話は次回チェックで対象に戻る。
-#
-# 新しい話への追従は自動ローテーションで行う：作品ごとの有料集合は
-# latest.json の各作品に "paidHashes" として持ち越し、話数最大の話
-# が前回から変わっていたら（＝新しい話が出たら）「新しい最大話が
-# 有料、それまでの有料話は無料化」とみなして集合を入れ替える
-# （ryu_paid_state_for_work）。ryu_paid.json は初回の種と、状態が
-# 失われたときの再投入用になる。
-
-_RYU_EPISODE_HASH_RE = re.compile(r"/episodes/([0-9a-f]+)")
-
-
-def load_ryu_paid_hashes(path=None):
-    """data/ryu_paid.json から有料話の hash 集合を読む。無ければ空集合。"""
-    data = read_json(path or RYU_PAID_PATH, {"paid": []})
-    hashes = set()
-    for item in data.get("paid", []) or []:
-        if isinstance(item, dict):
-            h = item.get("hash")
-        else:
-            h = item
-        if h:
-            hashes.add(str(h))
-    return hashes
-
-
-def apply_ryu_paid_list(history, paid_hashes):
-    """履歴エントリに有料の印を付ける。(履歴, 有料件数) を返す。
-
-    paid_hashes は load_ryu_paid_hashes の結果（話URLのhash集合）。
-    リストに無い話からは印を外す（無料化・リスト修正に追従するため）。
-    """
-    paid = 0
-    for entry in history or []:
-        m = _RYU_EPISODE_HASH_RE.search(entry.get("url") or "")
-        is_paid = bool(m) and m.group(1) in paid_hashes
-        if is_paid:
-            if not entry.get("paid"):
-                entry["paid"] = True
-            paid += 1
-        elif entry.get("paid"):
-            del entry["paid"]
-    return history, paid
-
-
-def _entry_hash(entry):
-    m = _RYU_EPISODE_HASH_RE.search((entry or {}).get("url") or "")
-    return m.group(1) if m else None
-
-
-def _max_numbered_entry(history):
-    """本編で話数が最大のエントリ（無ければ None）。"""
-    best = None
-    best_key = None
-    for entry in history or []:
-        if is_extra_entry(entry):
-            continue
-        key = _episode_number_key(entry)
-        if key is None:
-            continue
-        if best_key is None or key > best_key:
-            best, best_key = entry, key
-    return best
-
-
-def ryu_paid_state_for_work(prev_work, history, seed_hashes):
-    """作品ごとの有料hash集合を決める。(集合, ローテーション有無) を返す。
-
-    前回結果に "paidHashes" があれば引き継ぎ、無ければ種リスト
-    （data/ryu_paid.json）のうち、この作品の履歴に現れるものを
-    初期値にする。その上で、話数最大の話が前回から変わっていたら
-    （＝新しい話が出たら）ローテーションする：新しい最大話を有料
-    とし、それまでの有料話は無料化したものとして集合から外す。
-    新しい話が2話以上まとめて出た場合も、最大話だけが有料で
-    その1つ前が無料最新になるため、この入れ替えで合う。
-    """
-    prev_history = (prev_work or {}).get("history") or []
-    carried = (prev_work or {}).get("paidHashes")
-    if carried is None:
-        hist_hashes = {_entry_hash(e) for e in history or []}
-        paid = {h for h in seed_hashes if h in hist_hashes}
-    else:
-        paid = set(carried)
-    cur_hash = _entry_hash(_max_numbered_entry(history))
-    prev_hash = _entry_hash(_max_numbered_entry(prev_history))
-    rotated = False
-    if cur_hash and prev_hash and cur_hash != prev_hash:
-        paid = {cur_hash}
-        rotated = True
-    return paid, rotated
+# 2026-11-15〜12-06 の間は逆の解釈で運用していた：2026年9月の
+# サイト移行時に有料話（ヒトミ第109話・モンスター娘第97話など）
+# が履歴へ一括投入されていたため「履歴の最大話＝有料」と誤認し、
+# 手動リスト＋自動ローテーションで最大話に有料印を付けていた。
+# その結果、新しく無料化した話が履歴に現れるたびに有料扱いされ、
+# リンクが1つ前の話（すでに有料に戻った話）を指していた。
+# 本人の指摘（2026-12-06）で実態を確認し、有料印の仕組みごと
+# 撤去した。data/ryu_paid.json は使われていない。
 
 
 # ---------------------------------------------------------------- 判定ヘルパ
@@ -1532,10 +1445,6 @@ def main():
 
     # v2〜v3 の暫定デバッグファイルが残っていれば掃除する
     cleanup_debug_files()
-
-    # COMICリュウの有料話リスト（手動管理。詳細は有料リストの節）
-    ryu_paid_seed = load_ryu_paid_hashes()
-    print(f"[checker] ryu paid list: {len(ryu_paid_seed)} episode(s)")
 
     library = read_json(LIBRARY_PATH, {"version": 1, "works": {}, "added": []})
     added_urls = []
@@ -1675,18 +1584,6 @@ def main():
         history = mark_extra_entries(history)
         extra_entries_total += sum(1 for h in history if h.get("extra"))
 
-        # COMICリュウ：有料リスト＋自動ローテーションで履歴に有料の印を
-        # 付ける（最新話の選択とアプリの飛び先で使う）。作品ごとの
-        # 有料集合は paidHashes として結果に持ち越す
-        work_paid_hashes = None
-        if history and is_ryu_work(site, publisher_url):
-            paid_set, rotated = ryu_paid_state_for_work(
-                prev, history, ryu_paid_seed)
-            history, _n_paid = apply_ryu_paid_list(history, paid_set)
-            work_paid_hashes = sorted(paid_set)
-            if rotated:
-                print(f"[checker] ryu paid rotated: {title}")
-
         # サムネイル（無ければダウンロード）
         thumb_file = None
         fname = thumb_filename(thumb_url)
@@ -1722,9 +1619,6 @@ def main():
                 # 告知等の非本編でも、本編の最新話を指すようにする）。
                 # COMICリュウは再掲で日付順が崩れるため話数最大を優先
                 "latest": select_latest_for_work(history, site, publisher_url),
-                # COMICリュウ作品のみ：有料集合の持ち越し（次回チェックの
-                # ローテーション判定に使う。他サイトは null）
-                "paidHashes": work_paid_hashes,
                 "error": error,
             }
         )
