@@ -1246,6 +1246,21 @@ def mark_extra_entries(history):
     return out
 
 
+def strip_stale_paid_flags(history):
+    """履歴エントリの有料の印を落とす。落とした件数を返す。
+
+    有料の印を毎回付け直すのはコミックDAYSだけ（enrich_days_history）。
+    それ以外のサイトで引き継ぎ履歴に残っている印は旧仕様の残骸
+    （COMICリュウの有料判定は2026-12-06に撤去）なので、残すと
+    アプリ側が読了位置を進められず未読カードが消えなくなる。
+    """
+    removed = 0
+    for entry in history or []:
+        if isinstance(entry, dict) and entry.pop("paid", None):
+            removed += 1
+    return removed
+
+
 def select_latest(history):
     """latest（最新話表示用）に使うエントリを選ぶ。
 
@@ -1576,6 +1591,11 @@ def main():
             history, n_filled = enrich_days_history(
                 history, publisher_url, today)
             mangaone_filled_total += n_filled
+
+        # 有料の印の残骸除去：DAYS以外では印を落とす（詳細は
+        # strip_stale_paid_flags のコメント）
+        if history and not is_days_work(site, publisher_url):
+            strip_stale_paid_flags(history)
 
         # 非本編の分類（案2）：履歴が確定した最終ステップとして、
         # イラスト・告知等の「話でない更新」に印を付ける。履歴自体と
