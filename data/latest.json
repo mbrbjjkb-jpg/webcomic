@@ -1,7 +1,438 @@
 {
- "checkedAt": "2026-12-07T07:20:19+09:00",
+ "checkedAt": "2026-12-07T12:49:02+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comic-days/10834108156636827831",
+   "title": "あらくれお嬢様はもんもんしている",
+   "site": "コミックDAYS",
+   "thumbFile": "data/thumbs/83978.jpg",
+   "publisherUrl": "https://comic-days.com/episode/10834108156636827831",
+   "comicNo": 83978,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983804675375"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983804675370"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983804675365"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983804675360"
+    },
+    {
+     "date": "2026-09-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983804675352"
+    },
+    {
+     "date": "2026-09-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508195"
+    },
+    {
+     "date": "2026-08-24",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508189"
+    },
+    {
+     "date": "2026-08-10",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508175"
+    },
+    {
+     "date": "2026-07-20",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508167"
+    },
+    {
+     "date": "2026-07-06",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508162"
+    },
+    {
+     "date": "2026-06-22",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508155"
+    },
+    {
+     "date": "2026-06-01",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508148"
+    },
+    {
+     "date": "2026-05-18",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508142"
+    },
+    {
+     "date": "2026-05-11",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909806508131"
+    },
+    {
+     "date": "2026-04-30",
+     "label": "単行本宣伝話",
+     "title": "単行本宣伝話",
+     "url": "https://comic-days.com/episode/2550689798303147021",
+     "extra": true
+    }
+   ],
+   "latest": {
+    "date": "2026-12-07",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://comic-days.com/episode/12207421983804675375"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_000547_S",
+   "title": "世界最高の暗殺者、異世界貴族に転生する",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/90737.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_000547_S",
+   "comicNo": 90737,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "label": "第46話-2",
+     "title": "第46話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005100021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "第46話-1",
+     "title": "第46話-1",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005100011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "第45話-2",
+     "title": "第45話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005000021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-28",
+     "label": "第45話-1",
+     "title": "第45話-1",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005000011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-17",
+     "label": "第44話-2",
+     "title": "第44話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004900021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-20",
+     "label": "第44話-1",
+     "title": "第44話-1",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004900011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-15",
+     "label": "第43話-2",
+     "title": "第43話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004800021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-01",
+     "label": "第43話-1",
+     "title": "第43話-1",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004800011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-04-13",
+     "label": "第42話-2",
+     "title": "第42話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004700021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-03-30",
+     "label": "第42話-1",
+     "title": "第42話-1",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004700011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-02-02",
+     "label": "第41話-2",
+     "title": "第41話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004600021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-01-26",
+     "label": "第41話-1",
+     "title": "第41話-1",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004600011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-12-15",
+     "label": "第40話-2",
+     "title": "第40話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004500021_E?episodeType=latest"
+    },
+    {
+     "date": "2025-11-24",
+     "label": "第2話-1",
+     "title": "第2話-1",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470000300011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-10-06",
+     "label": "第39話-2",
+     "title": "第39話-2",
+     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004400021_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-07",
+    "label": "第46話-2",
+    "title": "第46話-2",
+    "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005100021_E?episodeType=latest"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/magapoke/02538",
+   "title": "まやか姉さんは噓がつけない",
+   "site": "マガポケ",
+   "thumbFile": "data/thumbs/174656.jpg",
+   "publisherUrl": "https://pocket.shonenmagazine.com/title/02538",
+   "comicNo": 174656,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/02538/episode/405741"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/02538/episode/404328"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/02538/episode/403725"
+    },
+    {
+     "date": "2025-06-06",
+     "label": "【休載のお知らせ】",
+     "title": "【休載のお知らせ】",
+     "url": "https://pocket.shonenmagazine.com/title/02538/episode/405741",
+     "extra": true
+    },
+    {
+     "date": "2025-06-06",
+     "label": "【第8話】まやかと学校見学",
+     "title": "【第8話】まやかと学校見学",
+     "url": "https://pocket.shonenmagazine.com/title/02538/episode/404328"
+    },
+    {
+     "date": "2025-06-06",
+     "label": "【第7話】ラムネは噓の味",
+     "title": "【第7話】ラムネは噓の味",
+     "url": "https://pocket.shonenmagazine.com/title/02538/episode/403725"
+    },
+    {
+     "date": "2024-11-17",
+     "label": "【休載のお知らせ】",
+     "title": "【休載のお知らせ】",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964824265434",
+     "extra": true
+    },
+    {
+     "date": "2024-11-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964734352034"
+    },
+    {
+     "date": "2024-10-17",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964668845772"
+    },
+    {
+     "date": "2024-10-03",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964642517293"
+    },
+    {
+     "date": "2024-09-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964640126371"
+    },
+    {
+     "date": "2024-09-19",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964557358650"
+    },
+    {
+     "date": "2024-09-12",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964519015486"
+    },
+    {
+     "date": "2024-09-05",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964490887404"
+    },
+    {
+     "date": "2024-08-29",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/episode/2550912964490887387"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-07",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://pocket.shonenmagazine.com/title/02538/episode/405741"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/gardo/3269754496561198824",
+   "title": "サラリーマンが異世界に行ったら四天王になった話",
+   "site": "コミックガルド",
+   "thumbFile": "data/thumbs/98392.jpg",
+   "publisherUrl": "https://comic-gardo.com/episode/3269754496561198824",
+   "comicNo": 98392,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "label": "第129話「魔王軍最高の頭脳」",
+     "title": "第129話「魔王軍最高の頭脳」",
+     "url": "https://comic-gardo.com/episode/12207421984383892527"
+    },
+    {
+     "date": "2026-11-09",
+     "label": "第128話「塔の外の秘密」",
+     "title": "第128話「塔の外の秘密」",
+     "url": "https://comic-gardo.com/episode/12207421984317346661"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "第127話「朝日が昇り、扉が開かれる」",
+     "title": "第127話「朝日が昇り、扉が開かれる」",
+     "url": "https://comic-gardo.com/episode/12207421984217047501"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "第126話「七色の光」",
+     "title": "第126話「七色の光」",
+     "url": "https://comic-gardo.com/episode/12207421984157381487"
+    },
+    {
+     "date": "2026-09-14",
+     "label": "第125話「起死回生の一歩」",
+     "title": "第125話「起死回生の一歩」",
+     "url": "https://comic-gardo.com/episode/12207421984094260353"
+    },
+    {
+     "date": "2026-08-31",
+     "label": "第124話「よみがえる砲台」(2)",
+     "title": "第124話「よみがえる砲台」(2)",
+     "url": "https://comic-gardo.com/episode/12207421984005617190"
+    },
+    {
+     "date": "2026-08-17",
+     "label": "第124話「よみがえる砲台」(1)",
+     "title": "第124話「よみがえる砲台」(1)",
+     "url": "https://comic-gardo.com/episode/12207421983943928501"
+    },
+    {
+     "date": "2026-07-27",
+     "label": "第123話「厄災の傀儡」",
+     "title": "第123話「厄災の傀儡」",
+     "url": "https://comic-gardo.com/episode/12207421983861465138"
+    },
+    {
+     "date": "2026-07-20",
+     "label": "第122話「怨嗟の衝動」",
+     "title": "第122話「怨嗟の衝動」",
+     "url": "https://comic-gardo.com/episode/12207421983750131319"
+    },
+    {
+     "date": "2026-06-22",
+     "label": "第121話「美しい国」",
+     "title": "第121話「美しい国」",
+     "url": "https://comic-gardo.com/episode/12207421983659670776"
+    },
+    {
+     "date": "2026-05-25",
+     "label": "第120話「敵と仲間を分かつ心」",
+     "title": "第120話「敵と仲間を分かつ心」",
+     "url": "https://comic-gardo.com/episode/12207421983588315688"
+    },
+    {
+     "date": "2026-05-04",
+     "label": "第119話 「4属性の鎧」",
+     "title": "第119話 「4属性の鎧」",
+     "url": "https://comic-gardo.com/episode/12207421983503250987"
+    },
+    {
+     "date": "2026-04-13",
+     "label": "第118話「黒の塔の秘密」",
+     "title": "第118話「黒の塔の秘密」",
+     "url": "https://comic-gardo.com/episode/12207421983432948594"
+    },
+    {
+     "date": "2026-03-23",
+     "label": "第117話「この国の娯楽」",
+     "title": "第117話「この国の娯楽」",
+     "url": "https://comic-gardo.com/episode/12207421983379070318"
+    },
+    {
+     "date": "2026-03-02",
+     "label": "第116話「明かされた真実」",
+     "title": "第116話「明かされた真実」",
+     "url": "https://comic-gardo.com/episode/2551460910070464183"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-07",
+    "label": "第129話「魔王軍最高の頭脳」",
+    "title": "第129話「魔王軍最高の頭脳」",
+    "url": "https://comic-gardo.com/episode/12207421984383892527"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/magapoke/03021",
    "title": "普通の本はありません!",
@@ -921,7 +1352,7 @@
    "comicNo": 107068,
    "history": [
     {
-     "date": "2026-12-07",
+     "date": "2026-12-06",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421983947538316",
@@ -1027,7 +1458,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-07",
+    "date": "2026-12-06",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983947538316",
@@ -1044,7 +1475,7 @@
    "comicNo": 103123,
    "history": [
     {
-     "date": "2026-12-07",
+     "date": "2026-12-06",
      "label": "12/6 更新",
      "title": "12/6 更新",
      "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/261"
@@ -1135,7 +1566,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-07",
+    "date": "2026-12-06",
     "label": "12/6 更新",
     "title": "12/6 更新",
     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/261"
@@ -19033,113 +19464,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_000547_S",
-   "title": "世界最高の暗殺者、異世界貴族に転生する",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/90737.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_000547_S",
-   "comicNo": 90737,
-   "history": [
-    {
-     "date": "2026-11-16",
-     "label": "第46話-1",
-     "title": "第46話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005100011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-26",
-     "label": "第45話-2",
-     "title": "第45話-2",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005000021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-28",
-     "label": "第45話-1",
-     "title": "第45話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005000011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-17",
-     "label": "第44話-2",
-     "title": "第44話-2",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004900021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-20",
-     "label": "第44話-1",
-     "title": "第44話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004900011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-15",
-     "label": "第43話-2",
-     "title": "第43話-2",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004800021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-01",
-     "label": "第43話-1",
-     "title": "第43話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004800011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-04-13",
-     "label": "第42話-2",
-     "title": "第42話-2",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004700021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-03-30",
-     "label": "第42話-1",
-     "title": "第42話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004700011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-02-02",
-     "label": "第41話-2",
-     "title": "第41話-2",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004600021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-01-26",
-     "label": "第41話-1",
-     "title": "第41話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004600011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-12-15",
-     "label": "第40話-2",
-     "title": "第40話-2",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004500021_E?episodeType=latest"
-    },
-    {
-     "date": "2025-11-24",
-     "label": "第2話-1",
-     "title": "第2話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470000300011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-10-06",
-     "label": "第39話-2",
-     "title": "第39話-2",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004400021_E?episodeType=latest"
-    },
-    {
-     "date": "2025-09-15",
-     "label": "第39話-1",
-     "title": "第39話-1",
-     "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470004400011_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-16",
-    "label": "第46話-1",
-    "title": "第46話-1",
-    "url": "https://comic-walker.com/detail/KC_000547_S/episodes/KC_0005470005100011_E?episodeType=latest"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/comicpash/10dda680f7062",
    "title": "え、社内システム全てワンオペしている私を解雇ですか?",
    "site": "コミックPASH! neo",
@@ -21772,113 +22096,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/gardo/3269754496561198824",
-   "title": "サラリーマンが異世界に行ったら四天王になった話",
-   "site": "コミックガルド",
-   "thumbFile": "data/thumbs/98392.jpg",
-   "publisherUrl": "https://comic-gardo.com/episode/3269754496561198824",
-   "comicNo": 98392,
-   "history": [
-    {
-     "date": "2026-11-09",
-     "label": "第128話「塔の外の秘密」",
-     "title": "第128話「塔の外の秘密」",
-     "url": "https://comic-gardo.com/episode/12207421984317346661"
-    },
-    {
-     "date": "2026-10-19",
-     "label": "第127話「朝日が昇り、扉が開かれる」",
-     "title": "第127話「朝日が昇り、扉が開かれる」",
-     "url": "https://comic-gardo.com/episode/12207421984217047501"
-    },
-    {
-     "date": "2026-10-05",
-     "label": "第126話「七色の光」",
-     "title": "第126話「七色の光」",
-     "url": "https://comic-gardo.com/episode/12207421984157381487"
-    },
-    {
-     "date": "2026-09-14",
-     "label": "第125話「起死回生の一歩」",
-     "title": "第125話「起死回生の一歩」",
-     "url": "https://comic-gardo.com/episode/12207421984094260353"
-    },
-    {
-     "date": "2026-08-31",
-     "label": "第124話「よみがえる砲台」(2)",
-     "title": "第124話「よみがえる砲台」(2)",
-     "url": "https://comic-gardo.com/episode/12207421984005617190"
-    },
-    {
-     "date": "2026-08-17",
-     "label": "第124話「よみがえる砲台」(1)",
-     "title": "第124話「よみがえる砲台」(1)",
-     "url": "https://comic-gardo.com/episode/12207421983943928501"
-    },
-    {
-     "date": "2026-07-27",
-     "label": "第123話「厄災の傀儡」",
-     "title": "第123話「厄災の傀儡」",
-     "url": "https://comic-gardo.com/episode/12207421983861465138"
-    },
-    {
-     "date": "2026-07-20",
-     "label": "第122話「怨嗟の衝動」",
-     "title": "第122話「怨嗟の衝動」",
-     "url": "https://comic-gardo.com/episode/12207421983750131319"
-    },
-    {
-     "date": "2026-06-22",
-     "label": "第121話「美しい国」",
-     "title": "第121話「美しい国」",
-     "url": "https://comic-gardo.com/episode/12207421983659670776"
-    },
-    {
-     "date": "2026-05-25",
-     "label": "第120話「敵と仲間を分かつ心」",
-     "title": "第120話「敵と仲間を分かつ心」",
-     "url": "https://comic-gardo.com/episode/12207421983588315688"
-    },
-    {
-     "date": "2026-05-04",
-     "label": "第119話 「4属性の鎧」",
-     "title": "第119話 「4属性の鎧」",
-     "url": "https://comic-gardo.com/episode/12207421983503250987"
-    },
-    {
-     "date": "2026-04-13",
-     "label": "第118話「黒の塔の秘密」",
-     "title": "第118話「黒の塔の秘密」",
-     "url": "https://comic-gardo.com/episode/12207421983432948594"
-    },
-    {
-     "date": "2026-03-23",
-     "label": "第117話「この国の娯楽」",
-     "title": "第117話「この国の娯楽」",
-     "url": "https://comic-gardo.com/episode/12207421983379070318"
-    },
-    {
-     "date": "2026-03-02",
-     "label": "第116話「明かされた真実」",
-     "title": "第116話「明かされた真実」",
-     "url": "https://comic-gardo.com/episode/2551460910070464183"
-    },
-    {
-     "date": "2026-02-16",
-     "label": "第115話「アーサーの再起」",
-     "title": "第115話「アーサーの再起」",
-     "url": "https://comic-gardo.com/episode/2551460910018618501"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-09",
-    "label": "第128話「塔の外の秘密」",
-    "title": "第128話「塔の外の秘密」",
-    "url": "https://comic-gardo.com/episode/12207421984317346661"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/pixiv-comic/7460",
    "title": "娘じゃなくて私が好きなの!?",
    "site": "pixivコミック",
@@ -22625,114 +22842,6 @@
     "label": "Karte.5 僕は遭遇した",
     "title": "Karte.5 僕は遭遇した",
     "url": "https://championcross.jp/episodes/8c5f09aaf8707"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-days/10834108156636827831",
-   "title": "あらくれお嬢様はもんもんしている",
-   "site": "コミックDAYS",
-   "thumbFile": "data/thumbs/83978.jpg",
-   "publisherUrl": "https://comic-days.com/episode/10834108156636827831",
-   "comicNo": 83978,
-   "history": [
-    {
-     "date": "2026-11-02",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983804675370"
-    },
-    {
-     "date": "2026-10-19",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983804675365"
-    },
-    {
-     "date": "2026-10-05",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983804675360"
-    },
-    {
-     "date": "2026-09-21",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421983804675352"
-    },
-    {
-     "date": "2026-09-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508195"
-    },
-    {
-     "date": "2026-08-24",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508189"
-    },
-    {
-     "date": "2026-08-10",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508175"
-    },
-    {
-     "date": "2026-07-20",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508167"
-    },
-    {
-     "date": "2026-07-06",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508162"
-    },
-    {
-     "date": "2026-06-22",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508155"
-    },
-    {
-     "date": "2026-06-01",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508148"
-    },
-    {
-     "date": "2026-05-18",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508142"
-    },
-    {
-     "date": "2026-05-11",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508131"
-    },
-    {
-     "date": "2026-04-30",
-     "label": "単行本宣伝話",
-     "title": "単行本宣伝話",
-     "url": "https://comic-days.com/episode/2550689798303147021",
-     "extra": true
-    },
-    {
-     "date": "2026-04-20",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909806508122"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-02",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://comic-days.com/episode/12207421983804675370"
    },
    "error": null
   },
@@ -29847,97 +29956,6 @@
     "label": "Round32",
     "title": "Round32",
     "url": "https://comic-walker.com/detail/KC_003463_S/episodes/KC_0034630004200011_E?episodeType=latest"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/magapoke/02538",
-   "title": "まやか姉さんは噓がつけない",
-   "site": "マガポケ",
-   "thumbFile": "data/thumbs/174656.jpg",
-   "publisherUrl": "https://pocket.shonenmagazine.com/title/02538",
-   "comicNo": 174656,
-   "history": [
-    {
-     "date": "2025-06-06",
-     "label": "【休載のお知らせ】",
-     "title": "【休載のお知らせ】",
-     "url": "https://pocket.shonenmagazine.com/title/02538/episode/405741",
-     "extra": true
-    },
-    {
-     "date": "2025-06-06",
-     "label": "【第8話】まやかと学校見学",
-     "title": "【第8話】まやかと学校見学",
-     "url": "https://pocket.shonenmagazine.com/title/02538/episode/404328"
-    },
-    {
-     "date": "2025-06-06",
-     "label": "【第7話】ラムネは噓の味",
-     "title": "【第7話】ラムネは噓の味",
-     "url": "https://pocket.shonenmagazine.com/title/02538/episode/403725"
-    },
-    {
-     "date": "2024-11-17",
-     "label": "【休載のお知らせ】",
-     "title": "【休載のお知らせ】",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964824265434",
-     "extra": true
-    },
-    {
-     "date": "2024-11-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964734352034"
-    },
-    {
-     "date": "2024-10-17",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964668845772"
-    },
-    {
-     "date": "2024-10-03",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964642517293"
-    },
-    {
-     "date": "2024-09-26",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964640126371"
-    },
-    {
-     "date": "2024-09-19",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964557358650"
-    },
-    {
-     "date": "2024-09-12",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964519015486"
-    },
-    {
-     "date": "2024-09-05",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964490887404"
-    },
-    {
-     "date": "2024-08-29",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/episode/2550912964490887387"
-    }
-   ],
-   "latest": {
-    "date": "2025-06-06",
-    "label": "【第8話】まやかと学校見学",
-    "title": "【第8話】まやかと学校見学",
-    "url": "https://pocket.shonenmagazine.com/title/02538/episode/404328"
    },
    "error": null
   },
