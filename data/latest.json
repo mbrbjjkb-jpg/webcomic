@@ -1,7 +1,329 @@
 {
- "checkedAt": "2026-12-16T18:28:36+09:00",
+ "checkedAt": "2026-12-17T07:35:12+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comicbushi/66994e3cc9cde",
+   "title": "目の前の惨劇で前世を思い出したけど、あまりにも問題山積みでいっぱいいっぱいです。",
+   "site": "コミックグロウル",
+   "thumbFile": "data/thumbs/178133.jpg",
+   "publisherUrl": "https://comic-growl.com/series/66994e3cc9cde",
+   "comicNo": 178133,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "label": "21-②",
+     "title": "21-②",
+     "url": "https://comic-growl.com/episodes/b8cbd3f39f3ff"
+    },
+    {
+     "date": "2026-12-04",
+     "label": "21-①",
+     "title": "21-①",
+     "url": "https://comic-growl.com/episodes/216bace771315"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "20-②",
+     "title": "20-②",
+     "url": "https://comic-growl.com/episodes/fc5fb51300124"
+    },
+    {
+     "date": "2026-11-05",
+     "label": "20-①",
+     "title": "20-①",
+     "url": "https://comic-growl.com/episodes/31a3c6ab9545a"
+    },
+    {
+     "date": "2026-10-21",
+     "label": "19-②",
+     "title": "19-②",
+     "url": "https://comic-growl.com/episodes/032b9bd2ba4d2"
+    },
+    {
+     "date": "2026-10-17",
+     "label": "19-①",
+     "title": "19-①",
+     "url": "https://comic-growl.com/episodes/a0a5aa802deab"
+    },
+    {
+     "date": "2026-09-04",
+     "label": "特別イラスト②",
+     "title": "特別イラスト②",
+     "url": "https://comic-growl.com/episodes/c73bfff90ff72",
+     "extra": true
+    },
+    {
+     "date": "2026-08-23",
+     "label": "18-②",
+     "title": "18-②",
+     "url": "https://comic-growl.com/episodes/7c4333e0f18df"
+    },
+    {
+     "date": "2026-08-05",
+     "label": "18-①",
+     "title": "18-①",
+     "url": "https://comic-growl.com/episodes/f2f2fcbdb7123"
+    },
+    {
+     "date": "2026-07-15",
+     "label": "17-②",
+     "title": "17-②",
+     "url": "https://comic-growl.com/episodes/1dfce59dcf98e"
+    },
+    {
+     "date": "2026-07-07",
+     "label": "17-①",
+     "title": "17-①",
+     "url": "https://comic-growl.com/episodes/7c003819ecc2f"
+    },
+    {
+     "date": "2026-06-19",
+     "label": "16-②",
+     "title": "16-②",
+     "url": "https://comic-growl.com/episodes/9005f35897f0d"
+    },
+    {
+     "date": "2026-06-08",
+     "label": "16-①",
+     "title": "16-①",
+     "url": "https://comic-growl.com/episodes/09ac1166c9e77"
+    },
+    {
+     "date": "2026-05-22",
+     "label": "15-②",
+     "title": "15-②",
+     "url": "https://comic-growl.com/episodes/35027dc8e8625"
+    },
+    {
+     "date": "2026-05-07",
+     "label": "15-①",
+     "title": "15-①",
+     "url": "https://comic-growl.com/episodes/658403b22d642"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "label": "21-②",
+    "title": "21-②",
+    "url": "https://comic-growl.com/episodes/b8cbd3f39f3ff"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-fuz/3542",
+   "title": "チハヤリスタート!",
+   "site": "COMIC FUZ",
+   "thumbFile": "data/thumbs/172771.jpg",
+   "publisherUrl": "https://comic-fuz.com/manga/3542",
+   "comicNo": 172771,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "label": "2026/12/17更新",
+     "title": "2026/12/17更新",
+     "url": "https://comic-fuz.com/manga/viewer/82429"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "2026/12/10更新",
+     "title": "2026/12/10更新",
+     "url": "https://comic-fuz.com/manga/viewer/82258"
+    },
+    {
+     "date": "2026-12-03",
+     "label": "2026/12/03更新",
+     "title": "2026/12/03更新",
+     "url": "https://comic-fuz.com/manga/viewer/82255"
+    },
+    {
+     "date": "2026-11-19",
+     "label": "2026/11/19更新",
+     "title": "2026/11/19更新",
+     "url": "https://comic-fuz.com/manga/viewer/82000"
+    },
+    {
+     "date": "2026-11-12",
+     "label": "2026/11/12更新",
+     "title": "2026/11/12更新",
+     "url": "https://comic-fuz.com/manga/viewer/81712"
+    },
+    {
+     "date": "2026-11-05",
+     "label": "2026/11/05更新",
+     "title": "2026/11/05更新",
+     "url": "https://comic-fuz.com/manga/viewer/81709"
+    },
+    {
+     "date": "2026-10-29",
+     "label": "2026/10/29更新",
+     "title": "2026/10/29更新",
+     "url": "https://comic-fuz.com/manga/viewer/81196"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "2026/10/22更新",
+     "title": "2026/10/22更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-15",
+     "label": "2026/10/15更新",
+     "title": "2026/10/15更新",
+     "url": "https://comic-fuz.com/manga/viewer/80761"
+    },
+    {
+     "date": "2026-10-08",
+     "label": "2026/10/08更新",
+     "title": "2026/10/08更新",
+     "url": "https://comic-fuz.com/manga/viewer/81151"
+    },
+    {
+     "date": "2026-10-01",
+     "label": "2026/10/01更新",
+     "title": "2026/10/01更新",
+     "url": "https://comic-fuz.com/manga/viewer/80758"
+    },
+    {
+     "date": "2026-09-24",
+     "label": "2026/09/24更新",
+     "title": "2026/09/24更新",
+     "url": "https://comic-fuz.com/manga/viewer/80638"
+    },
+    {
+     "date": "2026-09-17",
+     "label": "2026/09/17更新",
+     "title": "2026/09/17更新",
+     "url": "https://comic-fuz.com/manga/viewer/80635"
+    },
+    {
+     "date": "2026-09-10",
+     "label": "2026/09/10更新",
+     "title": "2026/09/10更新",
+     "url": "https://comic-fuz.com/manga/viewer/80122"
+    },
+    {
+     "date": "2026-09-03",
+     "label": "2026/09/03更新",
+     "title": "2026/09/03更新",
+     "url": "https://comic-fuz.com/manga/viewer/79703"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "label": "2026/12/17更新",
+    "title": "2026/12/17更新",
+    "url": "https://comic-fuz.com/manga/viewer/82429"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/tonarinoyj/13932016480028985383",
+   "title": "ワンパンマン",
+   "site": "となりのヤングジャンプ",
+   "thumbFile": "data/thumbs/322.jpg",
+   "publisherUrl": "https://tonarinoyj.jp/episode/13932016480028985383",
+   "comicNo": 322,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "label": "12.16(水)",
+     "title": "12.16(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984664181134"
+    },
+    {
+     "date": "2026-12-03",
+     "label": "12.02(水)",
+     "title": "12.02(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984603368560"
+    },
+    {
+     "date": "2026-11-19",
+     "label": "11.18(水)",
+     "title": "11.18(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984536516748"
+    },
+    {
+     "date": "2026-11-05",
+     "label": "11.04(水)",
+     "title": "11.04(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984477313965"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "10.21(水)",
+     "title": "10.21(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984402522227"
+    },
+    {
+     "date": "2026-10-08",
+     "label": "10.07(水)",
+     "title": "10.07(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984346359674"
+    },
+    {
+     "date": "2026-09-24",
+     "label": "09.23(水)",
+     "title": "09.23(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984252262240"
+    },
+    {
+     "date": "2026-09-10",
+     "label": "09.09(水)",
+     "title": "09.09(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984214112687"
+    },
+    {
+     "date": "2026-08-27",
+     "label": "08.26(水)",
+     "title": "08.26(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984148777688"
+    },
+    {
+     "date": "2026-08-13",
+     "label": "08.12(水)",
+     "title": "08.12(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984090138482"
+    },
+    {
+     "date": "2026-07-30",
+     "label": "07.29(水)",
+     "title": "07.29(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421984027809074"
+    },
+    {
+     "date": "2026-07-16",
+     "label": "07.15(水)",
+     "title": "07.15(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421983970095493"
+    },
+    {
+     "date": "2026-07-02",
+     "label": "07.01(水)",
+     "title": "07.01(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421983914398381"
+    },
+    {
+     "date": "2026-06-18",
+     "label": "06.17(水)",
+     "title": "06.17(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421983858673174"
+    },
+    {
+     "date": "2026-06-04",
+     "label": "06.03(水)",
+     "title": "06.03(水)",
+     "url": "https://tonarinoyj.jp/episode/12207421983782428034"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-17",
+    "label": "12.16(水)",
+    "title": "12.16(水)",
+    "url": "https://tonarinoyj.jp/episode/12207421984664181134"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/seiga/40386",
    "title": "実は俺、最強でした?",
@@ -118,7 +440,7 @@
    "comicNo": 167262,
    "history": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421984183262214",
@@ -224,7 +546,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421984183262214",
@@ -241,7 +563,7 @@
    "comicNo": 163810,
    "history": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "label": "12.16(水)",
      "title": "12.16(水)",
      "url": "https://tonarinoyj.jp/episode/12207421984633758676"
@@ -332,7 +654,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "label": "12.16(水)",
     "title": "12.16(水)",
     "url": "https://tonarinoyj.jp/episode/12207421984633758676"
@@ -348,7 +670,7 @@
    "comicNo": 38935,
    "history": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "label": "12 月 16 日 水",
      "title": "12 月 16 日 水",
      "url": null
@@ -439,7 +761,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "label": "12 月 16 日 水",
     "title": "12 月 16 日 水",
     "url": null
@@ -5705,6 +6027,126 @@
    "error": null
   },
   {
+   "detailUrl": "https://webcomics.jp/comic-days/316112896881131665",
+   "title": "波うららかに、めおと日和",
+   "site": "コミックDAYS",
+   "thumbFile": "data/thumbs/141123.jpg",
+   "publisherUrl": "https://comic-days.com/episode/316112896881131665",
+   "comicNo": 141123,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421984144011693",
+     "epNo": 94
+    },
+    {
+     "date": "2026-11-27",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583940",
+     "epNo": 93
+    },
+    {
+     "date": "2026-11-13",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421984416448339"
+    },
+    {
+     "date": "2026-10-30",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583936"
+    },
+    {
+     "date": "2026-10-23",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583931",
+     "epNo": 92
+    },
+    {
+     "date": "2026-10-16",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583927",
+     "epNo": 91
+    },
+    {
+     "date": "2026-10-02",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983966027010"
+    },
+    {
+     "date": "2026-09-18",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583923",
+     "epNo": 90
+    },
+    {
+     "date": "2026-09-04",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583919",
+     "epNo": 89
+    },
+    {
+     "date": "2026-08-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583913",
+     "epNo": 88
+    },
+    {
+     "date": "2026-08-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583907",
+     "epNo": 87
+    },
+    {
+     "date": "2026-07-24",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583901",
+     "epNo": 86
+    },
+    {
+     "date": "2026-07-10",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983379583892",
+     "epNo": 85
+    },
+    {
+     "date": "2026-06-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909617418802",
+     "epNo": 84
+    },
+    {
+     "date": "2026-06-12",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909617418799",
+     "epNo": 83
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://comic-days.com/episode/12207421984144011693",
+    "epNo": 94
+   },
+   "error": null
+  },
+  {
    "detailUrl": "https://webcomics.jp/comic-walker/KC_019052_S",
    "title": "イジめてイジられて",
    "site": "カドコミ",
@@ -8393,113 +8835,6 @@
     "label": "2026/12/10 更新",
     "title": "2026/12/10 更新",
     "url": "https://manga.nicovideo.jp/comic/69536/new"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-fuz/3542",
-   "title": "チハヤリスタート!",
-   "site": "COMIC FUZ",
-   "thumbFile": "data/thumbs/172771.jpg",
-   "publisherUrl": "https://comic-fuz.com/manga/3542",
-   "comicNo": 172771,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "label": "2026/12/10更新",
-     "title": "2026/12/10更新",
-     "url": "https://comic-fuz.com/manga/viewer/82258"
-    },
-    {
-     "date": "2026-12-03",
-     "label": "2026/12/03更新",
-     "title": "2026/12/03更新",
-     "url": "https://comic-fuz.com/manga/viewer/82255"
-    },
-    {
-     "date": "2026-11-19",
-     "label": "2026/11/19更新",
-     "title": "2026/11/19更新",
-     "url": "https://comic-fuz.com/manga/viewer/82000"
-    },
-    {
-     "date": "2026-11-12",
-     "label": "2026/11/12更新",
-     "title": "2026/11/12更新",
-     "url": "https://comic-fuz.com/manga/viewer/81712"
-    },
-    {
-     "date": "2026-11-05",
-     "label": "2026/11/05更新",
-     "title": "2026/11/05更新",
-     "url": "https://comic-fuz.com/manga/viewer/81709"
-    },
-    {
-     "date": "2026-10-29",
-     "label": "2026/10/29更新",
-     "title": "2026/10/29更新",
-     "url": "https://comic-fuz.com/manga/viewer/81196"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "2026/10/22更新",
-     "title": "2026/10/22更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-15",
-     "label": "2026/10/15更新",
-     "title": "2026/10/15更新",
-     "url": "https://comic-fuz.com/manga/viewer/80761"
-    },
-    {
-     "date": "2026-10-08",
-     "label": "2026/10/08更新",
-     "title": "2026/10/08更新",
-     "url": "https://comic-fuz.com/manga/viewer/81151"
-    },
-    {
-     "date": "2026-10-01",
-     "label": "2026/10/01更新",
-     "title": "2026/10/01更新",
-     "url": "https://comic-fuz.com/manga/viewer/80758"
-    },
-    {
-     "date": "2026-09-24",
-     "label": "2026/09/24更新",
-     "title": "2026/09/24更新",
-     "url": "https://comic-fuz.com/manga/viewer/80638"
-    },
-    {
-     "date": "2026-09-17",
-     "label": "2026/09/17更新",
-     "title": "2026/09/17更新",
-     "url": "https://comic-fuz.com/manga/viewer/80635"
-    },
-    {
-     "date": "2026-09-10",
-     "label": "2026/09/10更新",
-     "title": "2026/09/10更新",
-     "url": "https://comic-fuz.com/manga/viewer/80122"
-    },
-    {
-     "date": "2026-09-03",
-     "label": "2026/09/03更新",
-     "title": "2026/09/03更新",
-     "url": "https://comic-fuz.com/manga/viewer/79703"
-    },
-    {
-     "date": "2026-08-27",
-     "label": "2026/08/27更新",
-     "title": "2026/08/27更新",
-     "url": "https://comic-fuz.com/manga/viewer/80359"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-10",
-    "label": "2026/12/10更新",
-    "title": "2026/12/10更新",
-    "url": "https://comic-fuz.com/manga/viewer/82258"
    },
    "error": null
   },
@@ -12355,114 +12690,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comicbushi/66994e3cc9cde",
-   "title": "目の前の惨劇で前世を思い出したけど、あまりにも問題山積みでいっぱいいっぱいです。",
-   "site": "コミックグロウル",
-   "thumbFile": "data/thumbs/178133.jpg",
-   "publisherUrl": "https://comic-growl.com/series/66994e3cc9cde",
-   "comicNo": 178133,
-   "history": [
-    {
-     "date": "2026-12-04",
-     "label": "21-①",
-     "title": "21-①",
-     "url": "https://comic-growl.com/episodes/216bace771315"
-    },
-    {
-     "date": "2026-11-18",
-     "label": "20-②",
-     "title": "20-②",
-     "url": "https://comic-growl.com/episodes/fc5fb51300124"
-    },
-    {
-     "date": "2026-11-05",
-     "label": "20-①",
-     "title": "20-①",
-     "url": "https://comic-growl.com/episodes/31a3c6ab9545a"
-    },
-    {
-     "date": "2026-10-21",
-     "label": "19-②",
-     "title": "19-②",
-     "url": "https://comic-growl.com/episodes/032b9bd2ba4d2"
-    },
-    {
-     "date": "2026-10-17",
-     "label": "19-①",
-     "title": "19-①",
-     "url": "https://comic-growl.com/episodes/a0a5aa802deab"
-    },
-    {
-     "date": "2026-09-04",
-     "label": "特別イラスト②",
-     "title": "特別イラスト②",
-     "url": "https://comic-growl.com/episodes/c73bfff90ff72",
-     "extra": true
-    },
-    {
-     "date": "2026-08-23",
-     "label": "18-②",
-     "title": "18-②",
-     "url": "https://comic-growl.com/episodes/7c4333e0f18df"
-    },
-    {
-     "date": "2026-08-05",
-     "label": "18-①",
-     "title": "18-①",
-     "url": "https://comic-growl.com/episodes/f2f2fcbdb7123"
-    },
-    {
-     "date": "2026-07-15",
-     "label": "17-②",
-     "title": "17-②",
-     "url": "https://comic-growl.com/episodes/1dfce59dcf98e"
-    },
-    {
-     "date": "2026-07-07",
-     "label": "17-①",
-     "title": "17-①",
-     "url": "https://comic-growl.com/episodes/7c003819ecc2f"
-    },
-    {
-     "date": "2026-06-19",
-     "label": "16-②",
-     "title": "16-②",
-     "url": "https://comic-growl.com/episodes/9005f35897f0d"
-    },
-    {
-     "date": "2026-06-08",
-     "label": "16-①",
-     "title": "16-①",
-     "url": "https://comic-growl.com/episodes/09ac1166c9e77"
-    },
-    {
-     "date": "2026-05-22",
-     "label": "15-②",
-     "title": "15-②",
-     "url": "https://comic-growl.com/episodes/35027dc8e8625"
-    },
-    {
-     "date": "2026-05-07",
-     "label": "15-①",
-     "title": "15-①",
-     "url": "https://comic-growl.com/episodes/658403b22d642"
-    },
-    {
-     "date": "2026-04-29",
-     "label": "14-②",
-     "title": "14-②",
-     "url": "https://comic-growl.com/episodes/8557fa712a2eb"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-04",
-    "label": "21-①",
-    "title": "21-①",
-    "url": "https://comic-growl.com/episodes/216bace771315"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/comic-ryu/7a1f7ac365752",
    "title": "モンスター娘のいる日常",
    "site": "COMICリュウライブ",
@@ -14852,113 +15079,6 @@
     "label": "2026/12/03 更新",
     "title": "2026/12/03 更新",
     "url": "https://manga.nicovideo.jp/comic/70410/new"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/tonarinoyj/13932016480028985383",
-   "title": "ワンパンマン",
-   "site": "となりのヤングジャンプ",
-   "thumbFile": "data/thumbs/322.jpg",
-   "publisherUrl": "https://tonarinoyj.jp/episode/13932016480028985383",
-   "comicNo": 322,
-   "history": [
-    {
-     "date": "2026-12-03",
-     "label": "12.02(水)",
-     "title": "12.02(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984603368560"
-    },
-    {
-     "date": "2026-11-19",
-     "label": "11.18(水)",
-     "title": "11.18(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984536516748"
-    },
-    {
-     "date": "2026-11-05",
-     "label": "11.04(水)",
-     "title": "11.04(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984477313965"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "10.21(水)",
-     "title": "10.21(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984402522227"
-    },
-    {
-     "date": "2026-10-08",
-     "label": "10.07(水)",
-     "title": "10.07(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984346359674"
-    },
-    {
-     "date": "2026-09-24",
-     "label": "09.23(水)",
-     "title": "09.23(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984252262240"
-    },
-    {
-     "date": "2026-09-10",
-     "label": "09.09(水)",
-     "title": "09.09(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984214112687"
-    },
-    {
-     "date": "2026-08-27",
-     "label": "08.26(水)",
-     "title": "08.26(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984148777688"
-    },
-    {
-     "date": "2026-08-13",
-     "label": "08.12(水)",
-     "title": "08.12(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984090138482"
-    },
-    {
-     "date": "2026-07-30",
-     "label": "07.29(水)",
-     "title": "07.29(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421984027809074"
-    },
-    {
-     "date": "2026-07-16",
-     "label": "07.15(水)",
-     "title": "07.15(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421983970095493"
-    },
-    {
-     "date": "2026-07-02",
-     "label": "07.01(水)",
-     "title": "07.01(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421983914398381"
-    },
-    {
-     "date": "2026-06-18",
-     "label": "06.17(水)",
-     "title": "06.17(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421983858673174"
-    },
-    {
-     "date": "2026-06-04",
-     "label": "06.03(水)",
-     "title": "06.03(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421983782428034"
-    },
-    {
-     "date": "2026-05-21",
-     "label": "05.20(水)",
-     "title": "05.20(水)",
-     "url": "https://tonarinoyj.jp/episode/12207421983746616006"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-03",
-    "label": "12.02(水)",
-    "title": "12.02(水)",
-    "url": "https://tonarinoyj.jp/episode/12207421984603368560"
    },
    "error": null
   },
