@@ -1,7 +1,114 @@
 {
- "checkedAt": "2026-12-19T04:39:33+09:00",
+ "checkedAt": "2026-12-19T09:18:18+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/mangabox/78226",
+   "title": "俺んちに来た女騎士と田舎暮らしすることになった件",
+   "site": "マンガボックス",
+   "thumbFile": "data/thumbs/77767.jpg",
+   "publisherUrl": "https://www.mangabox.me/reader/78226/",
+   "comicNo": 77767,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "label": "第187話",
+     "title": "第187話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/227962/"
+    },
+    {
+     "date": "2026-12-05",
+     "label": "第186話",
+     "title": "第186話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/226755/"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "第185話",
+     "title": "第185話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/225638/"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "第184話",
+     "title": "第184話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/224612/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第1話",
+     "title": "第1話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31374/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第2話",
+     "title": "第2話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31375/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第3話",
+     "title": "第3話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31376/"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "第183話",
+     "title": "第183話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/223154/"
+    },
+    {
+     "date": "2026-09-26",
+     "label": "第182話",
+     "title": "第182話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/220997/"
+    },
+    {
+     "date": "2026-09-12",
+     "label": "第181話",
+     "title": "第181話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/219010/"
+    },
+    {
+     "date": "2026-08-15",
+     "label": "第180話",
+     "title": "第180話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/216349/"
+    },
+    {
+     "date": "2026-08-01",
+     "label": "第179話",
+     "title": "第179話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/215336/"
+    },
+    {
+     "date": "2026-07-18",
+     "label": "第178話",
+     "title": "第178話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/214647/"
+    },
+    {
+     "date": "2026-07-04",
+     "label": "第177話",
+     "title": "第177話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/213274/"
+    },
+    {
+     "date": "2026-06-20",
+     "label": "第176話",
+     "title": "第176話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/212151/"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-19",
+    "label": "第187話",
+    "title": "第187話",
+    "url": "https://www.mangabox.me/reader/78226/episodes/227962/"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/yanmaga/MADE_IN_YAMATO",
    "title": "MADE IN YAMATO",
@@ -2352,7 +2459,7 @@
    "comicNo": 120798,
    "history": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-18",
      "label": "第245話 粋で粋に",
      "title": "第245話 粋で粋に",
      "url": "https://championcross.jp/episodes/c0fbc4b44632d"
@@ -2443,7 +2550,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-19",
+    "date": "2026-12-18",
     "label": "第245話 粋で粋に",
     "title": "第245話 粋で粋に",
     "url": "https://championcross.jp/episodes/c0fbc4b44632d"
@@ -15515,113 +15622,6 @@
     "label": "2026/12/05 更新",
     "title": "2026/12/05 更新",
     "url": "https://manga.nicovideo.jp/comic/67976/new"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/mangabox/78226",
-   "title": "俺んちに来た女騎士と田舎暮らしすることになった件",
-   "site": "マンガボックス",
-   "thumbFile": "data/thumbs/77767.jpg",
-   "publisherUrl": "https://www.mangabox.me/reader/78226/",
-   "comicNo": 77767,
-   "history": [
-    {
-     "date": "2026-12-05",
-     "label": "第186話",
-     "title": "第186話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/226755/"
-    },
-    {
-     "date": "2026-11-21",
-     "label": "第185話",
-     "title": "第185話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/225638/"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "第184話",
-     "title": "第184話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/224612/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第1話",
-     "title": "第1話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31374/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第2話",
-     "title": "第2話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31375/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第3話",
-     "title": "第3話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31376/"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "第183話",
-     "title": "第183話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/223154/"
-    },
-    {
-     "date": "2026-09-26",
-     "label": "第182話",
-     "title": "第182話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/220997/"
-    },
-    {
-     "date": "2026-09-12",
-     "label": "第181話",
-     "title": "第181話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/219010/"
-    },
-    {
-     "date": "2026-08-15",
-     "label": "第180話",
-     "title": "第180話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/216349/"
-    },
-    {
-     "date": "2026-08-01",
-     "label": "第179話",
-     "title": "第179話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/215336/"
-    },
-    {
-     "date": "2026-07-18",
-     "label": "第178話",
-     "title": "第178話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/214647/"
-    },
-    {
-     "date": "2026-07-04",
-     "label": "第177話",
-     "title": "第177話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/213274/"
-    },
-    {
-     "date": "2026-06-20",
-     "label": "第176話",
-     "title": "第176話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/212151/"
-    },
-    {
-     "date": "2026-06-06",
-     "label": "第175話",
-     "title": "第175話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/210687/"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-05",
-    "label": "第186話",
-    "title": "第186話",
-    "url": "https://www.mangabox.me/reader/78226/episodes/226755/"
    },
    "error": null
   },
