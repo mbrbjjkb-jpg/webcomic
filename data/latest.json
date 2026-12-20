@@ -1,7 +1,794 @@
 {
- "checkedAt": "2026-12-20T18:14:16+09:00",
+ "checkedAt": "2026-12-21T04:14:33+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/magapoke/03021",
+   "title": "普通の本はありません!",
+   "site": "マガポケ",
+   "thumbFile": "data/thumbs/198655.jpg",
+   "publisherUrl": "https://pocket.shonenmagazine.com/title/03021",
+   "comicNo": 198655,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/447473"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446990"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446770"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446355"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/445768"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446015"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/445554"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/444702"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/444577"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/443840"
+    },
+    {
+     "date": "2026-09-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/443490"
+    },
+    {
+     "date": "2026-09-14",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/443110"
+    },
+    {
+     "date": "2026-09-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/442496"
+    },
+    {
+     "date": "2026-09-06",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/429812"
+    },
+    {
+     "date": "2026-08-24",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://pocket.shonenmagazine.com/title/03021/episode/442196"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://pocket.shonenmagazine.com/title/03021/episode/447473"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/shonenjump-plus/316112896905504410",
+   "title": "ラーメン赤猫",
+   "site": "少年ジャンプ+",
+   "thumbFile": "data/thumbs/131802.jpg",
+   "publisherUrl": "https://shonenjumpplus.com/episode/316112896905504410",
+   "comicNo": 131802,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258425837751"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258425836566"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208087"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258174207195"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257982514383"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257982513603"
+    },
+    {
+     "date": "2026-11-09",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257737706151"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257689745178"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257538010014"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257382360854"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257227135928"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257069547358"
+    },
+    {
+     "date": "2026-09-28",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256784139833"
+    },
+    {
+     "date": "2026-09-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256671999271"
+    },
+    {
+     "date": "2026-09-14",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256637715865"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://shonenjumpplus.com/episode/9253191258425837751"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/shonenjump-plus/10834108156648240735",
+   "title": "SPY×FAMILY",
+   "site": "少年ジャンプ+",
+   "thumbFile": "data/thumbs/87665.jpg",
+   "publisherUrl": "https://shonenjumpplus.com/episode/10834108156648240735",
+   "comicNo": 87665,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258425837710"
+    },
+    {
+     "date": "2026-12-20",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/10834108156648240735"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208052"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257982514341"
+    },
+    {
+     "date": "2026-11-09",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257737706084"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257538009997"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257227135660"
+    },
+    {
+     "date": "2026-09-14",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256637715835"
+    },
+    {
+     "date": "2026-08-31",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256340472317"
+    },
+    {
+     "date": "2026-08-17",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191255890793911"
+    },
+    {
+     "date": "2026-08-03",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191255607512279"
+    },
+    {
+     "date": "2026-07-20",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191255348929615"
+    },
+    {
+     "date": "2026-07-06",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191254933945836"
+    },
+    {
+     "date": "2026-06-08",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191254350319287"
+    },
+    {
+     "date": "2026-05-25",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191254047171928"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://shonenjumpplus.com/episode/9253191258425837710"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-fuz/3500",
+   "title": "囚人転生",
+   "site": "COMIC FUZ",
+   "thumbFile": "data/thumbs/169491.jpg",
+   "publisherUrl": "https://comic-fuz.com/manga/3500",
+   "comicNo": 169491,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "2026/12/21更新",
+     "title": "2026/12/21更新",
+     "url": "https://comic-fuz.com/manga/viewer/82360"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "2026/12/14更新",
+     "title": "2026/12/14更新",
+     "url": "https://comic-fuz.com/manga/viewer/82453"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "2026/12/07更新",
+     "title": "2026/12/07更新",
+     "url": "https://comic-fuz.com/manga/viewer/82282"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "2026/11/30更新",
+     "title": "2026/11/30更新",
+     "url": "https://comic-fuz.com/manga/viewer/82165"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "2026/11/23更新",
+     "title": "2026/11/23更新",
+     "url": "https://comic-fuz.com/manga/viewer/82018"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "2026/11/16更新",
+     "title": "2026/11/16更新",
+     "url": "https://comic-fuz.com/manga/viewer/81874"
+    },
+    {
+     "date": "2026-11-09",
+     "label": "2026/11/09更新",
+     "title": "2026/11/09更新",
+     "url": "https://comic-fuz.com/manga/viewer/81706"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "2026/11/02更新",
+     "title": "2026/11/02更新",
+     "url": "https://comic-fuz.com/manga/viewer/81892"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "2026/10/26更新",
+     "title": "2026/10/26更新",
+     "url": "https://comic-fuz.com/manga/viewer/81181"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "2026/10/12更新",
+     "title": "2026/10/12更新",
+     "url": "https://comic-fuz.com/manga/viewer/81061"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "2026/10/05更新",
+     "title": "2026/10/05更新",
+     "url": "https://comic-fuz.com/manga/viewer/80800"
+    },
+    {
+     "date": "2026-09-21",
+     "label": "2026/09/21更新",
+     "title": "2026/09/21更新",
+     "url": "https://comic-fuz.com/manga/viewer/80728"
+    },
+    {
+     "date": "2026-09-14",
+     "label": "2026/09/14更新",
+     "title": "2026/09/14更新",
+     "url": "https://comic-fuz.com/manga/viewer/80455"
+    },
+    {
+     "date": "2026-09-07",
+     "label": "2026/09/07更新",
+     "title": "2026/09/07更新",
+     "url": "https://comic-fuz.com/manga/viewer/80308"
+    },
+    {
+     "date": "2026-08-31",
+     "label": "2026/08/31更新",
+     "title": "2026/08/31更新",
+     "url": "https://comic-fuz.com/manga/viewer/79736"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "2026/12/21更新",
+    "title": "2026/12/21更新",
+    "url": "https://comic-fuz.com/manga/viewer/82360"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/yanmaga/E9AD94E58A9BE69EAFE3828CE381AE",
+   "title": "魔力枯れのダークエルフ",
+   "site": "ヤンマガWeb",
+   "thumbFile": "data/thumbs/193032.jpg",
+   "publisherUrl": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95",
+   "comicNo": 193032,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "第12話 世界でただ一人②",
+     "title": "第12話 世界でただ一人②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/65974966026f9a08468cfeca57ddad5b"
+    },
+    {
+     "date": "2026-12-21",
+     "label": "第12話 世界でただ一人①",
+     "title": "第12話 世界でただ一人①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/a789a121b0bc213b5be5deca1bcbee4d"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "第11話 超えるべき壁が見えてる②",
+     "title": "第11話 超えるべき壁が見えてる②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/d89b9178641d5acf520854c3bbe67a14"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "第11話 超えるべき壁が見えてる①",
+     "title": "第11話 超えるべき壁が見えてる①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/6a45ce5008df90891077b26b6dc2ad92"
+    },
+    {
+     "date": "2026-10-20",
+     "label": "第10話 超えるしかない②",
+     "title": "第10話 超えるしかない②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/6c0c66f987f434a4d849df6078282ea8"
+    },
+    {
+     "date": "2026-10-20",
+     "label": "第10話 超えるしかない①",
+     "title": "第10話 超えるしかない①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/979eaf55cf3ba8f0d65c467dc63e836b"
+    },
+    {
+     "date": "2026-09-16",
+     "label": "第9話 また知りたくなる②",
+     "title": "第9話 また知りたくなる②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/bf46dfb26ad7ef35616dc803ba1a1ceb"
+    },
+    {
+     "date": "2026-09-16",
+     "label": "第9話 また知りたくなる①",
+     "title": "第9話 また知りたくなる①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/e2661f795d96d26c934e3c72d2ecb4f0"
+    },
+    {
+     "date": "2026-07-16",
+     "label": "第8話 世界の見え方②",
+     "title": "第8話 世界の見え方②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/7c3385270e15ba49f174a8a0d6f3c532"
+    },
+    {
+     "date": "2026-07-16",
+     "label": "第8話 世界の見え方①",
+     "title": "第8話 世界の見え方①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/4fbafad76c61471bc34cdc2373f4fc15"
+    },
+    {
+     "date": "2026-06-18",
+     "label": "第7話 燼の鳥<後編>②",
+     "title": "第7話 燼の鳥<後編>②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/84932ee24ddda2c89530548d268054e4"
+    },
+    {
+     "date": "2026-06-18",
+     "label": "第7話 燼の鳥<後編>①",
+     "title": "第7話 燼の鳥<後編>①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/504f138e47536c294d3d8774935c0cf4"
+    },
+    {
+     "date": "2026-06-11",
+     "label": "第6話 燼の鳥<前編>②",
+     "title": "第6話 燼の鳥<前編>②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/a94d29ce0ef4b0582e56f7f2e428aefb"
+    },
+    {
+     "date": "2026-06-04",
+     "label": "第6話 燼の鳥<前編>①",
+     "title": "第6話 燼の鳥<前編>①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/0d11fa5607d5b1db8ed2d2a06aafcdaa"
+    },
+    {
+     "date": "2026-05-13",
+     "label": "単行本宣伝話",
+     "title": "単行本宣伝話",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/bd069d68b8d3c036bb7c73a8e3195e4b",
+     "extra": true
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "第12話 世界でただ一人②",
+    "title": "第12話 世界でただ一人②",
+    "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/65974966026f9a08468cfeca57ddad5b"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/yanmaga/E382B4E38383E38389E3839EE382B6",
+   "title": "ゴッドマザー",
+   "site": "ヤンマガWeb",
+   "thumbFile": "data/thumbs/193031.jpg",
+   "publisherUrl": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC",
+   "comicNo": 193031,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "第二話 隙間",
+     "title": "第二話 隙間",
+     "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC/6117d9b6cbb472c6e5bd81d1f80f0bb8"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "第一話 魔窟",
+     "title": "第一話 魔窟",
+     "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC/c751547c7334e43d6cdf988a088720fa"
+    },
+    {
+     "date": "2025-08-22",
+     "label": "ゴッドマザー",
+     "title": "ゴッドマザー",
+     "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC/e65807dd30c567d11971f0eef8875e1d"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "第二話 隙間",
+    "title": "第二話 隙間",
+    "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC/6117d9b6cbb472c6e5bd81d1f80f0bb8"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/sunday-webry/2550689798706032865",
+   "title": "となりの席のヤツがそういう目で見てくる",
+   "site": "サンデーうぇぶり",
+   "thumbFile": "data/thumbs/170760.jpg",
+   "publisherUrl": "https://www.sunday-webry.com/episode/2550689798706032865",
+   "comicNo": 170760,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "第123話 時には素直に",
+     "title": "第123話 時には素直に",
+     "url": "https://www.sunday-webry.com/episode/12207421984669097218"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "最新7巻発売記念イラスト",
+     "title": "最新7巻発売記念イラスト",
+     "url": "https://www.sunday-webry.com/episode/12207421984643553742",
+     "extra": true
+    },
+    {
+     "date": "2026-12-07",
+     "label": "第122話 兄妹仲",
+     "title": "第122話 兄妹仲",
+     "url": "https://www.sunday-webry.com/episode/12207421984611090784"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "第121話 自分の魅力",
+     "title": "第121話 自分の魅力",
+     "url": "https://www.sunday-webry.com/episode/12207421984576691330"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "第120話 裸の付き合い",
+     "title": "第120話 裸の付き合い",
+     "url": "https://www.sunday-webry.com/episode/12207421984548200709"
+    },
+    {
+     "date": "2026-11-09",
+     "label": "第119話 泳いだ後に",
+     "title": "第119話 泳いだ後に",
+     "url": "https://www.sunday-webry.com/episode/12207421984481243803"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第118話 足開いて?",
+     "title": "第118話 足開いて?",
+     "url": "https://www.sunday-webry.com/episode/12207421984447735084"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "第117話 もっと",
+     "title": "第117話 もっと",
+     "url": "https://www.sunday-webry.com/episode/12207421984411838051"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "コミックス秘蔵イラスト集",
+     "title": "コミックス秘蔵イラスト集",
+     "url": "https://www.sunday-webry.com/episode/12207421984387325811",
+     "extra": true
+    },
+    {
+     "date": "2026-10-12",
+     "label": "第116話 人肌",
+     "title": "第116話 人肌",
+     "url": "https://www.sunday-webry.com/episode/12207421984354175136"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "第115話 不幸中の幸い",
+     "title": "第115話 不幸中の幸い",
+     "url": "https://www.sunday-webry.com/episode/12207421984321758621"
+    },
+    {
+     "date": "2026-09-28",
+     "label": "第114話 天国と地獄",
+     "title": "第114話 天国と地獄",
+     "url": "https://www.sunday-webry.com/episode/12207421984289508040"
+    },
+    {
+     "date": "2026-09-14",
+     "label": "第113話 共有",
+     "title": "第113話 共有",
+     "url": "https://www.sunday-webry.com/episode/12207421984218782187"
+    },
+    {
+     "date": "2026-09-07",
+     "label": "第112話 尾行",
+     "title": "第112話 尾行",
+     "url": "https://www.sunday-webry.com/episode/12207421984187825585"
+    },
+    {
+     "date": "2026-08-31",
+     "label": "第111話 心理戦",
+     "title": "第111話 心理戦",
+     "url": "https://www.sunday-webry.com/episode/12207421984156782517"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "第123話 時には素直に",
+    "title": "第123話 時には素直に",
+    "url": "https://www.sunday-webry.com/episode/12207421984669097218"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/manga-one/2275",
+   "title": "一勝千金",
+   "site": "マンガワン",
+   "thumbFile": "data/thumbs/180142.jpg",
+   "publisherUrl": "https://manga-one.com/manga/2275/chapter/207556",
+   "comicNo": 180142,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "第92話",
+     "title": "第92話",
+     "url": "https://manga-one.com/manga/2275/chapter/361366"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "第91話",
+     "title": "第91話",
+     "url": "https://manga-one.com/manga/2275/chapter/360238"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "第90話",
+     "title": "第90話",
+     "url": "https://manga-one.com/manga/2275/chapter/360235"
+    },
+    {
+     "date": "2026-11-09",
+     "label": "第89話",
+     "title": "第89話",
+     "url": "https://manga-one.com/manga/2275/chapter/359152"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "第88話",
+     "title": "第88話",
+     "url": "https://manga-one.com/manga/2275/chapter/358579"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "第87話",
+     "title": "第87話",
+     "url": "https://manga-one.com/manga/2275/chapter/357985"
+    },
+    {
+     "date": "2026-09-28",
+     "label": "第86話",
+     "title": "第86話",
+     "url": "https://manga-one.com/manga/2275/chapter/357169"
+    },
+    {
+     "date": "2026-09-14",
+     "label": "第85話",
+     "title": "第85話",
+     "url": "https://manga-one.com/manga/2275/chapter/356692"
+    },
+    {
+     "date": "2026-08-31",
+     "label": "第84話",
+     "title": "第84話",
+     "url": "https://manga-one.com/manga/2275/chapter/356122"
+    },
+    {
+     "date": "2026-08-17",
+     "label": "第83話",
+     "title": "第83話",
+     "url": "https://manga-one.com/manga/2275/chapter/355690"
+    },
+    {
+     "date": "2026-08-03",
+     "label": "7巻コミックPR",
+     "title": "7巻コミックPR",
+     "url": "https://manga-one.com/manga/2275/chapter/357709"
+    },
+    {
+     "date": "2026-08-03",
+     "label": "第82話",
+     "title": "第82話",
+     "url": "https://manga-one.com/manga/2275/chapter/354907"
+    },
+    {
+     "date": "2026-07-20",
+     "label": "第81話",
+     "title": "第81話",
+     "url": "https://manga-one.com/manga/2275/chapter/354532"
+    },
+    {
+     "date": "2026-07-06",
+     "label": "第80話",
+     "title": "第80話",
+     "url": "https://manga-one.com/manga/2275/chapter/353782"
+    },
+    {
+     "date": "2026-06-22",
+     "label": "第79話",
+     "title": "第79話",
+     "url": "https://manga-one.com/manga/2275/chapter/353284"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "第92話",
+    "title": "第92話",
+    "url": "https://manga-one.com/manga/2275/chapter/361366"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/comic-days/13932016480029480667",
    "title": "K2",
@@ -11,7 +798,7 @@
    "comicNo": 107068,
    "history": [
     {
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421983947538323",
@@ -117,7 +904,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983947538323",
@@ -134,7 +921,7 @@
    "comicNo": 215354,
    "history": [
     {
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "label": "第3話:悪魔の報復 後編",
      "title": "第3話:悪魔の報復 後編",
      "url": "https://comic-walker.com/detail/KC_020154_S/episodes/KC_0201540000400011_E?episodeType=latest"
@@ -153,7 +940,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "label": "第3話:悪魔の報復 後編",
     "title": "第3話:悪魔の報復 後編",
     "url": "https://comic-walker.com/detail/KC_020154_S/episodes/KC_0201540000400011_E?episodeType=latest"
@@ -169,7 +956,7 @@
    "comicNo": 87641,
    "history": [
     {
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "label": "第64話②",
      "title": "第64話②",
      "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600021_E?episodeType=latest"
@@ -260,7 +1047,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "label": "第64話②",
     "title": "第64話②",
     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600021_E?episodeType=latest"
@@ -276,7 +1063,7 @@
    "comicNo": 103123,
    "history": [
     {
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "label": "12/20 更新",
      "title": "12/20 更新",
      "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/263"
@@ -367,7 +1154,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "label": "12/20 更新",
     "title": "12/20 更新",
     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/263"
@@ -799,113 +1586,6 @@
     "label": "更新",
     "title": "更新",
     "url": "https://shonenjumpplus.com/episode/9253191258425837536"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/shonenjump-plus/10834108156648240735",
-   "title": "SPY×FAMILY",
-   "site": "少年ジャンプ+",
-   "thumbFile": "data/thumbs/87665.jpg",
-   "publisherUrl": "https://shonenjumpplus.com/episode/10834108156648240735",
-   "comicNo": 87665,
-   "history": [
-    {
-     "date": "2026-12-20",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/10834108156648240735"
-    },
-    {
-     "date": "2026-12-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191258174208052"
-    },
-    {
-     "date": "2026-11-23",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514341"
-    },
-    {
-     "date": "2026-11-09",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257737706084"
-    },
-    {
-     "date": "2026-10-26",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257538009997"
-    },
-    {
-     "date": "2026-10-12",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257227135660"
-    },
-    {
-     "date": "2026-09-14",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256637715835"
-    },
-    {
-     "date": "2026-08-31",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256340472317"
-    },
-    {
-     "date": "2026-08-17",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191255890793911"
-    },
-    {
-     "date": "2026-08-03",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191255607512279"
-    },
-    {
-     "date": "2026-07-20",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191255348929615"
-    },
-    {
-     "date": "2026-07-06",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191254933945836"
-    },
-    {
-     "date": "2026-06-08",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191254350319287"
-    },
-    {
-     "date": "2026-05-25",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191254047171928"
-    },
-    {
-     "date": "2026-05-11",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253189534697937908"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-20",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://shonenjumpplus.com/episode/10834108156648240735"
    },
    "error": null
   },
@@ -9890,329 +10570,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/shonenjump-plus/316112896905504410",
-   "title": "ラーメン赤猫",
-   "site": "少年ジャンプ+",
-   "thumbFile": "data/thumbs/131802.jpg",
-   "publisherUrl": "https://shonenjumpplus.com/episode/316112896905504410",
-   "comicNo": 131802,
-   "history": [
-    {
-     "date": "2026-12-14",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191258425836566"
-    },
-    {
-     "date": "2026-12-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191258174208087"
-    },
-    {
-     "date": "2026-11-30",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191258174207195"
-    },
-    {
-     "date": "2026-11-23",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514383"
-    },
-    {
-     "date": "2026-11-16",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257982513603"
-    },
-    {
-     "date": "2026-11-09",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257737706151"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257689745178"
-    },
-    {
-     "date": "2026-10-26",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257538010014"
-    },
-    {
-     "date": "2026-10-19",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257382360854"
-    },
-    {
-     "date": "2026-10-12",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257227135928"
-    },
-    {
-     "date": "2026-10-05",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257069547358"
-    },
-    {
-     "date": "2026-09-28",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256784139833"
-    },
-    {
-     "date": "2026-09-21",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256671999271"
-    },
-    {
-     "date": "2026-09-14",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256637715865"
-    },
-    {
-     "date": "2026-09-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256479733774"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-14",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://shonenjumpplus.com/episode/9253191258425836566"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-fuz/3500",
-   "title": "囚人転生",
-   "site": "COMIC FUZ",
-   "thumbFile": "data/thumbs/169491.jpg",
-   "publisherUrl": "https://comic-fuz.com/manga/3500",
-   "comicNo": 169491,
-   "history": [
-    {
-     "date": "2026-12-14",
-     "label": "2026/12/14更新",
-     "title": "2026/12/14更新",
-     "url": "https://comic-fuz.com/manga/viewer/82453"
-    },
-    {
-     "date": "2026-12-07",
-     "label": "2026/12/07更新",
-     "title": "2026/12/07更新",
-     "url": "https://comic-fuz.com/manga/viewer/82282"
-    },
-    {
-     "date": "2026-11-30",
-     "label": "2026/11/30更新",
-     "title": "2026/11/30更新",
-     "url": "https://comic-fuz.com/manga/viewer/82165"
-    },
-    {
-     "date": "2026-11-23",
-     "label": "2026/11/23更新",
-     "title": "2026/11/23更新",
-     "url": "https://comic-fuz.com/manga/viewer/82018"
-    },
-    {
-     "date": "2026-11-16",
-     "label": "2026/11/16更新",
-     "title": "2026/11/16更新",
-     "url": "https://comic-fuz.com/manga/viewer/81874"
-    },
-    {
-     "date": "2026-11-09",
-     "label": "2026/11/09更新",
-     "title": "2026/11/09更新",
-     "url": "https://comic-fuz.com/manga/viewer/81706"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "2026/11/02更新",
-     "title": "2026/11/02更新",
-     "url": "https://comic-fuz.com/manga/viewer/81892"
-    },
-    {
-     "date": "2026-10-26",
-     "label": "2026/10/26更新",
-     "title": "2026/10/26更新",
-     "url": "https://comic-fuz.com/manga/viewer/81181"
-    },
-    {
-     "date": "2026-10-12",
-     "label": "2026/10/12更新",
-     "title": "2026/10/12更新",
-     "url": "https://comic-fuz.com/manga/viewer/81061"
-    },
-    {
-     "date": "2026-10-05",
-     "label": "2026/10/05更新",
-     "title": "2026/10/05更新",
-     "url": "https://comic-fuz.com/manga/viewer/80800"
-    },
-    {
-     "date": "2026-09-21",
-     "label": "2026/09/21更新",
-     "title": "2026/09/21更新",
-     "url": "https://comic-fuz.com/manga/viewer/80728"
-    },
-    {
-     "date": "2026-09-14",
-     "label": "2026/09/14更新",
-     "title": "2026/09/14更新",
-     "url": "https://comic-fuz.com/manga/viewer/80455"
-    },
-    {
-     "date": "2026-09-07",
-     "label": "2026/09/07更新",
-     "title": "2026/09/07更新",
-     "url": "https://comic-fuz.com/manga/viewer/80308"
-    },
-    {
-     "date": "2026-08-31",
-     "label": "2026/08/31更新",
-     "title": "2026/08/31更新",
-     "url": "https://comic-fuz.com/manga/viewer/79736"
-    },
-    {
-     "date": "2026-08-10",
-     "label": "2026/08/10更新",
-     "title": "2026/08/10更新",
-     "url": "https://comic-fuz.com/manga/viewer/79547"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-14",
-    "label": "2026/12/14更新",
-    "title": "2026/12/14更新",
-    "url": "https://comic-fuz.com/manga/viewer/82453"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/sunday-webry/2550689798706032865",
-   "title": "となりの席のヤツがそういう目で見てくる",
-   "site": "サンデーうぇぶり",
-   "thumbFile": "data/thumbs/170760.jpg",
-   "publisherUrl": "https://www.sunday-webry.com/episode/2550689798706032865",
-   "comicNo": 170760,
-   "history": [
-    {
-     "date": "2026-12-14",
-     "label": "最新7巻発売記念イラスト",
-     "title": "最新7巻発売記念イラスト",
-     "url": "https://www.sunday-webry.com/episode/12207421984643553742",
-     "extra": true
-    },
-    {
-     "date": "2026-12-07",
-     "label": "第122話 兄妹仲",
-     "title": "第122話 兄妹仲",
-     "url": "https://www.sunday-webry.com/episode/12207421984611090784"
-    },
-    {
-     "date": "2026-11-30",
-     "label": "第121話 自分の魅力",
-     "title": "第121話 自分の魅力",
-     "url": "https://www.sunday-webry.com/episode/12207421984576691330"
-    },
-    {
-     "date": "2026-11-23",
-     "label": "第120話 裸の付き合い",
-     "title": "第120話 裸の付き合い",
-     "url": "https://www.sunday-webry.com/episode/12207421984548200709"
-    },
-    {
-     "date": "2026-11-09",
-     "label": "第119話 泳いだ後に",
-     "title": "第119話 泳いだ後に",
-     "url": "https://www.sunday-webry.com/episode/12207421984481243803"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第118話 足開いて?",
-     "title": "第118話 足開いて?",
-     "url": "https://www.sunday-webry.com/episode/12207421984447735084"
-    },
-    {
-     "date": "2026-10-26",
-     "label": "第117話 もっと",
-     "title": "第117話 もっと",
-     "url": "https://www.sunday-webry.com/episode/12207421984411838051"
-    },
-    {
-     "date": "2026-10-19",
-     "label": "コミックス秘蔵イラスト集",
-     "title": "コミックス秘蔵イラスト集",
-     "url": "https://www.sunday-webry.com/episode/12207421984387325811",
-     "extra": true
-    },
-    {
-     "date": "2026-10-12",
-     "label": "第116話 人肌",
-     "title": "第116話 人肌",
-     "url": "https://www.sunday-webry.com/episode/12207421984354175136"
-    },
-    {
-     "date": "2026-10-05",
-     "label": "第115話 不幸中の幸い",
-     "title": "第115話 不幸中の幸い",
-     "url": "https://www.sunday-webry.com/episode/12207421984321758621"
-    },
-    {
-     "date": "2026-09-28",
-     "label": "第114話 天国と地獄",
-     "title": "第114話 天国と地獄",
-     "url": "https://www.sunday-webry.com/episode/12207421984289508040"
-    },
-    {
-     "date": "2026-09-14",
-     "label": "第113話 共有",
-     "title": "第113話 共有",
-     "url": "https://www.sunday-webry.com/episode/12207421984218782187"
-    },
-    {
-     "date": "2026-09-07",
-     "label": "第112話 尾行",
-     "title": "第112話 尾行",
-     "url": "https://www.sunday-webry.com/episode/12207421984187825585"
-    },
-    {
-     "date": "2026-08-31",
-     "label": "第111話 心理戦",
-     "title": "第111話 心理戦",
-     "url": "https://www.sunday-webry.com/episode/12207421984156782517"
-    },
-    {
-     "date": "2026-08-24",
-     "label": "第110話 増強剤",
-     "title": "第110話 増強剤",
-     "url": "https://www.sunday-webry.com/episode/12207421984126345576"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-07",
-    "label": "第122話 兄妹仲",
-    "title": "第122話 兄妹仲",
-    "url": "https://www.sunday-webry.com/episode/12207421984611090784"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/pixiv-comic/7460",
    "title": "娘じゃなくて私が好きなの!?",
    "site": "pixivコミック",
@@ -15553,220 +15910,6 @@
     "label": "第129話「魔王軍最高の頭脳」",
     "title": "第129話「魔王軍最高の頭脳」",
     "url": "https://comic-gardo.com/episode/12207421984383892527"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/magapoke/03021",
-   "title": "普通の本はありません!",
-   "site": "マガポケ",
-   "thumbFile": "data/thumbs/198655.jpg",
-   "publisherUrl": "https://pocket.shonenmagazine.com/title/03021",
-   "comicNo": 198655,
-   "history": [
-    {
-     "date": "2026-12-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446990"
-    },
-    {
-     "date": "2026-11-30",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446770"
-    },
-    {
-     "date": "2026-11-23",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446355"
-    },
-    {
-     "date": "2026-11-16",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/445768"
-    },
-    {
-     "date": "2026-11-16",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/446015"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/445554"
-    },
-    {
-     "date": "2026-10-26",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/444702"
-    },
-    {
-     "date": "2026-10-12",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/444577"
-    },
-    {
-     "date": "2026-10-05",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/443840"
-    },
-    {
-     "date": "2026-09-21",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/443490"
-    },
-    {
-     "date": "2026-09-14",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/443110"
-    },
-    {
-     "date": "2026-09-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/442496"
-    },
-    {
-     "date": "2026-09-06",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/429812"
-    },
-    {
-     "date": "2026-08-24",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/442196"
-    },
-    {
-     "date": "2026-08-17",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://pocket.shonenmagazine.com/title/03021/episode/442053"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-07",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://pocket.shonenmagazine.com/title/03021/episode/446990"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/manga-one/2275",
-   "title": "一勝千金",
-   "site": "マンガワン",
-   "thumbFile": "data/thumbs/180142.jpg",
-   "publisherUrl": "https://manga-one.com/manga/2275/chapter/207556",
-   "comicNo": 180142,
-   "history": [
-    {
-     "date": "2026-12-07",
-     "label": "第91話",
-     "title": "第91話",
-     "url": "https://manga-one.com/manga/2275/chapter/360238"
-    },
-    {
-     "date": "2026-11-23",
-     "label": "第90話",
-     "title": "第90話",
-     "url": "https://manga-one.com/manga/2275/chapter/360235"
-    },
-    {
-     "date": "2026-11-09",
-     "label": "第89話",
-     "title": "第89話",
-     "url": "https://manga-one.com/manga/2275/chapter/359152"
-    },
-    {
-     "date": "2026-10-26",
-     "label": "第88話",
-     "title": "第88話",
-     "url": "https://manga-one.com/manga/2275/chapter/358579"
-    },
-    {
-     "date": "2026-10-12",
-     "label": "第87話",
-     "title": "第87話",
-     "url": "https://manga-one.com/manga/2275/chapter/357985"
-    },
-    {
-     "date": "2026-09-28",
-     "label": "第86話",
-     "title": "第86話",
-     "url": "https://manga-one.com/manga/2275/chapter/357169"
-    },
-    {
-     "date": "2026-09-14",
-     "label": "第85話",
-     "title": "第85話",
-     "url": "https://manga-one.com/manga/2275/chapter/356692"
-    },
-    {
-     "date": "2026-08-31",
-     "label": "第84話",
-     "title": "第84話",
-     "url": "https://manga-one.com/manga/2275/chapter/356122"
-    },
-    {
-     "date": "2026-08-17",
-     "label": "第83話",
-     "title": "第83話",
-     "url": "https://manga-one.com/manga/2275/chapter/355690"
-    },
-    {
-     "date": "2026-08-03",
-     "label": "7巻コミックPR",
-     "title": "7巻コミックPR",
-     "url": "https://manga-one.com/manga/2275/chapter/357709"
-    },
-    {
-     "date": "2026-08-03",
-     "label": "第82話",
-     "title": "第82話",
-     "url": "https://manga-one.com/manga/2275/chapter/354907"
-    },
-    {
-     "date": "2026-07-20",
-     "label": "第81話",
-     "title": "第81話",
-     "url": "https://manga-one.com/manga/2275/chapter/354532"
-    },
-    {
-     "date": "2026-07-06",
-     "label": "第80話",
-     "title": "第80話",
-     "url": "https://manga-one.com/manga/2275/chapter/353782"
-    },
-    {
-     "date": "2026-06-22",
-     "label": "第79話",
-     "title": "第79話",
-     "url": "https://manga-one.com/manga/2275/chapter/353284"
-    },
-    {
-     "date": "2026-06-08",
-     "label": "第78話",
-     "title": "第78話",
-     "url": "https://manga-one.com/manga/2275/chapter/352842"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-07",
-    "label": "第91話",
-    "title": "第91話",
-    "url": "https://manga-one.com/manga/2275/chapter/360238"
    },
    "error": null
   },
@@ -21598,143 +21741,6 @@
     "label": "最終話",
     "title": "最終話",
     "url": "https://yanmaga.jp/comics/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%A6%B9/e1a0e1c6d9a774cdf2c2fddb4db421ed"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/yanmaga/E9AD94E58A9BE69EAFE3828CE381AE",
-   "title": "魔力枯れのダークエルフ",
-   "site": "ヤンマガWeb",
-   "thumbFile": "data/thumbs/193032.jpg",
-   "publisherUrl": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95",
-   "comicNo": 193032,
-   "history": [
-    {
-     "date": "2026-11-18",
-     "label": "第11話 超えるべき壁が見えてる②",
-     "title": "第11話 超えるべき壁が見えてる②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/d89b9178641d5acf520854c3bbe67a14"
-    },
-    {
-     "date": "2026-11-18",
-     "label": "第11話 超えるべき壁が見えてる①",
-     "title": "第11話 超えるべき壁が見えてる①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/6a45ce5008df90891077b26b6dc2ad92"
-    },
-    {
-     "date": "2026-10-20",
-     "label": "第10話 超えるしかない②",
-     "title": "第10話 超えるしかない②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/6c0c66f987f434a4d849df6078282ea8"
-    },
-    {
-     "date": "2026-10-20",
-     "label": "第10話 超えるしかない①",
-     "title": "第10話 超えるしかない①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/979eaf55cf3ba8f0d65c467dc63e836b"
-    },
-    {
-     "date": "2026-09-16",
-     "label": "第9話 また知りたくなる②",
-     "title": "第9話 また知りたくなる②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/bf46dfb26ad7ef35616dc803ba1a1ceb"
-    },
-    {
-     "date": "2026-09-16",
-     "label": "第9話 また知りたくなる①",
-     "title": "第9話 また知りたくなる①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/e2661f795d96d26c934e3c72d2ecb4f0"
-    },
-    {
-     "date": "2026-07-16",
-     "label": "第8話 世界の見え方②",
-     "title": "第8話 世界の見え方②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/7c3385270e15ba49f174a8a0d6f3c532"
-    },
-    {
-     "date": "2026-07-16",
-     "label": "第8話 世界の見え方①",
-     "title": "第8話 世界の見え方①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/4fbafad76c61471bc34cdc2373f4fc15"
-    },
-    {
-     "date": "2026-06-18",
-     "label": "第7話 燼の鳥<後編>②",
-     "title": "第7話 燼の鳥<後編>②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/84932ee24ddda2c89530548d268054e4"
-    },
-    {
-     "date": "2026-06-18",
-     "label": "第7話 燼の鳥<後編>①",
-     "title": "第7話 燼の鳥<後編>①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/504f138e47536c294d3d8774935c0cf4"
-    },
-    {
-     "date": "2026-06-11",
-     "label": "第6話 燼の鳥<前編>②",
-     "title": "第6話 燼の鳥<前編>②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/a94d29ce0ef4b0582e56f7f2e428aefb"
-    },
-    {
-     "date": "2026-06-04",
-     "label": "第6話 燼の鳥<前編>①",
-     "title": "第6話 燼の鳥<前編>①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/0d11fa5607d5b1db8ed2d2a06aafcdaa"
-    },
-    {
-     "date": "2026-05-13",
-     "label": "単行本宣伝話",
-     "title": "単行本宣伝話",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/bd069d68b8d3c036bb7c73a8e3195e4b",
-     "extra": true
-    },
-    {
-     "date": "2026-04-20",
-     "label": "第5話 見た目と本質②",
-     "title": "第5話 見た目と本質②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/932abaedfb6b7d461487d0cef6ecf1c6"
-    },
-    {
-     "date": "2026-04-20",
-     "label": "第5話 見た目と本質①",
-     "title": "第5話 見た目と本質①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/b5eca110282277ce9bd3631293528bd3"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-18",
-    "label": "第11話 超えるべき壁が見えてる②",
-    "title": "第11話 超えるべき壁が見えてる②",
-    "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/d89b9178641d5acf520854c3bbe67a14"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/yanmaga/E382B4E38383E38389E3839EE382B6",
-   "title": "ゴッドマザー",
-   "site": "ヤンマガWeb",
-   "thumbFile": "data/thumbs/193031.jpg",
-   "publisherUrl": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC",
-   "comicNo": 193031,
-   "history": [
-    {
-     "date": "2026-11-18",
-     "label": "第一話 魔窟",
-     "title": "第一話 魔窟",
-     "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC/c751547c7334e43d6cdf988a088720fa"
-    },
-    {
-     "date": "2025-08-22",
-     "label": "ゴッドマザー",
-     "title": "ゴッドマザー",
-     "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC/e65807dd30c567d11971f0eef8875e1d"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-18",
-    "label": "第一話 魔窟",
-    "title": "第一話 魔窟",
-    "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%83%E3%83%89%E3%83%9E%E3%82%B6%E3%83%BC/c751547c7334e43d6cdf988a088720fa"
    },
    "error": null
   },
