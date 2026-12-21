@@ -1,7 +1,328 @@
 {
- "checkedAt": "2026-12-21T09:20:18+09:00",
+ "checkedAt": "2026-12-21T19:22:34+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/seiga/45341",
+   "title": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる",
+   "site": "ニコニコ漫画",
+   "thumbFile": "data/thumbs/99620.jpg",
+   "publisherUrl": "https://manga.nicovideo.jp/comic/45341",
+   "comicNo": 99620,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "2026/12/21 更新",
+     "title": "2026/12/21 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "2026/11/30 更新",
+     "title": "2026/11/30 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "2026/11/16 更新",
+     "title": "2026/11/16 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "2026/11/02 更新",
+     "title": "2026/11/02 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "2026/10/19 更新",
+     "title": "2026/10/19 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "2026/10/12 更新",
+     "title": "2026/10/12 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "2026/10/05 更新",
+     "title": "2026/10/05 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-09-21",
+     "label": "2026/09/21 更新",
+     "title": "2026/09/21 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-09-07",
+     "label": "2026/09/07 更新",
+     "title": "2026/09/07 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-08-24",
+     "label": "2026/08/24 更新",
+     "title": "2026/08/24 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-07-27",
+     "label": "2026/07/27 更新",
+     "title": "2026/07/27 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-07-13",
+     "label": "2026/07/13 更新",
+     "title": "2026/07/13 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-06-29",
+     "label": "2026/06/29 更新",
+     "title": "2026/06/29 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-06-15",
+     "label": "2026/06/15 更新",
+     "title": "2026/06/15 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    },
+    {
+     "date": "2026-06-01",
+     "label": "2026/06/01 更新",
+     "title": "2026/06/01 更新",
+     "url": "https://manga.nicovideo.jp/comic/45341/new"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "2026/12/21 更新",
+    "title": "2026/12/21 更新",
+    "url": "https://manga.nicovideo.jp/comic/45341/new"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/pixiv-comic/12044",
+   "title": "超弩級チート悪役令嬢の華麗なる復讐譚",
+   "site": "pixivコミック",
+   "thumbFile": "data/thumbs/141869.jpg",
+   "publisherUrl": "https://comic.pixiv.net/works/12044",
+   "comicNo": 141869,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "2026/12/21更新",
+     "title": "2026/12/21更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-10",
+     "label": "2026/08/10更新",
+     "title": "2026/08/10更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-03",
+     "label": "2026/08/03更新",
+     "title": "2026/08/03更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-27",
+     "label": "2026/07/27更新",
+     "title": "2026/07/27更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-20",
+     "label": "2026/07/20更新",
+     "title": "2026/07/20更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-13",
+     "label": "2026/07/13更新",
+     "title": "2026/07/13更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-06",
+     "label": "2026/07/06更新",
+     "title": "2026/07/06更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-29",
+     "label": "2026/06/29更新",
+     "title": "2026/06/29更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-15",
+     "label": "2026/06/15更新",
+     "title": "2026/06/15更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-08",
+     "label": "2026/06/08更新",
+     "title": "2026/06/08更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-01",
+     "label": "2026/06/01更新",
+     "title": "2026/06/01更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-25",
+     "label": "2026/05/25更新",
+     "title": "2026/05/25更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-18",
+     "label": "2026/05/18更新",
+     "title": "2026/05/18更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-11",
+     "label": "2026/05/11更新",
+     "title": "2026/05/11更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-04",
+     "label": "2026/05/04更新",
+     "title": "2026/05/04更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "2026/12/21更新",
+    "title": "2026/12/21更新",
+    "url": null
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/gardo/3269754496561211295",
+   "title": "異世界魔法は遅れてる!",
+   "site": "コミックガルド",
+   "thumbFile": "data/thumbs/60467.jpg",
+   "publisherUrl": "https://comic-gardo.com/episode/3269754496561211295",
+   "comicNo": 60467,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "label": "第68話「竜種Ⅱ」(3)",
+     "title": "第68話「竜種Ⅱ」(3)",
+     "url": "https://comic-gardo.com/episode/12207421984444106094"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "第68話「竜種Ⅱ」(2)",
+     "title": "第68話「竜種Ⅱ」(2)",
+     "url": "https://comic-gardo.com/episode/12207421984350401469"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第68話「竜種Ⅱ」(1)",
+     "title": "第68話「竜種Ⅱ」(1)",
+     "url": "https://comic-gardo.com/episode/12207421984250527359"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "第67話「竜種Ⅰ」(4)",
+     "title": "第67話「竜種Ⅰ」(4)",
+     "url": "https://comic-gardo.com/episode/12207421984065286780"
+    },
+    {
+     "date": "2026-09-21",
+     "label": "第67話「竜種Ⅰ」(3)",
+     "title": "第67話「竜種Ⅰ」(3)",
+     "url": "https://comic-gardo.com/episode/12207421983974311083"
+    },
+    {
+     "date": "2026-08-10",
+     "label": "第67話「竜種Ⅰ」(2)",
+     "title": "第67話「竜種Ⅰ」(2)",
+     "url": "https://comic-gardo.com/episode/12207421983891361001"
+    },
+    {
+     "date": "2026-07-20",
+     "label": "第67話「竜種Ⅰ」(1)",
+     "title": "第67話「竜種Ⅰ」(1)",
+     "url": "https://comic-gardo.com/episode/12207421983805724224"
+    },
+    {
+     "date": "2026-06-29",
+     "label": "第66話「月を狩るⅢ」(3)",
+     "title": "第66話「月を狩るⅢ」(3)",
+     "url": "https://comic-gardo.com/episode/12207421983638117172"
+    },
+    {
+     "date": "2026-06-08",
+     "label": "第66話「月を狩るⅢ」(2)",
+     "title": "第66話「月を狩るⅢ」(2)",
+     "url": "https://comic-gardo.com/episode/12207421983559640075"
+    },
+    {
+     "date": "2026-04-27",
+     "label": "第66話「月を狩るⅢ」(1)",
+     "title": "第66話「月を狩るⅢ」(1)",
+     "url": "https://comic-gardo.com/episode/12207421983480066533"
+    },
+    {
+     "date": "2026-04-06",
+     "label": "第65話「月を狩るⅡ」(3)",
+     "title": "第65話「月を狩るⅡ」(3)",
+     "url": "https://comic-gardo.com/episode/12207421983403087143"
+    },
+    {
+     "date": "2026-03-16",
+     "label": "第65話「月を狩るⅡ」(2)",
+     "title": "第65話「月を狩るⅡ」(2)",
+     "url": "https://comic-gardo.com/episode/12207421983321787810"
+    },
+    {
+     "date": "2026-02-23",
+     "label": "第65話「月を狩るⅡ」(1)",
+     "title": "第65話「月を狩るⅡ」(1)",
+     "url": "https://comic-gardo.com/episode/2551460910018618482"
+    },
+    {
+     "date": "2026-02-02",
+     "label": "第64話「月を狩るⅠ」(2)",
+     "title": "第64話「月を狩るⅠ」(2)",
+     "url": "https://comic-gardo.com/episode/2551460909784391806"
+    },
+    {
+     "date": "2026-01-31",
+     "label": "第64話「月を狩るⅠ」(1)",
+     "title": "第64話「月を狩るⅠ」(1)",
+     "url": "https://comic-gardo.com/episode/2551460909630045368"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-21",
+    "label": "第68話「竜種Ⅱ」(3)",
+    "title": "第68話「竜種Ⅱ」(3)",
+    "url": "https://comic-gardo.com/episode/12207421984444106094"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/magapoke/03021",
    "title": "普通の本はありません!",
@@ -798,7 +1119,7 @@
    "comicNo": 107068,
    "history": [
     {
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421983947538323",
@@ -904,7 +1225,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983947538323",
@@ -921,7 +1242,7 @@
    "comicNo": 215354,
    "history": [
     {
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "label": "第3話:悪魔の報復 後編",
      "title": "第3話:悪魔の報復 後編",
      "url": "https://comic-walker.com/detail/KC_020154_S/episodes/KC_0201540000400011_E?episodeType=latest"
@@ -940,7 +1261,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "label": "第3話:悪魔の報復 後編",
     "title": "第3話:悪魔の報復 後編",
     "url": "https://comic-walker.com/detail/KC_020154_S/episodes/KC_0201540000400011_E?episodeType=latest"
@@ -956,7 +1277,7 @@
    "comicNo": 87641,
    "history": [
     {
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "label": "第64話②",
      "title": "第64話②",
      "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600021_E?episodeType=latest"
@@ -1047,7 +1368,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "label": "第64話②",
     "title": "第64話②",
     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600021_E?episodeType=latest"
@@ -1063,7 +1384,7 @@
    "comicNo": 103123,
    "history": [
     {
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "label": "12/20 更新",
      "title": "12/20 更新",
      "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/263"
@@ -1154,7 +1475,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "label": "12/20 更新",
     "title": "12/20 更新",
     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/263"
@@ -17735,220 +18056,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/gardo/3269754496561211295",
-   "title": "異世界魔法は遅れてる!",
-   "site": "コミックガルド",
-   "thumbFile": "data/thumbs/60467.jpg",
-   "publisherUrl": "https://comic-gardo.com/episode/3269754496561211295",
-   "comicNo": 60467,
-   "history": [
-    {
-     "date": "2026-11-30",
-     "label": "第68話「竜種Ⅱ」(2)",
-     "title": "第68話「竜種Ⅱ」(2)",
-     "url": "https://comic-gardo.com/episode/12207421984350401469"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第68話「竜種Ⅱ」(1)",
-     "title": "第68話「竜種Ⅱ」(1)",
-     "url": "https://comic-gardo.com/episode/12207421984250527359"
-    },
-    {
-     "date": "2026-10-12",
-     "label": "第67話「竜種Ⅰ」(4)",
-     "title": "第67話「竜種Ⅰ」(4)",
-     "url": "https://comic-gardo.com/episode/12207421984065286780"
-    },
-    {
-     "date": "2026-09-21",
-     "label": "第67話「竜種Ⅰ」(3)",
-     "title": "第67話「竜種Ⅰ」(3)",
-     "url": "https://comic-gardo.com/episode/12207421983974311083"
-    },
-    {
-     "date": "2026-08-10",
-     "label": "第67話「竜種Ⅰ」(2)",
-     "title": "第67話「竜種Ⅰ」(2)",
-     "url": "https://comic-gardo.com/episode/12207421983891361001"
-    },
-    {
-     "date": "2026-07-20",
-     "label": "第67話「竜種Ⅰ」(1)",
-     "title": "第67話「竜種Ⅰ」(1)",
-     "url": "https://comic-gardo.com/episode/12207421983805724224"
-    },
-    {
-     "date": "2026-06-29",
-     "label": "第66話「月を狩るⅢ」(3)",
-     "title": "第66話「月を狩るⅢ」(3)",
-     "url": "https://comic-gardo.com/episode/12207421983638117172"
-    },
-    {
-     "date": "2026-06-08",
-     "label": "第66話「月を狩るⅢ」(2)",
-     "title": "第66話「月を狩るⅢ」(2)",
-     "url": "https://comic-gardo.com/episode/12207421983559640075"
-    },
-    {
-     "date": "2026-04-27",
-     "label": "第66話「月を狩るⅢ」(1)",
-     "title": "第66話「月を狩るⅢ」(1)",
-     "url": "https://comic-gardo.com/episode/12207421983480066533"
-    },
-    {
-     "date": "2026-04-06",
-     "label": "第65話「月を狩るⅡ」(3)",
-     "title": "第65話「月を狩るⅡ」(3)",
-     "url": "https://comic-gardo.com/episode/12207421983403087143"
-    },
-    {
-     "date": "2026-03-16",
-     "label": "第65話「月を狩るⅡ」(2)",
-     "title": "第65話「月を狩るⅡ」(2)",
-     "url": "https://comic-gardo.com/episode/12207421983321787810"
-    },
-    {
-     "date": "2026-02-23",
-     "label": "第65話「月を狩るⅡ」(1)",
-     "title": "第65話「月を狩るⅡ」(1)",
-     "url": "https://comic-gardo.com/episode/2551460910018618482"
-    },
-    {
-     "date": "2026-02-02",
-     "label": "第64話「月を狩るⅠ」(2)",
-     "title": "第64話「月を狩るⅠ」(2)",
-     "url": "https://comic-gardo.com/episode/2551460909784391806"
-    },
-    {
-     "date": "2026-01-31",
-     "label": "第64話「月を狩るⅠ」(1)",
-     "title": "第64話「月を狩るⅠ」(1)",
-     "url": "https://comic-gardo.com/episode/2551460909630045368"
-    },
-    {
-     "date": "2026-01-31",
-     "label": "第63話「新月の夜にⅤ」(2)",
-     "title": "第63話「新月の夜にⅤ」(2)",
-     "url": "https://comic-gardo.com/episode/2551460909449288704"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-30",
-    "label": "第68話「竜種Ⅱ」(2)",
-    "title": "第68話「竜種Ⅱ」(2)",
-    "url": "https://comic-gardo.com/episode/12207421984350401469"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/seiga/45341",
-   "title": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる",
-   "site": "ニコニコ漫画",
-   "thumbFile": "data/thumbs/99620.jpg",
-   "publisherUrl": "https://manga.nicovideo.jp/comic/45341",
-   "comicNo": 99620,
-   "history": [
-    {
-     "date": "2026-11-30",
-     "label": "2026/11/30 更新",
-     "title": "2026/11/30 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-11-16",
-     "label": "2026/11/16 更新",
-     "title": "2026/11/16 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "2026/11/02 更新",
-     "title": "2026/11/02 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-10-19",
-     "label": "2026/10/19 更新",
-     "title": "2026/10/19 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-10-12",
-     "label": "2026/10/12 更新",
-     "title": "2026/10/12 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-10-05",
-     "label": "2026/10/05 更新",
-     "title": "2026/10/05 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-09-21",
-     "label": "2026/09/21 更新",
-     "title": "2026/09/21 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-09-07",
-     "label": "2026/09/07 更新",
-     "title": "2026/09/07 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-08-24",
-     "label": "2026/08/24 更新",
-     "title": "2026/08/24 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-07-27",
-     "label": "2026/07/27 更新",
-     "title": "2026/07/27 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-07-13",
-     "label": "2026/07/13 更新",
-     "title": "2026/07/13 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-06-29",
-     "label": "2026/06/29 更新",
-     "title": "2026/06/29 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-06-15",
-     "label": "2026/06/15 更新",
-     "title": "2026/06/15 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-06-01",
-     "label": "2026/06/01 更新",
-     "title": "2026/06/01 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    },
-    {
-     "date": "2026-05-18",
-     "label": "2026/05/18 更新",
-     "title": "2026/05/18 更新",
-     "url": "https://manga.nicovideo.jp/comic/45341/new"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-30",
-    "label": "2026/11/30 更新",
-    "title": "2026/11/30 更新",
-    "url": "https://manga.nicovideo.jp/comic/45341/new"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/younganimal/5194e06f961ab",
    "title": "ドカ食いダイスキ! もちづきさん",
    "site": "ヤングアニマルWeb",
@@ -25771,113 +25878,6 @@
     "label": "更新",
     "title": "更新",
     "url": "https://pocket.shonenmagazine.com/title/00321/episode/400050"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/pixiv-comic/12044",
-   "title": "超弩級チート悪役令嬢の華麗なる復讐譚",
-   "site": "pixivコミック",
-   "thumbFile": "data/thumbs/141869.jpg",
-   "publisherUrl": "https://comic.pixiv.net/works/12044",
-   "comicNo": 141869,
-   "history": [
-    {
-     "date": "2026-08-10",
-     "label": "2026/08/10更新",
-     "title": "2026/08/10更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-03",
-     "label": "2026/08/03更新",
-     "title": "2026/08/03更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-27",
-     "label": "2026/07/27更新",
-     "title": "2026/07/27更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-20",
-     "label": "2026/07/20更新",
-     "title": "2026/07/20更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-13",
-     "label": "2026/07/13更新",
-     "title": "2026/07/13更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-06",
-     "label": "2026/07/06更新",
-     "title": "2026/07/06更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-29",
-     "label": "2026/06/29更新",
-     "title": "2026/06/29更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-15",
-     "label": "2026/06/15更新",
-     "title": "2026/06/15更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-08",
-     "label": "2026/06/08更新",
-     "title": "2026/06/08更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-01",
-     "label": "2026/06/01更新",
-     "title": "2026/06/01更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-25",
-     "label": "2026/05/25更新",
-     "title": "2026/05/25更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-18",
-     "label": "2026/05/18更新",
-     "title": "2026/05/18更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-11",
-     "label": "2026/05/11更新",
-     "title": "2026/05/11更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-04",
-     "label": "2026/05/04更新",
-     "title": "2026/05/04更新",
-     "url": null
-    },
-    {
-     "date": "2026-04-06",
-     "label": "2026/04/06更新",
-     "title": "2026/04/06更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-08-10",
-    "label": "2026/08/10更新",
-    "title": "2026/08/10更新",
-    "url": null
    },
    "error": null
   },
