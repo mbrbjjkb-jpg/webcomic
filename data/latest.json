@@ -1,7 +1,233 @@
 {
- "checkedAt": "2026-12-22T07:29:46+09:00",
+ "checkedAt": "2026-12-22T19:00:15+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comicride/24baa34eefbfd",
+   "title": "退魔師転生 ～過酷なエロゲ世界でキツネ顔の関西弁な性悪男はどないすりゃええですか?～",
+   "site": "ライコミ",
+   "thumbFile": "data/thumbs/207672.jpg",
+   "publisherUrl": "https://comicride.jp/series/24baa34eefbfd",
+   "comicNo": 207672,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "label": "第5話後編",
+     "title": "第5話後編",
+     "url": "https://comicride.jp/episodes/8d56e96c47ea3"
+    },
+    {
+     "date": "2026-11-17",
+     "label": "第5話前編",
+     "title": "第5話前編",
+     "url": "https://comicride.jp/episodes/74757a64b656b"
+    },
+    {
+     "date": "2026-09-19",
+     "label": "第4話",
+     "title": "第4話",
+     "url": "https://comicride.jp/episodes/5cc9f950aa718"
+    },
+    {
+     "date": "2026-08-17",
+     "label": "第3話",
+     "title": "第3話",
+     "url": "https://comicride.jp/episodes/ae4c5491850e9"
+    },
+    {
+     "date": "2026-07-28",
+     "label": "第2話②",
+     "title": "第2話②",
+     "url": "https://comicride.jp/episodes/146c0deef6af7"
+    },
+    {
+     "date": "2026-07-14",
+     "label": "第2話①",
+     "title": "第2話①",
+     "url": "https://comicride.jp/episodes/dca46b2a0f434"
+    },
+    {
+     "date": "2026-05-14",
+     "label": "第1話",
+     "title": "第1話",
+     "url": "https://comicride.jp/episodes/8a90065a3c256"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "label": "第5話後編",
+    "title": "第5話後編",
+    "url": "https://comicride.jp/episodes/8d56e96c47ea3"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_021505_S",
+   "title": "お姉さん派の俺がなぜちっちゃい君を好きになったのか?",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/216921.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_021505_S",
+   "comicNo": 216921,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "label": "第4話②",
+     "title": "第4話②",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000500021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-12-08",
+     "label": "第4話①",
+     "title": "第4話①",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000500011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-17",
+     "label": "第3話②",
+     "title": "第3話②",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000400021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-03",
+     "label": "第3話①",
+     "title": "第3話①",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "第2話②",
+     "title": "第2話②",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000300021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-21",
+     "label": "第2話①",
+     "title": "第2話①",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000300011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-20",
+     "label": "第1話",
+     "title": "第1話",
+     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000200011_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "label": "第4話②",
+    "title": "第4話②",
+    "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000500021_E?episodeType=latest"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_003663_S",
+   "title": "悪人面したB級冒険者 主人公とその幼馴染たちのパパになる",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/150792.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_003663_S",
+   "comicNo": 150792,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "label": "第29話-3「遺跡での戦い」",
+     "title": "第29話-3「遺跡での戦い」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500031_E?episodeType=latest"
+    },
+    {
+     "date": "2026-12-08",
+     "label": "第29話-2「遺跡での戦い」",
+     "title": "第29話-2「遺跡での戦い」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-24",
+     "label": "第29話-1「遺跡での戦い」",
+     "title": "第29話-1「遺跡での戦い」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-10",
+     "label": "第28話-2「意外な助っ人」",
+     "title": "第28話-2「意外な助っ人」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003400021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-27",
+     "label": "第28話-1「意外な助っ人」",
+     "title": "第28話-1「意外な助っ人」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-13",
+     "label": "第27話-2「共闘」",
+     "title": "第27話-2「共闘」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003300021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-22",
+     "label": "第27話-1「共闘」",
+     "title": "第27話-1「共闘」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003300011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-08",
+     "label": "第26話-2「家族を守るために」",
+     "title": "第26話-2「家族を守るために」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003200021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-25",
+     "label": "第26話-1「家族を守るために」",
+     "title": "第26話-1「家族を守るために」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003200011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-11",
+     "label": "第25話-2「女神教の狙い」",
+     "title": "第25話-2「女神教の狙い」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003000021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-21",
+     "label": "第25話-1「女神教の狙い」",
+     "title": "第25話-1「女神教の狙い」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003000011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-07",
+     "label": "第24話-2「父と子と」",
+     "title": "第24話-2「父と子と」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630002900021_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-04",
+     "label": "とある少年にとっての英雄(コミックス第3巻発売宣伝)",
+     "title": "とある少年にとっての英雄(コミックス第3巻発売宣伝)",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630001900011_E?co=true&episodeType=latest",
+     "extra": true
+    },
+    {
+     "date": "2026-06-23",
+     "label": "第24話-1「父と子と」",
+     "title": "第24話-1「父と子と」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630002900011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-09",
+     "label": "第23話-3「情報を引き出せ!」",
+     "title": "第23話-3「情報を引き出せ!」",
+     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630002800031_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-22",
+    "label": "第29話-3「遺跡での戦い」",
+    "title": "第29話-3「遺跡での戦い」",
+    "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500031_E?episodeType=latest"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/comic-days/4856001361557479910",
    "title": "地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。",
@@ -776,7 +1002,7 @@
    "comicNo": 60467,
    "history": [
     {
-     "date": "2026-12-22",
+     "date": "2026-12-21",
      "label": "第68話「竜種Ⅱ」(3)",
      "title": "第68話「竜種Ⅱ」(3)",
      "url": "https://comic-gardo.com/episode/12207421984444106094"
@@ -867,7 +1093,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "label": "第68話「竜種Ⅱ」(3)",
     "title": "第68話「竜種Ⅱ」(3)",
     "url": "https://comic-gardo.com/episode/12207421984444106094"
@@ -15536,167 +15762,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_003663_S",
-   "title": "悪人面したB級冒険者 主人公とその幼馴染たちのパパになる",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/150792.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_003663_S",
-   "comicNo": 150792,
-   "history": [
-    {
-     "date": "2026-12-08",
-     "label": "第29話-2「遺跡での戦い」",
-     "title": "第29話-2「遺跡での戦い」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-11-24",
-     "label": "第29話-1「遺跡での戦い」",
-     "title": "第29話-1「遺跡での戦い」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-11-10",
-     "label": "第28話-2「意外な助っ人」",
-     "title": "第28話-2「意外な助っ人」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003400021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-27",
-     "label": "第28話-1「意外な助っ人」",
-     "title": "第28話-1「意外な助っ人」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003400011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-13",
-     "label": "第27話-2「共闘」",
-     "title": "第27話-2「共闘」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003300021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-22",
-     "label": "第27話-1「共闘」",
-     "title": "第27話-1「共闘」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003300011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-08",
-     "label": "第26話-2「家族を守るために」",
-     "title": "第26話-2「家族を守るために」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003200021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-25",
-     "label": "第26話-1「家族を守るために」",
-     "title": "第26話-1「家族を守るために」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003200011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-11",
-     "label": "第25話-2「女神教の狙い」",
-     "title": "第25話-2「女神教の狙い」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003000021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-21",
-     "label": "第25話-1「女神教の狙い」",
-     "title": "第25話-1「女神教の狙い」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003000011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-07",
-     "label": "第24話-2「父と子と」",
-     "title": "第24話-2「父と子と」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630002900021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-04",
-     "label": "とある少年にとっての英雄(コミックス第3巻発売宣伝)",
-     "title": "とある少年にとっての英雄(コミックス第3巻発売宣伝)",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630001900011_E?co=true&episodeType=latest",
-     "extra": true
-    },
-    {
-     "date": "2026-06-23",
-     "label": "第24話-1「父と子と」",
-     "title": "第24話-1「父と子と」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630002900011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-09",
-     "label": "第23話-3「情報を引き出せ!」",
-     "title": "第23話-3「情報を引き出せ!」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630002800031_E?episodeType=latest"
-    },
-    {
-     "date": "2026-05-26",
-     "label": "第23話-2「情報を引き出せ!」",
-     "title": "第23話-2「情報を引き出せ!」",
-     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630002800021_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-08",
-    "label": "第29話-2「遺跡での戦い」",
-    "title": "第29話-2「遺跡での戦い」",
-    "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500021_E?episodeType=latest"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_021505_S",
-   "title": "お姉さん派の俺がなぜちっちゃい君を好きになったのか?",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/216921.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_021505_S",
-   "comicNo": 216921,
-   "history": [
-    {
-     "date": "2026-12-08",
-     "label": "第4話①",
-     "title": "第4話①",
-     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000500011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-11-17",
-     "label": "第3話②",
-     "title": "第3話②",
-     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000400021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-11-03",
-     "label": "第3話①",
-     "title": "第3話①",
-     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000400011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "第2話②",
-     "title": "第2話②",
-     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000300021_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-21",
-     "label": "第2話①",
-     "title": "第2話①",
-     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000300011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-20",
-     "label": "第1話",
-     "title": "第1話",
-     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000200011_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-08",
-    "label": "第4話①",
-    "title": "第4話①",
-    "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000500011_E?episodeType=latest"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/pixiv-comic/5531",
    "title": "異世界で土地を買って農場を作ろう",
    "site": "pixivコミック",
@@ -21955,59 +22020,6 @@
     "label": "最終話",
     "title": "最終話",
     "url": "https://yanmaga.jp/comics/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%A6%B9/e1a0e1c6d9a774cdf2c2fddb4db421ed"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comicride/24baa34eefbfd",
-   "title": "退魔師転生 ～過酷なエロゲ世界でキツネ顔の関西弁な性悪男はどないすりゃええですか?～",
-   "site": "ライコミ",
-   "thumbFile": "data/thumbs/207672.jpg",
-   "publisherUrl": "https://comicride.jp/series/24baa34eefbfd",
-   "comicNo": 207672,
-   "history": [
-    {
-     "date": "2026-11-17",
-     "label": "第5話前編",
-     "title": "第5話前編",
-     "url": "https://comicride.jp/episodes/74757a64b656b"
-    },
-    {
-     "date": "2026-09-19",
-     "label": "第4話",
-     "title": "第4話",
-     "url": "https://comicride.jp/episodes/5cc9f950aa718"
-    },
-    {
-     "date": "2026-08-17",
-     "label": "第3話",
-     "title": "第3話",
-     "url": "https://comicride.jp/episodes/ae4c5491850e9"
-    },
-    {
-     "date": "2026-07-28",
-     "label": "第2話②",
-     "title": "第2話②",
-     "url": "https://comicride.jp/episodes/146c0deef6af7"
-    },
-    {
-     "date": "2026-07-14",
-     "label": "第2話①",
-     "title": "第2話①",
-     "url": "https://comicride.jp/episodes/dca46b2a0f434"
-    },
-    {
-     "date": "2026-05-14",
-     "label": "第1話",
-     "title": "第1話",
-     "url": "https://comicride.jp/episodes/8a90065a3c256"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-17",
-    "label": "第5話前編",
-    "title": "第5話前編",
-    "url": "https://comicride.jp/episodes/74757a64b656b"
    },
    "error": null
   },
