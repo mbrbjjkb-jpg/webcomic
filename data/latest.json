@@ -1,7 +1,542 @@
 {
- "checkedAt": "2026-12-22T19:00:15+09:00",
+ "checkedAt": "2026-12-23T05:46:36+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/sunday-webry/2550689798720514298",
+   "title": "ロードマギアの弟子",
+   "site": "サンデーうぇぶり",
+   "thumbFile": "data/thumbs/170826.jpg",
+   "publisherUrl": "https://www.sunday-webry.com/episode/2550689798720514298",
+   "comicNo": 170826,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "label": "第86話 王都の戦い6",
+     "title": "第86話 王都の戦い6",
+     "url": "https://www.sunday-webry.com/episode/12207421984690114277"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "おまけ",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984656817257"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "第85話 王都の戦い5",
+     "title": "第85話 王都の戦い5",
+     "url": "https://www.sunday-webry.com/episode/12207421984630170425"
+    },
+    {
+     "date": "2026-12-02",
+     "label": "第84話 王都の戦い4",
+     "title": "第84話 王都の戦い4",
+     "url": "https://www.sunday-webry.com/episode/12207421984598888850"
+    },
+    {
+     "date": "2026-11-25",
+     "label": "おまけ",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984565794740"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "第83話 王都の戦い3",
+     "title": "第83話 王都の戦い3",
+     "url": "https://www.sunday-webry.com/episode/12207421984535973165"
+    },
+    {
+     "date": "2026-11-11",
+     "label": "第82話 王都の戦い2",
+     "title": "第82話 王都の戦い2",
+     "url": "https://www.sunday-webry.com/episode/12207421984504574421"
+    },
+    {
+     "date": "2026-11-04",
+     "label": "おまけ",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984467508049"
+    },
+    {
+     "date": "2026-10-28",
+     "label": "第81話 王都の戦い1",
+     "title": "第81話 王都の戦い1",
+     "url": "https://www.sunday-webry.com/episode/12207421984440175019"
+    },
+    {
+     "date": "2026-10-21",
+     "label": "第80話 姫と少年",
+     "title": "第80話 姫と少年",
+     "url": "https://www.sunday-webry.com/episode/12207421984407441972"
+    },
+    {
+     "date": "2026-10-14",
+     "label": "おまけ",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984373282709"
+    },
+    {
+     "date": "2026-10-07",
+     "label": "第79話 ライン王家",
+     "title": "第79話 ライン王家",
+     "url": "https://www.sunday-webry.com/episode/12207421984341276148"
+    },
+    {
+     "date": "2026-09-30",
+     "label": "第78話 逆撃の時",
+     "title": "第78話 逆撃の時",
+     "url": "https://www.sunday-webry.com/episode/12207421984309321616"
+    },
+    {
+     "date": "2026-09-23",
+     "label": "おまけ",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984255374514"
+    },
+    {
+     "date": "2026-09-16",
+     "label": "第77話 悪巧みの午後",
+     "title": "第77話 悪巧みの午後",
+     "url": "https://www.sunday-webry.com/episode/12207421984242740147"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "label": "第86話 王都の戦い6",
+    "title": "第86話 王都の戦い6",
+    "url": "https://www.sunday-webry.com/episode/12207421984690114277"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/ganganonline/45",
+   "title": "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
+   "site": "ガンガンONLINE",
+   "thumbFile": "data/thumbs/94794.jpg",
+   "publisherUrl": "https://www.ganganonline.com/title/45",
+   "comicNo": 94794,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "label": "2026.12.23更新",
+     "title": "2026.12.23更新",
+     "url": "https://www.ganganonline.com/title/45/chapter/133358"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "2026.12.16更新",
+     "title": "2026.12.16更新",
+     "url": "https://www.ganganonline.com/title/45/chapter/133361"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "2026.12.09更新",
+     "title": "2026.12.09更新",
+     "url": null
+    },
+    {
+     "date": "2026-12-02",
+     "label": "2026.12.02更新",
+     "title": "2026.12.02更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-25",
+     "label": "2026.11.25更新",
+     "title": "2026.11.25更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-18",
+     "label": "2026.11.18更新",
+     "title": "2026.11.18更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-11",
+     "label": "2026.11.11更新",
+     "title": "2026.11.11更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-04",
+     "label": "2026.11.04更新",
+     "title": "2026.11.04更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-28",
+     "label": "2026.10.28更新",
+     "title": "2026.10.28更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-21",
+     "label": "2026.10.21更新",
+     "title": "2026.10.21更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-14",
+     "label": "2026.10.14更新",
+     "title": "2026.10.14更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-07",
+     "label": "2026.10.07更新",
+     "title": "2026.10.07更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-30",
+     "label": "2026.09.30更新",
+     "title": "2026.09.30更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-23",
+     "label": "2026.09.23更新",
+     "title": "2026.09.23更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-16",
+     "label": "2026.09.16更新",
+     "title": "2026.09.16更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "label": "2026.12.23更新",
+    "title": "2026.12.23更新",
+    "url": "https://www.ganganonline.com/title/45/chapter/133358"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/ganganonline/65",
+   "title": "転生賢者の異世界ライフ ～第二の職業を得て、世界最強になりました～",
+   "site": "ガンガンONLINE",
+   "thumbFile": "data/thumbs/79962.jpg",
+   "publisherUrl": "https://www.ganganonline.com/title/65",
+   "comicNo": 79962,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "label": "2026.12.23更新",
+     "title": "2026.12.23更新",
+     "url": "https://www.ganganonline.com/title/65/chapter/132980"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "2026.12.16更新",
+     "title": "2026.12.16更新",
+     "url": "https://www.ganganonline.com/title/65/chapter/132983"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "2026.12.09更新",
+     "title": "2026.12.09更新",
+     "url": null
+    },
+    {
+     "date": "2026-12-02",
+     "label": "2026.12.02更新",
+     "title": "2026.12.02更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-25",
+     "label": "2026.11.25更新",
+     "title": "2026.11.25更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-18",
+     "label": "2026.11.18更新",
+     "title": "2026.11.18更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-11",
+     "label": "2026.11.11更新",
+     "title": "2026.11.11更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-04",
+     "label": "2026.11.04更新",
+     "title": "2026.11.04更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-28",
+     "label": "2026.10.28更新",
+     "title": "2026.10.28更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-21",
+     "label": "2026.10.21更新",
+     "title": "2026.10.21更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-14",
+     "label": "2026.10.14更新",
+     "title": "2026.10.14更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-07",
+     "label": "2026.10.07更新",
+     "title": "2026.10.07更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-30",
+     "label": "2026.09.30更新",
+     "title": "2026.09.30更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-23",
+     "label": "2026.09.23更新",
+     "title": "2026.09.23更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-16",
+     "label": "2026.09.16更新",
+     "title": "2026.09.16更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "label": "2026.12.23更新",
+    "title": "2026.12.23更新",
+    "url": "https://www.ganganonline.com/title/65/chapter/132980"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/ganganonline/43",
+   "title": "神達に拾われた男",
+   "site": "ガンガンONLINE",
+   "thumbFile": "data/thumbs/71635.jpg",
+   "publisherUrl": "https://www.ganganonline.com/title/43",
+   "comicNo": 71635,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "label": "2026.12.23更新",
+     "title": "2026.12.23更新",
+     "url": "https://www.ganganonline.com/title/43/chapter/137045"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "2026.12.16更新",
+     "title": "2026.12.16更新",
+     "url": "https://www.ganganonline.com/title/43/chapter/137048"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "2026.12.09更新",
+     "title": "2026.12.09更新",
+     "url": null
+    },
+    {
+     "date": "2026-12-02",
+     "label": "2026.12.02更新",
+     "title": "2026.12.02更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-11",
+     "label": "2026.11.11更新",
+     "title": "2026.11.11更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-28",
+     "label": "2026.10.28更新",
+     "title": "2026.10.28更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-14",
+     "label": "2026.10.14更新",
+     "title": "2026.10.14更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-26",
+     "label": "2026.08.26更新",
+     "title": "2026.08.26更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-12",
+     "label": "2026.08.12更新",
+     "title": "2026.08.12更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-22",
+     "label": "2026.07.22更新",
+     "title": "2026.07.22更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-08",
+     "label": "2026.07.08更新",
+     "title": "2026.07.08更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-24",
+     "label": "2026.06.24更新",
+     "title": "2026.06.24更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-10",
+     "label": "2026.06.10更新",
+     "title": "2026.06.10更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-13",
+     "label": "2026.05.13更新",
+     "title": "2026.05.13更新",
+     "url": null
+    },
+    {
+     "date": "2026-04-08",
+     "label": "2026.04.08更新",
+     "title": "2026.04.08更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "label": "2026.12.23更新",
+    "title": "2026.12.23更新",
+    "url": "https://www.ganganonline.com/title/43/chapter/137045"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/youngchampion/bf2c9e592b7ee",
+   "title": "片田舎のおっさん、剣聖になる～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件...",
+   "site": "ヤンチャンWeb",
+   "thumbFile": "data/thumbs/148778.jpg",
+   "publisherUrl": "https://youngchampion.jp/series/bf2c9e592b7ee",
+   "comicNo": 148778,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "label": "第44話①-2",
+     "title": "第44話①-2",
+     "url": "https://youngchampion.jp/episodes/fc4402c789ea8"
+    },
+    {
+     "date": "2026-11-04",
+     "label": "第44話①-1",
+     "title": "第44話①-1",
+     "url": "https://youngchampion.jp/episodes/7ae409d51a017"
+    },
+    {
+     "date": "2026-10-27",
+     "label": "第43話③",
+     "title": "第43話③",
+     "url": "https://youngchampion.jp/episodes/6b7a6541ecc88"
+    },
+    {
+     "date": "2026-09-30",
+     "label": "第43話②",
+     "title": "第43話②",
+     "url": "https://youngchampion.jp/episodes/586ebe9080b93"
+    },
+    {
+     "date": "2026-09-22",
+     "label": "第43話①",
+     "title": "第43話①",
+     "url": "https://youngchampion.jp/episodes/dfaa264095c94"
+    },
+    {
+     "date": "2026-09-08",
+     "label": "第42話②",
+     "title": "第42話②",
+     "url": "https://youngchampion.jp/episodes/b7880dc5bf761"
+    },
+    {
+     "date": "2026-09-03",
+     "label": "第42話①",
+     "title": "第42話①",
+     "url": "https://youngchampion.jp/episodes/3b9320923af51"
+    },
+    {
+     "date": "2026-08-25",
+     "label": "第41話④",
+     "title": "第41話④",
+     "url": "https://youngchampion.jp/episodes/fce42753e258c"
+    },
+    {
+     "date": "2026-08-05",
+     "label": "第41話③",
+     "title": "第41話③",
+     "url": "https://youngchampion.jp/episodes/2b932ced47b3a"
+    },
+    {
+     "date": "2026-07-28",
+     "label": "第41話②",
+     "title": "第41話②",
+     "url": "https://youngchampion.jp/episodes/2b5e9bd7d02b3"
+    },
+    {
+     "date": "2026-06-16",
+     "label": "第41話①",
+     "title": "第41話①",
+     "url": "https://youngchampion.jp/episodes/0c6828f8420a2/"
+    },
+    {
+     "date": "2026-06-09",
+     "label": "第40話②-2",
+     "title": "第40話②-2",
+     "url": "https://youngchampion.jp/episodes/5b8c724da7a30/"
+    },
+    {
+     "date": "2026-06-02",
+     "label": "第40話②-1",
+     "title": "第40話②-1",
+     "url": "https://youngchampion.jp/episodes/2dafb97b5d7d3/"
+    },
+    {
+     "date": "2026-05-26",
+     "label": "第40話①-2",
+     "title": "第40話①-2",
+     "url": "https://youngchampion.jp/episodes/b07025531cfde/"
+    },
+    {
+     "date": "2026-05-05",
+     "label": "第40話①-1",
+     "title": "第40話①-1",
+     "url": "https://youngchampion.jp/episodes/c5140b7fe0ca1/"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-23",
+    "label": "第44話①-2",
+    "title": "第44話①-2",
+    "url": "https://youngchampion.jp/episodes/fc4402c789ea8"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/comicride/24baa34eefbfd",
    "title": "退魔師転生 ～過酷なエロゲ世界でキツネ顔の関西弁な性悪男はどないすりゃええですか?～",
@@ -11,7 +546,7 @@
    "comicNo": 207672,
    "history": [
     {
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "label": "第5話後編",
      "title": "第5話後編",
      "url": "https://comicride.jp/episodes/8d56e96c47ea3"
@@ -54,7 +589,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "label": "第5話後編",
     "title": "第5話後編",
     "url": "https://comicride.jp/episodes/8d56e96c47ea3"
@@ -70,7 +605,7 @@
    "comicNo": 216921,
    "history": [
     {
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "label": "第4話②",
      "title": "第4話②",
      "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000500021_E?episodeType=latest"
@@ -113,7 +648,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "label": "第4話②",
     "title": "第4話②",
     "url": "https://comic-walker.com/detail/KC_021505_S/episodes/KC_0215050000500021_E?episodeType=latest"
@@ -129,7 +664,7 @@
    "comicNo": 150792,
    "history": [
     {
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "label": "第29話-3「遺跡での戦い」",
      "title": "第29話-3「遺跡での戦い」",
      "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500031_E?episodeType=latest"
@@ -221,7 +756,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "label": "第29話-3「遺跡での戦い」",
     "title": "第29話-3「遺跡での戦い」",
     "url": "https://comic-walker.com/detail/KC_003663_S/episodes/KC_0036630003500031_E?episodeType=latest"
@@ -9073,434 +9608,6 @@
     "label": "第54話",
     "title": "第54話",
     "url": "https://yanmaga.jp/comics/108P1%E5%B9%B4%E5%BE%8C%E3%81%AB%E7%B5%B6%E5%AF%BE108P%E3%81%99%E3%82%8B%E8%A9%B1/8024d36de368feb4d5926129742b9d70"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/sunday-webry/2550689798720514298",
-   "title": "ロードマギアの弟子",
-   "site": "サンデーうぇぶり",
-   "thumbFile": "data/thumbs/170826.jpg",
-   "publisherUrl": "https://www.sunday-webry.com/episode/2550689798720514298",
-   "comicNo": 170826,
-   "history": [
-    {
-     "date": "2026-12-16",
-     "label": "おまけ",
-     "title": "おまけ",
-     "url": "https://www.sunday-webry.com/episode/12207421984656817257"
-    },
-    {
-     "date": "2026-12-09",
-     "label": "第85話 王都の戦い5",
-     "title": "第85話 王都の戦い5",
-     "url": "https://www.sunday-webry.com/episode/12207421984630170425"
-    },
-    {
-     "date": "2026-12-02",
-     "label": "第84話 王都の戦い4",
-     "title": "第84話 王都の戦い4",
-     "url": "https://www.sunday-webry.com/episode/12207421984598888850"
-    },
-    {
-     "date": "2026-11-25",
-     "label": "おまけ",
-     "title": "おまけ",
-     "url": "https://www.sunday-webry.com/episode/12207421984565794740"
-    },
-    {
-     "date": "2026-11-18",
-     "label": "第83話 王都の戦い3",
-     "title": "第83話 王都の戦い3",
-     "url": "https://www.sunday-webry.com/episode/12207421984535973165"
-    },
-    {
-     "date": "2026-11-11",
-     "label": "第82話 王都の戦い2",
-     "title": "第82話 王都の戦い2",
-     "url": "https://www.sunday-webry.com/episode/12207421984504574421"
-    },
-    {
-     "date": "2026-11-04",
-     "label": "おまけ",
-     "title": "おまけ",
-     "url": "https://www.sunday-webry.com/episode/12207421984467508049"
-    },
-    {
-     "date": "2026-10-28",
-     "label": "第81話 王都の戦い1",
-     "title": "第81話 王都の戦い1",
-     "url": "https://www.sunday-webry.com/episode/12207421984440175019"
-    },
-    {
-     "date": "2026-10-21",
-     "label": "第80話 姫と少年",
-     "title": "第80話 姫と少年",
-     "url": "https://www.sunday-webry.com/episode/12207421984407441972"
-    },
-    {
-     "date": "2026-10-14",
-     "label": "おまけ",
-     "title": "おまけ",
-     "url": "https://www.sunday-webry.com/episode/12207421984373282709"
-    },
-    {
-     "date": "2026-10-07",
-     "label": "第79話 ライン王家",
-     "title": "第79話 ライン王家",
-     "url": "https://www.sunday-webry.com/episode/12207421984341276148"
-    },
-    {
-     "date": "2026-09-30",
-     "label": "第78話 逆撃の時",
-     "title": "第78話 逆撃の時",
-     "url": "https://www.sunday-webry.com/episode/12207421984309321616"
-    },
-    {
-     "date": "2026-09-23",
-     "label": "おまけ",
-     "title": "おまけ",
-     "url": "https://www.sunday-webry.com/episode/12207421984255374514"
-    },
-    {
-     "date": "2026-09-16",
-     "label": "第77話 悪巧みの午後",
-     "title": "第77話 悪巧みの午後",
-     "url": "https://www.sunday-webry.com/episode/12207421984242740147"
-    },
-    {
-     "date": "2026-09-09",
-     "label": "第76話 誤算",
-     "title": "第76話 誤算",
-     "url": "https://www.sunday-webry.com/episode/12207421984209691598"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-16",
-    "label": "おまけ",
-    "title": "おまけ",
-    "url": "https://www.sunday-webry.com/episode/12207421984656817257"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/ganganonline/45",
-   "title": "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
-   "site": "ガンガンONLINE",
-   "thumbFile": "data/thumbs/94794.jpg",
-   "publisherUrl": "https://www.ganganonline.com/title/45",
-   "comicNo": 94794,
-   "history": [
-    {
-     "date": "2026-12-16",
-     "label": "2026.12.16更新",
-     "title": "2026.12.16更新",
-     "url": "https://www.ganganonline.com/title/45/chapter/133361"
-    },
-    {
-     "date": "2026-12-09",
-     "label": "2026.12.09更新",
-     "title": "2026.12.09更新",
-     "url": "https://www.ganganonline.com/title/45/chapter/133364"
-    },
-    {
-     "date": "2026-12-02",
-     "label": "2026.12.02更新",
-     "title": "2026.12.02更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-25",
-     "label": "2026.11.25更新",
-     "title": "2026.11.25更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-18",
-     "label": "2026.11.18更新",
-     "title": "2026.11.18更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-11",
-     "label": "2026.11.11更新",
-     "title": "2026.11.11更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-04",
-     "label": "2026.11.04更新",
-     "title": "2026.11.04更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-28",
-     "label": "2026.10.28更新",
-     "title": "2026.10.28更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-21",
-     "label": "2026.10.21更新",
-     "title": "2026.10.21更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-14",
-     "label": "2026.10.14更新",
-     "title": "2026.10.14更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-07",
-     "label": "2026.10.07更新",
-     "title": "2026.10.07更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-30",
-     "label": "2026.09.30更新",
-     "title": "2026.09.30更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-23",
-     "label": "2026.09.23更新",
-     "title": "2026.09.23更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-16",
-     "label": "2026.09.16更新",
-     "title": "2026.09.16更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-09",
-     "label": "2026.09.09更新",
-     "title": "2026.09.09更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-12-16",
-    "label": "2026.12.16更新",
-    "title": "2026.12.16更新",
-    "url": "https://www.ganganonline.com/title/45/chapter/133361"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/ganganonline/65",
-   "title": "転生賢者の異世界ライフ ～第二の職業を得て、世界最強になりました～",
-   "site": "ガンガンONLINE",
-   "thumbFile": "data/thumbs/79962.jpg",
-   "publisherUrl": "https://www.ganganonline.com/title/65",
-   "comicNo": 79962,
-   "history": [
-    {
-     "date": "2026-12-16",
-     "label": "2026.12.16更新",
-     "title": "2026.12.16更新",
-     "url": "https://www.ganganonline.com/title/65/chapter/132983"
-    },
-    {
-     "date": "2026-12-09",
-     "label": "2026.12.09更新",
-     "title": "2026.12.09更新",
-     "url": "https://www.ganganonline.com/title/65/chapter/132986"
-    },
-    {
-     "date": "2026-12-02",
-     "label": "2026.12.02更新",
-     "title": "2026.12.02更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-25",
-     "label": "2026.11.25更新",
-     "title": "2026.11.25更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-18",
-     "label": "2026.11.18更新",
-     "title": "2026.11.18更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-11",
-     "label": "2026.11.11更新",
-     "title": "2026.11.11更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-04",
-     "label": "2026.11.04更新",
-     "title": "2026.11.04更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-28",
-     "label": "2026.10.28更新",
-     "title": "2026.10.28更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-21",
-     "label": "2026.10.21更新",
-     "title": "2026.10.21更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-14",
-     "label": "2026.10.14更新",
-     "title": "2026.10.14更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-07",
-     "label": "2026.10.07更新",
-     "title": "2026.10.07更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-30",
-     "label": "2026.09.30更新",
-     "title": "2026.09.30更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-23",
-     "label": "2026.09.23更新",
-     "title": "2026.09.23更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-16",
-     "label": "2026.09.16更新",
-     "title": "2026.09.16更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-09",
-     "label": "2026.09.09更新",
-     "title": "2026.09.09更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-12-16",
-    "label": "2026.12.16更新",
-    "title": "2026.12.16更新",
-    "url": "https://www.ganganonline.com/title/65/chapter/132983"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/ganganonline/43",
-   "title": "神達に拾われた男",
-   "site": "ガンガンONLINE",
-   "thumbFile": "data/thumbs/71635.jpg",
-   "publisherUrl": "https://www.ganganonline.com/title/43",
-   "comicNo": 71635,
-   "history": [
-    {
-     "date": "2026-12-16",
-     "label": "2026.12.16更新",
-     "title": "2026.12.16更新",
-     "url": "https://www.ganganonline.com/title/43/chapter/137048"
-    },
-    {
-     "date": "2026-12-09",
-     "label": "2026.12.09更新",
-     "title": "2026.12.09更新",
-     "url": "https://www.ganganonline.com/title/43/chapter/137051"
-    },
-    {
-     "date": "2026-12-02",
-     "label": "2026.12.02更新",
-     "title": "2026.12.02更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-11",
-     "label": "2026.11.11更新",
-     "title": "2026.11.11更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-28",
-     "label": "2026.10.28更新",
-     "title": "2026.10.28更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-14",
-     "label": "2026.10.14更新",
-     "title": "2026.10.14更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-26",
-     "label": "2026.08.26更新",
-     "title": "2026.08.26更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-12",
-     "label": "2026.08.12更新",
-     "title": "2026.08.12更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-22",
-     "label": "2026.07.22更新",
-     "title": "2026.07.22更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-08",
-     "label": "2026.07.08更新",
-     "title": "2026.07.08更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-24",
-     "label": "2026.06.24更新",
-     "title": "2026.06.24更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-10",
-     "label": "2026.06.10更新",
-     "title": "2026.06.10更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-13",
-     "label": "2026.05.13更新",
-     "title": "2026.05.13更新",
-     "url": null
-    },
-    {
-     "date": "2026-04-08",
-     "label": "2026.04.08更新",
-     "title": "2026.04.08更新",
-     "url": null
-    },
-    {
-     "date": "2026-03-25",
-     "label": "2026.03.25更新",
-     "title": "2026.03.25更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-12-16",
-    "label": "2026.12.16更新",
-    "title": "2026.12.16更新",
-    "url": "https://www.ganganonline.com/title/43/chapter/137048"
    },
    "error": null
   },
@@ -23450,113 +23557,6 @@
     "label": "11/5",
     "title": "11/5",
     "url": null
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/youngchampion/bf2c9e592b7ee",
-   "title": "片田舎のおっさん、剣聖になる～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件...",
-   "site": "ヤンチャンWeb",
-   "thumbFile": "data/thumbs/148778.jpg",
-   "publisherUrl": "https://youngchampion.jp/series/bf2c9e592b7ee",
-   "comicNo": 148778,
-   "history": [
-    {
-     "date": "2026-11-04",
-     "label": "第44話①-1",
-     "title": "第44話①-1",
-     "url": "https://youngchampion.jp/episodes/7ae409d51a017"
-    },
-    {
-     "date": "2026-10-27",
-     "label": "第43話③",
-     "title": "第43話③",
-     "url": "https://youngchampion.jp/episodes/6b7a6541ecc88"
-    },
-    {
-     "date": "2026-09-30",
-     "label": "第43話②",
-     "title": "第43話②",
-     "url": "https://youngchampion.jp/episodes/586ebe9080b93"
-    },
-    {
-     "date": "2026-09-22",
-     "label": "第43話①",
-     "title": "第43話①",
-     "url": "https://youngchampion.jp/episodes/dfaa264095c94"
-    },
-    {
-     "date": "2026-09-08",
-     "label": "第42話②",
-     "title": "第42話②",
-     "url": "https://youngchampion.jp/episodes/b7880dc5bf761"
-    },
-    {
-     "date": "2026-09-03",
-     "label": "第42話①",
-     "title": "第42話①",
-     "url": "https://youngchampion.jp/episodes/3b9320923af51"
-    },
-    {
-     "date": "2026-08-25",
-     "label": "第41話④",
-     "title": "第41話④",
-     "url": "https://youngchampion.jp/episodes/fce42753e258c"
-    },
-    {
-     "date": "2026-08-05",
-     "label": "第41話③",
-     "title": "第41話③",
-     "url": "https://youngchampion.jp/episodes/2b932ced47b3a"
-    },
-    {
-     "date": "2026-07-28",
-     "label": "第41話②",
-     "title": "第41話②",
-     "url": "https://youngchampion.jp/episodes/2b5e9bd7d02b3"
-    },
-    {
-     "date": "2026-06-16",
-     "label": "第41話①",
-     "title": "第41話①",
-     "url": "https://youngchampion.jp/episodes/0c6828f8420a2/"
-    },
-    {
-     "date": "2026-06-09",
-     "label": "第40話②-2",
-     "title": "第40話②-2",
-     "url": "https://youngchampion.jp/episodes/5b8c724da7a30/"
-    },
-    {
-     "date": "2026-06-02",
-     "label": "第40話②-1",
-     "title": "第40話②-1",
-     "url": "https://youngchampion.jp/episodes/2dafb97b5d7d3/"
-    },
-    {
-     "date": "2026-05-26",
-     "label": "第40話①-2",
-     "title": "第40話①-2",
-     "url": "https://youngchampion.jp/episodes/b07025531cfde/"
-    },
-    {
-     "date": "2026-05-05",
-     "label": "第40話①-1",
-     "title": "第40話①-1",
-     "url": "https://youngchampion.jp/episodes/c5140b7fe0ca1/"
-    },
-    {
-     "date": "2026-04-28",
-     "label": "第39話②-2",
-     "title": "第39話②-2",
-     "url": "https://youngchampion.jp/episodes/01104c6c7de45/"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-04",
-    "label": "第44話①-1",
-    "title": "第44話①-1",
-    "url": "https://youngchampion.jp/episodes/7ae409d51a017"
    },
    "error": null
   },
