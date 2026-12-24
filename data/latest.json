@@ -1,7 +1,863 @@
 {
- "checkedAt": "2026-12-24T10:20:21+09:00",
+ "checkedAt": "2026-12-24T19:05:53+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comic-earthstar/14079602755509011976",
+   "title": "転生してハイエルフになりましたが、スローライフは120年で飽きました -Highelf with a...",
+   "site": "コミック アース・スター",
+   "thumbFile": "data/thumbs/119860.jpg",
+   "publisherUrl": "https://comic-earthstar.com/episode/14079602755509011976",
+   "comicNo": 119860,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "第55話①",
+     "title": "第55話①",
+     "url": "https://comic-earthstar.com/episode/12207421984416150704"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "断章 初恋の終わり",
+     "title": "断章 初恋の終わり",
+     "url": "https://comic-earthstar.com/episode/12207421984349347326"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "断章 王座にて",
+     "title": "断章 王座にて",
+     "url": "https://comic-earthstar.com/episode/12207421984349347321"
+    },
+    {
+     "date": "2026-10-08",
+     "label": "第54話②",
+     "title": "第54話②",
+     "url": "https://comic-earthstar.com/episode/12207421984217651566"
+    },
+    {
+     "date": "2026-09-24",
+     "label": "第54話①",
+     "title": "第54話①",
+     "url": "https://comic-earthstar.com/episode/12207421984156783733"
+    },
+    {
+     "date": "2026-09-10",
+     "label": "第53話②",
+     "title": "第53話②",
+     "url": "https://comic-earthstar.com/episode/12207421984094164493"
+    },
+    {
+     "date": "2026-08-27",
+     "label": "第53話①",
+     "title": "第53話①",
+     "url": "https://comic-earthstar.com/episode/12207421984005153589"
+    },
+    {
+     "date": "2026-08-13",
+     "label": "第52話②",
+     "title": "第52話②",
+     "url": "https://comic-earthstar.com/episode/12207421983946745862"
+    },
+    {
+     "date": "2026-07-23",
+     "label": "第52話①",
+     "title": "第52話①",
+     "url": "https://comic-earthstar.com/episode/12207421983889924383"
+    },
+    {
+     "date": "2026-07-09",
+     "label": "第51話②",
+     "title": "第51話②",
+     "url": "https://comic-earthstar.com/episode/12207421983833508580"
+    },
+    {
+     "date": "2026-06-25",
+     "label": "第51話①",
+     "title": "第51話①",
+     "url": "https://comic-earthstar.com/episode/12207421983637427947"
+    },
+    {
+     "date": "2026-06-18",
+     "label": "第1話① 無料公開中!期間限定",
+     "title": "第1話① 無料公開中!期間限定",
+     "url": "https://comic-earthstar.com/episode/14079602755509011976"
+    },
+    {
+     "date": "2026-06-11",
+     "label": "第50話②",
+     "title": "第50話②",
+     "url": "https://comic-earthstar.com/episode/12207421983588550051"
+    },
+    {
+     "date": "2026-04-23",
+     "label": "第50話①",
+     "title": "第50話①",
+     "url": "https://comic-earthstar.com/episode/12207421983536909475"
+    },
+    {
+     "date": "2026-04-09",
+     "label": "第49話②",
+     "title": "第49話②",
+     "url": "https://comic-earthstar.com/episode/12207421983483771965"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "第55話①",
+    "title": "第55話①",
+    "url": "https://comic-earthstar.com/episode/12207421984416150704"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-earthstar/14079602755509014457",
+   "title": "冒険者になりたいと都に出て行った娘がSランクになってた 黒髪の戦乙女",
+   "site": "コミック アース・スター",
+   "thumbFile": "data/thumbs/76352.jpg",
+   "publisherUrl": "https://comic-earthstar.com/episode/14079602755509014457",
+   "comicNo": 76352,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "第51話 後編",
+     "title": "第51話 後編",
+     "url": "https://comic-earthstar.com/episode/12207421984416150905"
+    },
+    {
+     "date": "2026-11-05",
+     "label": "第51話 前編",
+     "title": "第51話 前編",
+     "url": "https://comic-earthstar.com/episode/12207421984217651783"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "第50話 後編",
+     "title": "第50話 後編",
+     "url": "https://comic-earthstar.com/episode/12207421984156783783"
+    },
+    {
+     "date": "2026-09-10",
+     "label": "第50話 前編",
+     "title": "第50話 前編",
+     "url": "https://comic-earthstar.com/episode/12207421983833508644"
+    },
+    {
+     "date": "2026-08-27",
+     "label": "第49話 後編",
+     "title": "第49話 後編",
+     "url": "https://comic-earthstar.com/episode/12207421983777761755"
+    },
+    {
+     "date": "2026-06-11",
+     "label": "第49話 前編",
+     "title": "第49話 前編",
+     "url": "https://comic-earthstar.com/episode/12207421983536909788"
+    },
+    {
+     "date": "2026-05-28",
+     "label": "第48話 後編",
+     "title": "第48話 後編",
+     "url": "https://comic-earthstar.com/episode/12207421983483772096"
+    },
+    {
+     "date": "2026-03-26",
+     "label": "第48話 前編",
+     "title": "第48話 前編",
+     "url": "https://comic-earthstar.com/episode/2551460909967645419"
+    },
+    {
+     "date": "2026-03-12",
+     "label": "第47話 後編",
+     "title": "第47話 後編",
+     "url": "https://comic-earthstar.com/episode/2551460909942346156"
+    },
+    {
+     "date": "2026-01-01",
+     "label": "第47話 前編",
+     "title": "第47話 前編",
+     "url": "https://comic-earthstar.com/episode/2551460909942346146"
+    },
+    {
+     "date": "2025-12-18",
+     "label": "第46話 後編",
+     "title": "第46話 後編",
+     "url": "https://comic-earthstar.com/episode/2551460909571127116"
+    },
+    {
+     "date": "2025-09-25",
+     "label": "第46話 前編",
+     "title": "第46話 前編",
+     "url": "https://comic-earthstar.com/episode/2550912965826413649"
+    },
+    {
+     "date": "2025-09-11",
+     "label": "第45話 後編",
+     "title": "第45話 後編",
+     "url": "https://comic-earthstar.com/episode/2550912965765920091"
+    },
+    {
+     "date": "2025-06-12",
+     "label": "第45話 前編",
+     "title": "第45話 前編",
+     "url": "https://comic-earthstar.com/episode/2550912965574410416"
+    },
+    {
+     "date": "2025-05-29",
+     "label": "第44話 後編",
+     "title": "第44話 後編",
+     "url": "https://comic-earthstar.com/episode/2550912965511074611"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "第51話 後編",
+    "title": "第51話 後編",
+    "url": "https://comic-earthstar.com/episode/12207421984416150905"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/alphapolis/852000274",
+   "title": "追い出された万能職に新しい人生が始まりました",
+   "site": "アルファポリス",
+   "thumbFile": "data/thumbs/90842.jpg",
+   "publisherUrl": "https://www.alphapolis.co.jp/manga/official/852000274",
+   "comicNo": 90842,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "12/24",
+     "title": "12/24",
+     "url": null
+    },
+    {
+     "date": "2026-11-26",
+     "label": "11/26",
+     "title": "11/26",
+     "url": null
+    },
+    {
+     "date": "2026-10-29",
+     "label": "10/29",
+     "title": "10/29",
+     "url": null
+    },
+    {
+     "date": "2026-08-27",
+     "label": "8/27",
+     "title": "8/27",
+     "url": null
+    },
+    {
+     "date": "2026-07-30",
+     "label": "7/30",
+     "title": "7/30",
+     "url": null
+    },
+    {
+     "date": "2026-06-25",
+     "label": "6/25",
+     "title": "6/25",
+     "url": null
+    },
+    {
+     "date": "2026-05-28",
+     "label": "5/28",
+     "title": "5/28",
+     "url": null
+    },
+    {
+     "date": "2026-04-23",
+     "label": "4/23",
+     "title": "4/23",
+     "url": null
+    },
+    {
+     "date": "2026-01-22",
+     "label": "1/22",
+     "title": "1/22",
+     "url": null
+    },
+    {
+     "date": "2025-12-25",
+     "label": "12/25",
+     "title": "12/25",
+     "url": null
+    },
+    {
+     "date": "2025-11-27",
+     "label": "11/27",
+     "title": "11/27",
+     "url": null
+    },
+    {
+     "date": "2025-10-30",
+     "label": "10/30",
+     "title": "10/30",
+     "url": null
+    },
+    {
+     "date": "2025-09-25",
+     "label": "9/25",
+     "title": "9/25",
+     "url": null
+    },
+    {
+     "date": "2025-07-24",
+     "label": "7/24",
+     "title": "7/24",
+     "url": null
+    },
+    {
+     "date": "2025-06-26",
+     "label": "6/26",
+     "title": "6/26",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "12/24",
+    "title": "12/24",
+    "url": null
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_000641_S",
+   "title": "辺境ぐらしの魔王、転生して最強の魔術師になる",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/108252.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_000641_S",
+   "comicNo": 108252,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "第69話 マーサの願いとローデリアの忠誠",
+     "title": "第69話 マーサの願いとローデリアの忠誠",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410007100011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-11-24",
+     "label": "第68話 元魔王、成果を報告する",
+     "title": "第68話 元魔王、成果を報告する",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410007000011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "第67話 元魔王、ギルドに戻る",
+     "title": "第67話 元魔王、ギルドに戻る",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006900011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-24",
+     "label": "第66話 元魔王、大発見する",
+     "title": "第66話 元魔王、大発見する",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006800011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-24",
+     "label": "第65話 元魔王、第二階層を開拓する",
+     "title": "第65話 元魔王、第二階層を開拓する",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006700011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-24",
+     "label": "第64話 『古代魔術文明の都』探索初日",
+     "title": "第64話 『古代魔術文明の都』探索初日",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006600011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-24",
+     "label": "第63話 元魔王、『古代魔術』を調整する",
+     "title": "第63話 元魔王、『古代魔術』を調整する",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-05-24",
+     "label": "第62話 元魔王、ダンジョンの上層で魔術の実験をする",
+     "title": "第62話 元魔王、ダンジョンの上層で魔術の実験をする",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006300011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-04-24",
+     "label": "第61話 魔術実験の準備と、『ザメル派』の少女の悩み",
+     "title": "第61話 魔術実験の準備と、『ザメル派』の少女の悩み",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006200011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-02-24",
+     "label": "第60話 元魔王、迷宮探索の説明を受ける",
+     "title": "第60話 元魔王、迷宮探索の説明を受ける",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006100011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-01-24",
+     "label": "第59話 元魔王、王都で呼び出しを受ける",
+     "title": "第59話 元魔王、王都で呼び出しを受ける",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006000011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-12-24",
+     "label": "第58話 元魔王と王女の、お忍びデートと里帰り",
+     "title": "第58話 元魔王と王女の、お忍びデートと里帰り",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005900011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-11-24",
+     "label": "第57話 元魔王と王女、後始末する",
+     "title": "第57話 元魔王と王女、後始末する",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005800011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-10-24",
+     "label": "第56話 ある魔術師の主張と、怒れる歌姫",
+     "title": "第56話 ある魔術師の主張と、怒れる歌姫",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005700011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-09-24",
+     "label": "第55話 元魔王、古戦場を調査する",
+     "title": "第55話 元魔王、古戦場を調査する",
+     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005600011_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "第69話 マーサの願いとローデリアの忠誠",
+    "title": "第69話 マーサの願いとローデリアの忠誠",
+    "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410007100011_E?episodeType=latest"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-walker/KC_002088_S",
+   "title": "デスマーチからはじまる異世界狂想曲",
+   "site": "カドコミ",
+   "thumbFile": "data/thumbs/13719.jpg",
+   "publisherUrl": "https://comic-walker.com/detail/KC_002088_S",
+   "comicNo": 13719,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "第141話",
+     "title": "第141話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880015300011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "第140話",
+     "title": "第140話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880015100011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-09-24",
+     "label": "第139話",
+     "title": "第139話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880015000011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-08-27",
+     "label": "第138話",
+     "title": "第138話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014900011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-07-23",
+     "label": "第137話",
+     "title": "第137話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014800011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-06-25",
+     "label": "第136話",
+     "title": "第136話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014700011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-05-28",
+     "label": "第135話",
+     "title": "第135話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014600011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-04-23",
+     "label": "第134話",
+     "title": "第134話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014500011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-03-26",
+     "label": "第133話",
+     "title": "第133話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014400011_E?episodeType=latest"
+    },
+    {
+     "date": "2026-01-22",
+     "label": "第132話",
+     "title": "第132話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014300011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-12-25",
+     "label": "第131話",
+     "title": "第131話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014200011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-11-27",
+     "label": "第130話",
+     "title": "第130話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014100011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-09-25",
+     "label": "第129話",
+     "title": "第129話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880013000011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-08-28",
+     "label": "第128話",
+     "title": "第128話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880012900011_E?episodeType=latest"
+    },
+    {
+     "date": "2025-07-24",
+     "label": "第127話",
+     "title": "第127話",
+     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880012800011_E?episodeType=latest"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "第141話",
+    "title": "第141話",
+    "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880015300011_E?episodeType=latest"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/gaugau/605051da776561856c030000",
+   "title": "雑用付与術師が自分の最強に気付くまで",
+   "site": "がうがうモンスター",
+   "thumbFile": "data/thumbs/125884.jpg",
+   "publisherUrl": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000",
+   "comicNo": 125884,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "12/24 更新",
+     "title": "12/24 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/184"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "12/17 更新",
+     "title": "12/17 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/183"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "12/10 更新",
+     "title": "12/10 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/182"
+    },
+    {
+     "date": "2026-12-03",
+     "label": "12/3 更新",
+     "title": "12/3 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-26",
+     "label": "11/26 更新",
+     "title": "11/26 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-12",
+     "label": "11/12 更新",
+     "title": "11/12 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-29",
+     "label": "10/29 更新",
+     "title": "10/29 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-15",
+     "label": "10/15 更新",
+     "title": "10/15 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-01",
+     "label": "10/1 更新",
+     "title": "10/1 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-17",
+     "label": "9/17 更新",
+     "title": "9/17 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-10",
+     "label": "9/10 更新",
+     "title": "9/10 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-03",
+     "label": "9/3 更新",
+     "title": "9/3 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-27",
+     "label": "8/27 更新",
+     "title": "8/27 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-20",
+     "label": "8/20 更新",
+     "title": "8/20 更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-13",
+     "label": "8/13 更新",
+     "title": "8/13 更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "12/24 更新",
+    "title": "12/24 更新",
+    "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/184"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/seiga/49497",
+   "title": "ヴァルハラ・オティンティン館",
+   "site": "ニコニコ漫画",
+   "thumbFile": "data/thumbs/109395.jpg",
+   "publisherUrl": "https://manga.nicovideo.jp/comic/49497",
+   "comicNo": 109395,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "2026/12/24 更新",
+     "title": "2026/12/24 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "2026/12/10 更新",
+     "title": "2026/12/10 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-11-26",
+     "label": "2026/11/26 更新",
+     "title": "2026/11/26 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "2026/11/18 更新",
+     "title": "2026/11/18 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-11-12",
+     "label": "2026/11/12 更新",
+     "title": "2026/11/12 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-11-05",
+     "label": "2026/11/05 更新",
+     "title": "2026/11/05 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "2026/10/22 更新",
+     "title": "2026/10/22 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-10-08",
+     "label": "2026/10/08 更新",
+     "title": "2026/10/08 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-09-25",
+     "label": "2026/09/25 更新",
+     "title": "2026/09/25 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-09-10",
+     "label": "2026/09/10 更新",
+     "title": "2026/09/10 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-08-27",
+     "label": "2026/08/27 更新",
+     "title": "2026/08/27 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-07-09",
+     "label": "2026/07/09 更新",
+     "title": "2026/07/09 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-06-25",
+     "label": "2026/06/25 更新",
+     "title": "2026/06/25 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-06-11",
+     "label": "2026/06/11 更新",
+     "title": "2026/06/11 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    },
+    {
+     "date": "2026-05-28",
+     "label": "2026/05/28 更新",
+     "title": "2026/05/28 更新",
+     "url": "https://manga.nicovideo.jp/comic/49497/new"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "2026/12/24 更新",
+    "title": "2026/12/24 更新",
+    "url": "https://manga.nicovideo.jp/comic/49497/new"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/seiga/69536",
+   "title": "貧乏騎士に嫁入りしたはずが!? 〜野人令嬢は皇太子妃になっても竜を狩りたい〜",
+   "site": "ニコニコ漫画",
+   "thumbFile": "data/thumbs/178043.jpg",
+   "publisherUrl": "https://manga.nicovideo.jp/comic/69536",
+   "comicNo": 178043,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "label": "2026/12/24 更新",
+     "title": "2026/12/24 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "2026/12/10 更新",
+     "title": "2026/12/10 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-11-26",
+     "label": "2026/11/26 更新",
+     "title": "2026/11/26 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-11-12",
+     "label": "2026/11/12 更新",
+     "title": "2026/11/12 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "2026/10/22 更新",
+     "title": "2026/10/22 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-10-08",
+     "label": "2026/10/08 更新",
+     "title": "2026/10/08 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-09-16",
+     "label": "2026/09/16 更新",
+     "title": "2026/09/16 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-09-03",
+     "label": "2026/09/03 更新",
+     "title": "2026/09/03 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2026-08-27",
+     "label": "2026/08/27 更新",
+     "title": "2026/08/27 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-09-25",
+     "label": "2025/09/25 更新",
+     "title": "2025/09/25 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-09-18",
+     "label": "2025/09/18 更新",
+     "title": "2025/09/18 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-09-04",
+     "label": "2025/09/04 更新",
+     "title": "2025/09/04 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-08-28",
+     "label": "2025/08/28 更新",
+     "title": "2025/08/28 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-08-21",
+     "label": "2025/08/21 更新",
+     "title": "2025/08/21 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    },
+    {
+     "date": "2025-08-14",
+     "label": "2025/08/14 更新",
+     "title": "2025/08/14 更新",
+     "url": "https://manga.nicovideo.jp/comic/69536/new"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-24",
+    "label": "2026/12/24 更新",
+    "title": "2026/12/24 更新",
+    "url": "https://manga.nicovideo.jp/comic/69536/new"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/comic-fuz/3542",
    "title": "チハヤリスタート!",
@@ -332,7 +1188,7 @@
    "comicNo": 196102,
    "history": [
     {
-     "date": "2026-12-24",
+     "date": "2026-12-23",
      "label": "第55話①",
      "title": "第55話①",
      "url": "https://yanmaga.jp/comics/108P1%E5%B9%B4%E5%BE%8C%E3%81%AB%E7%B5%B6%E5%AF%BE108P%E3%81%99%E3%82%8B%E8%A9%B1/e34c8bb3629c8803dc416dca79231155"
@@ -424,7 +1280,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "label": "第55話①",
     "title": "第55話①",
     "url": "https://yanmaga.jp/comics/108P1%E5%B9%B4%E5%BE%8C%E3%81%AB%E7%B5%B6%E5%AF%BE108P%E3%81%99%E3%82%8B%E8%A9%B1/e34c8bb3629c8803dc416dca79231155"
@@ -547,7 +1403,7 @@
    "comicNo": 189962,
    "history": [
     {
-     "date": "2026-12-24",
+     "date": "2026-12-23",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421983796397887",
@@ -651,7 +1507,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983796397887",
@@ -668,7 +1524,7 @@
    "comicNo": 187538,
    "history": [
     {
-     "date": "2026-12-24",
+     "date": "2026-12-23",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421983645809622",
@@ -770,7 +1626,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983645809622",
@@ -787,7 +1643,7 @@
    "comicNo": 84614,
    "history": [
     {
-     "date": "2026-12-24",
+     "date": "2026-12-23",
      "label": "第91話その1",
      "title": "第91話その1",
      "url": "https://comic-walker.com/detail/KC_005332_S/episodes/KC_0053320009300011_E?episodeType=latest"
@@ -878,7 +1734,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "label": "第91話その1",
     "title": "第91話その1",
     "url": "https://comic-walker.com/detail/KC_005332_S/episodes/KC_0053320009300011_E?episodeType=latest"
@@ -894,7 +1750,7 @@
    "comicNo": 178011,
    "history": [
     {
-     "date": "2026-12-24",
+     "date": "2026-12-23",
      "label": "12 月 23 日 水",
      "title": "12 月 23 日 水",
      "url": null
@@ -985,7 +1841,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "label": "12 月 23 日 水",
     "title": "12 月 23 日 水",
     "url": null
@@ -9391,113 +10247,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/gaugau/605051da776561856c030000",
-   "title": "雑用付与術師が自分の最強に気付くまで",
-   "site": "がうがうモンスター",
-   "thumbFile": "data/thumbs/125884.jpg",
-   "publisherUrl": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000",
-   "comicNo": 125884,
-   "history": [
-    {
-     "date": "2026-12-17",
-     "label": "12/17 更新",
-     "title": "12/17 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/183"
-    },
-    {
-     "date": "2026-12-10",
-     "label": "12/10 更新",
-     "title": "12/10 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/182"
-    },
-    {
-     "date": "2026-12-03",
-     "label": "12/3 更新",
-     "title": "12/3 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/181"
-    },
-    {
-     "date": "2026-11-26",
-     "label": "11/26 更新",
-     "title": "11/26 更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-12",
-     "label": "11/12 更新",
-     "title": "11/12 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-29",
-     "label": "10/29 更新",
-     "title": "10/29 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-15",
-     "label": "10/15 更新",
-     "title": "10/15 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-01",
-     "label": "10/1 更新",
-     "title": "10/1 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-17",
-     "label": "9/17 更新",
-     "title": "9/17 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-10",
-     "label": "9/10 更新",
-     "title": "9/10 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-03",
-     "label": "9/3 更新",
-     "title": "9/3 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-27",
-     "label": "8/27 更新",
-     "title": "8/27 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-20",
-     "label": "8/20 更新",
-     "title": "8/20 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-13",
-     "label": "8/13 更新",
-     "title": "8/13 更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-06",
-     "label": "8/6 更新",
-     "title": "8/6 更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-12-17",
-    "label": "12/17 更新",
-    "title": "12/17 更新",
-    "url": "https://gaugau.futabanet.jp/list/work/605051da776561856c030000/episodes/183"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/comicbushi/66994e3cc9cde",
    "title": "目の前の惨劇で前世を思い出したけど、あまりにも問題山積みでいっぱいいっぱいです。",
    "site": "コミックグロウル",
@@ -14688,220 +15437,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comic-earthstar/14079602755509011976",
-   "title": "転生してハイエルフになりましたが、スローライフは120年で飽きました -Highelf with a...",
-   "site": "コミック アース・スター",
-   "thumbFile": "data/thumbs/119860.jpg",
-   "publisherUrl": "https://comic-earthstar.com/episode/14079602755509011976",
-   "comicNo": 119860,
-   "history": [
-    {
-     "date": "2026-12-11",
-     "label": "断章 初恋の終わり",
-     "title": "断章 初恋の終わり",
-     "url": "https://comic-earthstar.com/episode/12207421984349347326"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "断章 王座にて",
-     "title": "断章 王座にて",
-     "url": "https://comic-earthstar.com/episode/12207421984349347321"
-    },
-    {
-     "date": "2026-10-08",
-     "label": "第54話②",
-     "title": "第54話②",
-     "url": "https://comic-earthstar.com/episode/12207421984217651566"
-    },
-    {
-     "date": "2026-09-24",
-     "label": "第54話①",
-     "title": "第54話①",
-     "url": "https://comic-earthstar.com/episode/12207421984156783733"
-    },
-    {
-     "date": "2026-09-10",
-     "label": "第53話②",
-     "title": "第53話②",
-     "url": "https://comic-earthstar.com/episode/12207421984094164493"
-    },
-    {
-     "date": "2026-08-27",
-     "label": "第53話①",
-     "title": "第53話①",
-     "url": "https://comic-earthstar.com/episode/12207421984005153589"
-    },
-    {
-     "date": "2026-08-13",
-     "label": "第52話②",
-     "title": "第52話②",
-     "url": "https://comic-earthstar.com/episode/12207421983946745862"
-    },
-    {
-     "date": "2026-07-23",
-     "label": "第52話①",
-     "title": "第52話①",
-     "url": "https://comic-earthstar.com/episode/12207421983889924383"
-    },
-    {
-     "date": "2026-07-09",
-     "label": "第51話②",
-     "title": "第51話②",
-     "url": "https://comic-earthstar.com/episode/12207421983833508580"
-    },
-    {
-     "date": "2026-06-25",
-     "label": "第51話①",
-     "title": "第51話①",
-     "url": "https://comic-earthstar.com/episode/12207421983637427947"
-    },
-    {
-     "date": "2026-06-18",
-     "label": "第1話① 無料公開中!期間限定",
-     "title": "第1話① 無料公開中!期間限定",
-     "url": "https://comic-earthstar.com/episode/14079602755509011976"
-    },
-    {
-     "date": "2026-06-11",
-     "label": "第50話②",
-     "title": "第50話②",
-     "url": "https://comic-earthstar.com/episode/12207421983588550051"
-    },
-    {
-     "date": "2026-04-23",
-     "label": "第50話①",
-     "title": "第50話①",
-     "url": "https://comic-earthstar.com/episode/12207421983536909475"
-    },
-    {
-     "date": "2026-04-09",
-     "label": "第49話②",
-     "title": "第49話②",
-     "url": "https://comic-earthstar.com/episode/12207421983483771965"
-    },
-    {
-     "date": "2026-03-26",
-     "label": "第49話①",
-     "title": "第49話①",
-     "url": "https://comic-earthstar.com/episode/12207421983433361632"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-11",
-    "label": "断章 初恋の終わり",
-    "title": "断章 初恋の終わり",
-    "url": "https://comic-earthstar.com/episode/12207421984349347326"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/seiga/49497",
-   "title": "ヴァルハラ・オティンティン館",
-   "site": "ニコニコ漫画",
-   "thumbFile": "data/thumbs/109395.jpg",
-   "publisherUrl": "https://manga.nicovideo.jp/comic/49497",
-   "comicNo": 109395,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "label": "2026/12/10 更新",
-     "title": "2026/12/10 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-11-26",
-     "label": "2026/11/26 更新",
-     "title": "2026/11/26 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-11-18",
-     "label": "2026/11/18 更新",
-     "title": "2026/11/18 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-11-12",
-     "label": "2026/11/12 更新",
-     "title": "2026/11/12 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-11-05",
-     "label": "2026/11/05 更新",
-     "title": "2026/11/05 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "2026/10/22 更新",
-     "title": "2026/10/22 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-10-08",
-     "label": "2026/10/08 更新",
-     "title": "2026/10/08 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-09-25",
-     "label": "2026/09/25 更新",
-     "title": "2026/09/25 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-09-10",
-     "label": "2026/09/10 更新",
-     "title": "2026/09/10 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-08-27",
-     "label": "2026/08/27 更新",
-     "title": "2026/08/27 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-07-09",
-     "label": "2026/07/09 更新",
-     "title": "2026/07/09 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-06-25",
-     "label": "2026/06/25 更新",
-     "title": "2026/06/25 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-06-11",
-     "label": "2026/06/11 更新",
-     "title": "2026/06/11 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-05-28",
-     "label": "2026/05/28 更新",
-     "title": "2026/05/28 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    },
-    {
-     "date": "2026-05-14",
-     "label": "2026/05/14 更新",
-     "title": "2026/05/14 更新",
-     "url": "https://manga.nicovideo.jp/comic/49497/new"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-10",
-    "label": "2026/12/10 更新",
-    "title": "2026/12/10 更新",
-    "url": "https://manga.nicovideo.jp/comic/49497/new"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/seiga/57766",
    "title": "令和のダラさん",
    "site": "ニコニコ漫画",
@@ -15327,113 +15862,6 @@
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421984512399859"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/seiga/69536",
-   "title": "貧乏騎士に嫁入りしたはずが!? 〜野人令嬢は皇太子妃になっても竜を狩りたい〜",
-   "site": "ニコニコ漫画",
-   "thumbFile": "data/thumbs/178043.jpg",
-   "publisherUrl": "https://manga.nicovideo.jp/comic/69536",
-   "comicNo": 178043,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "label": "2026/12/10 更新",
-     "title": "2026/12/10 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2026-11-26",
-     "label": "2026/11/26 更新",
-     "title": "2026/11/26 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2026-11-12",
-     "label": "2026/11/12 更新",
-     "title": "2026/11/12 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "2026/10/22 更新",
-     "title": "2026/10/22 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2026-10-08",
-     "label": "2026/10/08 更新",
-     "title": "2026/10/08 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2026-09-16",
-     "label": "2026/09/16 更新",
-     "title": "2026/09/16 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2026-09-03",
-     "label": "2026/09/03 更新",
-     "title": "2026/09/03 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2026-08-27",
-     "label": "2026/08/27 更新",
-     "title": "2026/08/27 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2025-09-25",
-     "label": "2025/09/25 更新",
-     "title": "2025/09/25 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2025-09-18",
-     "label": "2025/09/18 更新",
-     "title": "2025/09/18 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2025-09-04",
-     "label": "2025/09/04 更新",
-     "title": "2025/09/04 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2025-08-28",
-     "label": "2025/08/28 更新",
-     "title": "2025/08/28 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2025-08-21",
-     "label": "2025/08/21 更新",
-     "title": "2025/08/21 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2025-08-14",
-     "label": "2025/08/14 更新",
-     "title": "2025/08/14 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    },
-    {
-     "date": "2025-08-07",
-     "label": "2025/08/07 更新",
-     "title": "2025/08/07 更新",
-     "url": "https://manga.nicovideo.jp/comic/69536/new"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-10",
-    "label": "2026/12/10 更新",
-    "title": "2026/12/10 更新",
-    "url": "https://manga.nicovideo.jp/comic/69536/new"
    },
    "error": null
   },
@@ -20295,113 +20723,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/alphapolis/852000274",
-   "title": "追い出された万能職に新しい人生が始まりました",
-   "site": "アルファポリス",
-   "thumbFile": "data/thumbs/90842.jpg",
-   "publisherUrl": "https://www.alphapolis.co.jp/manga/official/852000274",
-   "comicNo": 90842,
-   "history": [
-    {
-     "date": "2026-11-26",
-     "label": "11/26",
-     "title": "11/26",
-     "url": null
-    },
-    {
-     "date": "2026-10-29",
-     "label": "10/29",
-     "title": "10/29",
-     "url": null
-    },
-    {
-     "date": "2026-08-27",
-     "label": "8/27",
-     "title": "8/27",
-     "url": null
-    },
-    {
-     "date": "2026-07-30",
-     "label": "7/30",
-     "title": "7/30",
-     "url": null
-    },
-    {
-     "date": "2026-06-25",
-     "label": "6/25",
-     "title": "6/25",
-     "url": null
-    },
-    {
-     "date": "2026-05-28",
-     "label": "5/28",
-     "title": "5/28",
-     "url": null
-    },
-    {
-     "date": "2026-04-23",
-     "label": "4/23",
-     "title": "4/23",
-     "url": null
-    },
-    {
-     "date": "2026-01-22",
-     "label": "1/22",
-     "title": "1/22",
-     "url": null
-    },
-    {
-     "date": "2025-12-25",
-     "label": "12/25",
-     "title": "12/25",
-     "url": null
-    },
-    {
-     "date": "2025-11-27",
-     "label": "11/27",
-     "title": "11/27",
-     "url": null
-    },
-    {
-     "date": "2025-10-30",
-     "label": "10/30",
-     "title": "10/30",
-     "url": null
-    },
-    {
-     "date": "2025-09-25",
-     "label": "9/25",
-     "title": "9/25",
-     "url": null
-    },
-    {
-     "date": "2025-07-24",
-     "label": "7/24",
-     "title": "7/24",
-     "url": null
-    },
-    {
-     "date": "2025-06-26",
-     "label": "6/26",
-     "title": "6/26",
-     "url": null
-    },
-    {
-     "date": "2025-04-24",
-     "label": "4/24",
-     "title": "4/24",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-11-26",
-    "label": "11/26",
-    "title": "11/26",
-    "url": null
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/ganganonline/11",
    "title": "スライム倒して300年、知らないうちにレベルMAXになってました",
    "site": "ガンガンONLINE",
@@ -20612,113 +20933,6 @@
     "label": "#46 天幕のジャードゥーガル",
     "title": "#46 天幕のジャードゥーガル",
     "url": "https://souffle.life/manga/tenmaku-no-ja-dougal/tenmaku046-20261125/"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_000641_S",
-   "title": "辺境ぐらしの魔王、転生して最強の魔術師になる",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/108252.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_000641_S",
-   "comicNo": 108252,
-   "history": [
-    {
-     "date": "2026-11-24",
-     "label": "第68話 元魔王、成果を報告する",
-     "title": "第68話 元魔王、成果を報告する",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410007000011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "第67話 元魔王、ギルドに戻る",
-     "title": "第67話 元魔王、ギルドに戻る",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006900011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-24",
-     "label": "第66話 元魔王、大発見する",
-     "title": "第66話 元魔王、大発見する",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006800011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-24",
-     "label": "第65話 元魔王、第二階層を開拓する",
-     "title": "第65話 元魔王、第二階層を開拓する",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006700011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-24",
-     "label": "第64話 『古代魔術文明の都』探索初日",
-     "title": "第64話 『古代魔術文明の都』探索初日",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006600011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-24",
-     "label": "第63話 元魔王、『古代魔術』を調整する",
-     "title": "第63話 元魔王、『古代魔術』を調整する",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006400011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-05-24",
-     "label": "第62話 元魔王、ダンジョンの上層で魔術の実験をする",
-     "title": "第62話 元魔王、ダンジョンの上層で魔術の実験をする",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006300011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-04-24",
-     "label": "第61話 魔術実験の準備と、『ザメル派』の少女の悩み",
-     "title": "第61話 魔術実験の準備と、『ザメル派』の少女の悩み",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006200011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-02-24",
-     "label": "第60話 元魔王、迷宮探索の説明を受ける",
-     "title": "第60話 元魔王、迷宮探索の説明を受ける",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006100011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-01-24",
-     "label": "第59話 元魔王、王都で呼び出しを受ける",
-     "title": "第59話 元魔王、王都で呼び出しを受ける",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410006000011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-12-24",
-     "label": "第58話 元魔王と王女の、お忍びデートと里帰り",
-     "title": "第58話 元魔王と王女の、お忍びデートと里帰り",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005900011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-11-24",
-     "label": "第57話 元魔王と王女、後始末する",
-     "title": "第57話 元魔王と王女、後始末する",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005800011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-10-24",
-     "label": "第56話 ある魔術師の主張と、怒れる歌姫",
-     "title": "第56話 ある魔術師の主張と、怒れる歌姫",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005700011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-09-24",
-     "label": "第55話 元魔王、古戦場を調査する",
-     "title": "第55話 元魔王、古戦場を調査する",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005600011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-08-24",
-     "label": "第54話 古き王家の隠れ家と、秘密文書の発見",
-     "title": "第54話 古き王家の隠れ家と、秘密文書の発見",
-     "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410005500011_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-24",
-    "label": "第68話 元魔王、成果を報告する",
-    "title": "第68話 元魔王、成果を報告する",
-    "url": "https://comic-walker.com/detail/KC_000641_S/episodes/KC_0006410007000011_E?episodeType=latest"
    },
    "error": null
   },
@@ -23347,113 +23561,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comic-earthstar/14079602755509014457",
-   "title": "冒険者になりたいと都に出て行った娘がSランクになってた 黒髪の戦乙女",
-   "site": "コミック アース・スター",
-   "thumbFile": "data/thumbs/76352.jpg",
-   "publisherUrl": "https://comic-earthstar.com/episode/14079602755509014457",
-   "comicNo": 76352,
-   "history": [
-    {
-     "date": "2026-11-05",
-     "label": "第51話 前編",
-     "title": "第51話 前編",
-     "url": "https://comic-earthstar.com/episode/12207421984217651783"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "第50話 後編",
-     "title": "第50話 後編",
-     "url": "https://comic-earthstar.com/episode/12207421984156783783"
-    },
-    {
-     "date": "2026-09-10",
-     "label": "第50話 前編",
-     "title": "第50話 前編",
-     "url": "https://comic-earthstar.com/episode/12207421983833508644"
-    },
-    {
-     "date": "2026-08-27",
-     "label": "第49話 後編",
-     "title": "第49話 後編",
-     "url": "https://comic-earthstar.com/episode/12207421983777761755"
-    },
-    {
-     "date": "2026-06-11",
-     "label": "第49話 前編",
-     "title": "第49話 前編",
-     "url": "https://comic-earthstar.com/episode/12207421983536909788"
-    },
-    {
-     "date": "2026-05-28",
-     "label": "第48話 後編",
-     "title": "第48話 後編",
-     "url": "https://comic-earthstar.com/episode/12207421983483772096"
-    },
-    {
-     "date": "2026-03-26",
-     "label": "第48話 前編",
-     "title": "第48話 前編",
-     "url": "https://comic-earthstar.com/episode/2551460909967645419"
-    },
-    {
-     "date": "2026-03-12",
-     "label": "第47話 後編",
-     "title": "第47話 後編",
-     "url": "https://comic-earthstar.com/episode/2551460909942346156"
-    },
-    {
-     "date": "2026-01-01",
-     "label": "第47話 前編",
-     "title": "第47話 前編",
-     "url": "https://comic-earthstar.com/episode/2551460909942346146"
-    },
-    {
-     "date": "2025-12-18",
-     "label": "第46話 後編",
-     "title": "第46話 後編",
-     "url": "https://comic-earthstar.com/episode/2551460909571127116"
-    },
-    {
-     "date": "2025-09-25",
-     "label": "第46話 前編",
-     "title": "第46話 前編",
-     "url": "https://comic-earthstar.com/episode/2550912965826413649"
-    },
-    {
-     "date": "2025-09-11",
-     "label": "第45話 後編",
-     "title": "第45話 後編",
-     "url": "https://comic-earthstar.com/episode/2550912965765920091"
-    },
-    {
-     "date": "2025-06-12",
-     "label": "第45話 前編",
-     "title": "第45話 前編",
-     "url": "https://comic-earthstar.com/episode/2550912965574410416"
-    },
-    {
-     "date": "2025-05-29",
-     "label": "第44話 後編",
-     "title": "第44話 後編",
-     "url": "https://comic-earthstar.com/episode/2550912965511074611"
-    },
-    {
-     "date": "2025-04-17",
-     "label": "第44話 前編",
-     "title": "第44話 前編",
-     "url": "https://comic-earthstar.com/episode/2550912965350203650"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-05",
-    "label": "第51話 前編",
-    "title": "第51話 前編",
-    "url": "https://comic-earthstar.com/episode/12207421984217651783"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/alphapolis/220000195",
    "title": "素材採取家の異世界旅行記",
    "site": "アルファポリス",
@@ -23985,113 +24092,6 @@
     "label": "2026/10/30 更新",
     "title": "2026/10/30 更新",
     "url": "https://manga.nicovideo.jp/comic/46238/new"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-walker/KC_002088_S",
-   "title": "デスマーチからはじまる異世界狂想曲",
-   "site": "カドコミ",
-   "thumbFile": "data/thumbs/13719.jpg",
-   "publisherUrl": "https://comic-walker.com/detail/KC_002088_S",
-   "comicNo": 13719,
-   "history": [
-    {
-     "date": "2026-10-22",
-     "label": "第140話",
-     "title": "第140話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880015100011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-09-24",
-     "label": "第139話",
-     "title": "第139話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880015000011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-08-27",
-     "label": "第138話",
-     "title": "第138話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014900011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-07-23",
-     "label": "第137話",
-     "title": "第137話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014800011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-06-25",
-     "label": "第136話",
-     "title": "第136話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014700011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-05-28",
-     "label": "第135話",
-     "title": "第135話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014600011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-04-23",
-     "label": "第134話",
-     "title": "第134話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014500011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-03-26",
-     "label": "第133話",
-     "title": "第133話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014400011_E?episodeType=latest"
-    },
-    {
-     "date": "2026-01-22",
-     "label": "第132話",
-     "title": "第132話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014300011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-12-25",
-     "label": "第131話",
-     "title": "第131話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014200011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-11-27",
-     "label": "第130話",
-     "title": "第130話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880014100011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-09-25",
-     "label": "第129話",
-     "title": "第129話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880013000011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-08-28",
-     "label": "第128話",
-     "title": "第128話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880012900011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-07-24",
-     "label": "第127話",
-     "title": "第127話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880012800011_E?episodeType=latest"
-    },
-    {
-     "date": "2025-06-26",
-     "label": "第126話",
-     "title": "第126話",
-     "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880012700011_E?episodeType=latest"
-    }
-   ],
-   "latest": {
-    "date": "2026-10-22",
-    "label": "第140話",
-    "title": "第140話",
-    "url": "https://comic-walker.com/detail/KC_002088_S/episodes/KC_0020880015100011_E?episodeType=latest"
    },
    "error": null
   },
