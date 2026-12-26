@@ -1,7 +1,328 @@
 {
- "checkedAt": "2026-12-26T18:42:48+09:00",
+ "checkedAt": "2026-12-27T04:22:34+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/shonenjump-plus/16457717013869519536",
+   "title": "ふつうの軽音部",
+   "site": "少年ジャンプ+",
+   "thumbFile": "data/thumbs/163061.jpg",
+   "publisherUrl": "https://shonenjumpplus.com/episode/16457717013869519536",
+   "comicNo": 163061,
+   "history": [
+    {
+     "date": "2026-12-27",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258425838750"
+    },
+    {
+     "date": "2026-12-20",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258425837536"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208844"
+    },
+    {
+     "date": "2026-11-29",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257982514988"
+    },
+    {
+     "date": "2026-11-22",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257982514265"
+    },
+    {
+     "date": "2026-11-15",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257737711371"
+    },
+    {
+     "date": "2026-11-01",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257538010554"
+    },
+    {
+     "date": "2026-10-25",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257382361683"
+    },
+    {
+     "date": "2026-10-18",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191257227141488"
+    },
+    {
+     "date": "2026-10-04",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256784142745"
+    },
+    {
+     "date": "2026-09-28",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/16457717013869519536"
+    },
+    {
+     "date": "2026-09-27",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256672028416"
+    },
+    {
+     "date": "2026-09-20",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256637716567"
+    },
+    {
+     "date": "2026-09-13",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256479734451"
+    },
+    {
+     "date": "2026-08-30",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://shonenjumpplus.com/episode/9253191256195090213"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-27",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://shonenjumpplus.com/episode/9253191258425838750"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/yanmaga/E58F8CE6989FE381AEE382A2E3839D",
+   "title": "双星のアポクリファ",
+   "site": "ヤンマガWeb",
+   "thumbFile": "data/thumbs/192405.jpg",
+   "publisherUrl": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1",
+   "comicNo": 192405,
+   "history": [
+    {
+     "date": "2026-12-27",
+     "label": "第58話 受け継がれる力",
+     "title": "第58話 受け継がれる力",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/e88237aac9eba087ac6682aa13af366f"
+    },
+    {
+     "date": "2026-12-20",
+     "label": "第57話 父の背中",
+     "title": "第57話 父の背中",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/77250f06beb0563591f246ffe63a830a"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "第56話 ルネの町",
+     "title": "第56話 ルネの町",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/dff8c458086a16bb6b2c7f7239fd2363"
+    },
+    {
+     "date": "2026-11-29",
+     "label": "第55話 生まれた場所",
+     "title": "第55話 生まれた場所",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/d587af14174ab6c4bb66fc3f56f641f3"
+    },
+    {
+     "date": "2026-11-22",
+     "label": "第54話 王都帰還",
+     "title": "第54話 王都帰還",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/6b9818ab88870863c5e5acb70ffc4dff"
+    },
+    {
+     "date": "2026-11-15",
+     "label": "第53話 帰路へ",
+     "title": "第53話 帰路へ",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/b7ae4530792bea5b258f31967418f513"
+    },
+    {
+     "date": "2026-11-01",
+     "label": "第52話 救われぬ者",
+     "title": "第52話 救われぬ者",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/61a58fb1ddf56b0e3300114af59a0907"
+    },
+    {
+     "date": "2026-10-25",
+     "label": "第51話 冬の果て、光差す",
+     "title": "第51話 冬の果て、光差す",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/2b39fd2eb9f246f353e82f580c3e7059"
+    },
+    {
+     "date": "2026-10-18",
+     "label": "第50話 おかえり",
+     "title": "第50話 おかえり",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/69b489139e62251b9496686f4976357d"
+    },
+    {
+     "date": "2026-10-04",
+     "label": "第49話 猛攻の果てに",
+     "title": "第49話 猛攻の果てに",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/b2de035666bafa9a2f43a49fef3e9eb6"
+    },
+    {
+     "date": "2026-09-27",
+     "label": "第48話 勝機",
+     "title": "第48話 勝機",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/2effecdf6e00f0d86723686b04523d1b"
+    },
+    {
+     "date": "2026-09-20",
+     "label": "第47話 少女は王冠を戴く",
+     "title": "第47話 少女は王冠を戴く",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/6d69d6836051accd595803c1ff9b0627"
+    },
+    {
+     "date": "2026-09-06",
+     "label": "第46話 公女リゼル",
+     "title": "第46話 公女リゼル",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/d714b9fad500657d8c4cdac60f1adf46"
+    },
+    {
+     "date": "2026-08-30",
+     "label": "第45話 双貌に堕つ",
+     "title": "第45話 双貌に堕つ",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/dc44dda05093a3586ab66e6dca085eaa"
+    },
+    {
+     "date": "2026-08-23",
+     "label": "第44話 光は君へ",
+     "title": "第44話 光は君へ",
+     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/f7aee5d39c76438aa0ccb92d82425ac5"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-27",
+    "label": "第58話 受け継がれる力",
+    "title": "第58話 受け継がれる力",
+    "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/e88237aac9eba087ac6682aa13af366f"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/ganganonline/1480",
+   "title": "お隣の天使様にいつの間にか駄目人間にされていた件",
+   "site": "ガンガンONLINE",
+   "thumbFile": "data/thumbs/138703.jpg",
+   "publisherUrl": "https://www.ganganonline.com/title/1480",
+   "comicNo": 138703,
+   "history": [
+    {
+     "date": "2026-12-27",
+     "label": "2026.12.27更新",
+     "title": "2026.12.27更新",
+     "url": "https://www.ganganonline.com/title/1480/chapter/133094"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "2026.12.13更新",
+     "title": "2026.12.13更新",
+     "url": "https://www.ganganonline.com/title/1480/chapter/133097"
+    },
+    {
+     "date": "2026-11-29",
+     "label": "2026.11.29更新",
+     "title": "2026.11.29更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-15",
+     "label": "2026.11.15更新",
+     "title": "2026.11.15更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-01",
+     "label": "2026.11.01更新",
+     "title": "2026.11.01更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-18",
+     "label": "2026.10.18更新",
+     "title": "2026.10.18更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-04",
+     "label": "2026.10.04更新",
+     "title": "2026.10.04更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-20",
+     "label": "2026.09.20更新",
+     "title": "2026.09.20更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-06",
+     "label": "2026.09.06更新",
+     "title": "2026.09.06更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-23",
+     "label": "2026.08.23更新",
+     "title": "2026.08.23更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-09",
+     "label": "2026.08.09更新",
+     "title": "2026.08.09更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-26",
+     "label": "2026.07.26更新",
+     "title": "2026.07.26更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-12",
+     "label": "2026.07.12更新",
+     "title": "2026.07.12更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-28",
+     "label": "2026.06.28更新",
+     "title": "2026.06.28更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-14",
+     "label": "2026.06.14更新",
+     "title": "2026.06.14更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-27",
+    "label": "2026.12.27更新",
+    "title": "2026.12.27更新",
+    "url": "https://www.ganganonline.com/title/1480/chapter/133094"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/comic-days/13933686331630536721",
    "title": "この世界は不完全すぎる",
@@ -11,7 +332,7 @@
    "comicNo": 104565,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421983645810118"
@@ -103,7 +424,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983645810118"
@@ -333,10 +654,10 @@
    "comicNo": 123872,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "label": "異世界還りのおっさんは終末世界で無双する 第41話",
      "title": "異世界還りのおっさんは終末世界で無双する 第41話",
-     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006b2b8d2a071a1_41"
+     "url": null
     },
     {
      "date": "2026-11-20",
@@ -425,10 +746,10 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "label": "異世界還りのおっさんは終末世界で無双する 第41話",
     "title": "異世界還りのおっさんは終末世界で無双する 第41話",
-    "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006b2b8d2a071a1_41"
+    "url": null
    },
    "error": null
   },
@@ -548,7 +869,7 @@
    "comicNo": 101251,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "label": "130話",
      "title": "130話",
      "url": "https://takecomic.jp/episodes/edf2c617bdf94"
@@ -639,7 +960,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "label": "130話",
     "title": "130話",
     "url": "https://takecomic.jp/episodes/edf2c617bdf94"
@@ -8929,113 +9250,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/yanmaga/E58F8CE6989FE381AEE382A2E3839D",
-   "title": "双星のアポクリファ",
-   "site": "ヤンマガWeb",
-   "thumbFile": "data/thumbs/192405.jpg",
-   "publisherUrl": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1",
-   "comicNo": 192405,
-   "history": [
-    {
-     "date": "2026-12-20",
-     "label": "第57話 父の背中",
-     "title": "第57話 父の背中",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/77250f06beb0563591f246ffe63a830a"
-    },
-    {
-     "date": "2026-12-13",
-     "label": "第56話 ルネの町",
-     "title": "第56話 ルネの町",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/dff8c458086a16bb6b2c7f7239fd2363"
-    },
-    {
-     "date": "2026-11-29",
-     "label": "第55話 生まれた場所",
-     "title": "第55話 生まれた場所",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/d587af14174ab6c4bb66fc3f56f641f3"
-    },
-    {
-     "date": "2026-11-22",
-     "label": "第54話 王都帰還",
-     "title": "第54話 王都帰還",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/6b9818ab88870863c5e5acb70ffc4dff"
-    },
-    {
-     "date": "2026-11-15",
-     "label": "第53話 帰路へ",
-     "title": "第53話 帰路へ",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/b7ae4530792bea5b258f31967418f513"
-    },
-    {
-     "date": "2026-11-01",
-     "label": "第52話 救われぬ者",
-     "title": "第52話 救われぬ者",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/61a58fb1ddf56b0e3300114af59a0907"
-    },
-    {
-     "date": "2026-10-25",
-     "label": "第51話 冬の果て、光差す",
-     "title": "第51話 冬の果て、光差す",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/2b39fd2eb9f246f353e82f580c3e7059"
-    },
-    {
-     "date": "2026-10-18",
-     "label": "第50話 おかえり",
-     "title": "第50話 おかえり",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/69b489139e62251b9496686f4976357d"
-    },
-    {
-     "date": "2026-10-04",
-     "label": "第49話 猛攻の果てに",
-     "title": "第49話 猛攻の果てに",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/b2de035666bafa9a2f43a49fef3e9eb6"
-    },
-    {
-     "date": "2026-09-27",
-     "label": "第48話 勝機",
-     "title": "第48話 勝機",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/2effecdf6e00f0d86723686b04523d1b"
-    },
-    {
-     "date": "2026-09-20",
-     "label": "第47話 少女は王冠を戴く",
-     "title": "第47話 少女は王冠を戴く",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/6d69d6836051accd595803c1ff9b0627"
-    },
-    {
-     "date": "2026-09-06",
-     "label": "第46話 公女リゼル",
-     "title": "第46話 公女リゼル",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/d714b9fad500657d8c4cdac60f1adf46"
-    },
-    {
-     "date": "2026-08-30",
-     "label": "第45話 双貌に堕つ",
-     "title": "第45話 双貌に堕つ",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/dc44dda05093a3586ab66e6dca085eaa"
-    },
-    {
-     "date": "2026-08-23",
-     "label": "第44話 光は君へ",
-     "title": "第44話 光は君へ",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/f7aee5d39c76438aa0ccb92d82425ac5"
-    },
-    {
-     "date": "2026-08-09",
-     "label": "第43話 再会、されど君は",
-     "title": "第43話 再会、されど君は",
-     "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/946ff5d186892f4fc0dfa82437ec1ced"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-20",
-    "label": "第57話 父の背中",
-    "title": "第57話 父の背中",
-    "url": "https://yanmaga.jp/comics/%E5%8F%8C%E6%98%9F%E3%81%AE%E3%82%A2%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1/77250f06beb0563591f246ffe63a830a"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/magapoke/02368",
    "title": "魔女と傭兵",
    "site": "マガポケ",
@@ -9246,113 +9460,6 @@
     "label": "更新",
     "title": "更新",
     "url": "https://shonenjumpplus.com/episode/9253191258425837558"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/shonenjump-plus/16457717013869519536",
-   "title": "ふつうの軽音部",
-   "site": "少年ジャンプ+",
-   "thumbFile": "data/thumbs/163061.jpg",
-   "publisherUrl": "https://shonenjumpplus.com/episode/16457717013869519536",
-   "comicNo": 163061,
-   "history": [
-    {
-     "date": "2026-12-20",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191258425837536"
-    },
-    {
-     "date": "2026-12-13",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191258174208844"
-    },
-    {
-     "date": "2026-11-29",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514988"
-    },
-    {
-     "date": "2026-11-22",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514265"
-    },
-    {
-     "date": "2026-11-15",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257737711371"
-    },
-    {
-     "date": "2026-11-01",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257538010554"
-    },
-    {
-     "date": "2026-10-25",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257382361683"
-    },
-    {
-     "date": "2026-10-18",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191257227141488"
-    },
-    {
-     "date": "2026-10-04",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256784142745"
-    },
-    {
-     "date": "2026-09-28",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/16457717013869519536"
-    },
-    {
-     "date": "2026-09-27",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256672028416"
-    },
-    {
-     "date": "2026-09-20",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256637716567"
-    },
-    {
-     "date": "2026-09-13",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256479734451"
-    },
-    {
-     "date": "2026-08-30",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191256195090213"
-    },
-    {
-     "date": "2026-08-23",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://shonenjumpplus.com/episode/9253191255890794651"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-20",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://shonenjumpplus.com/episode/9253191258425837536"
    },
    "error": null
   },
@@ -16195,113 +16302,6 @@
     "label": "第97話 昼野くんの恋愛事情",
     "title": "第97話 昼野くんの恋愛事情",
     "url": "https://younganimal.com/episodes/9ec891a4f9d02"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/ganganonline/1480",
-   "title": "お隣の天使様にいつの間にか駄目人間にされていた件",
-   "site": "ガンガンONLINE",
-   "thumbFile": "data/thumbs/138703.jpg",
-   "publisherUrl": "https://www.ganganonline.com/title/1480",
-   "comicNo": 138703,
-   "history": [
-    {
-     "date": "2026-12-13",
-     "label": "2026.12.13更新",
-     "title": "2026.12.13更新",
-     "url": "https://www.ganganonline.com/title/1480/chapter/133097"
-    },
-    {
-     "date": "2026-11-29",
-     "label": "2026.11.29更新",
-     "title": "2026.11.29更新",
-     "url": "https://www.ganganonline.com/title/1480/chapter/133100"
-    },
-    {
-     "date": "2026-11-15",
-     "label": "2026.11.15更新",
-     "title": "2026.11.15更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-01",
-     "label": "2026.11.01更新",
-     "title": "2026.11.01更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-18",
-     "label": "2026.10.18更新",
-     "title": "2026.10.18更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-04",
-     "label": "2026.10.04更新",
-     "title": "2026.10.04更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-20",
-     "label": "2026.09.20更新",
-     "title": "2026.09.20更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-06",
-     "label": "2026.09.06更新",
-     "title": "2026.09.06更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-23",
-     "label": "2026.08.23更新",
-     "title": "2026.08.23更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-09",
-     "label": "2026.08.09更新",
-     "title": "2026.08.09更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-26",
-     "label": "2026.07.26更新",
-     "title": "2026.07.26更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-12",
-     "label": "2026.07.12更新",
-     "title": "2026.07.12更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-28",
-     "label": "2026.06.28更新",
-     "title": "2026.06.28更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-14",
-     "label": "2026.06.14更新",
-     "title": "2026.06.14更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-31",
-     "label": "2026.05.31更新",
-     "title": "2026.05.31更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-12-13",
-    "label": "2026.12.13更新",
-    "title": "2026.12.13更新",
-    "url": "https://www.ganganonline.com/title/1480/chapter/133097"
    },
    "error": null
   },
