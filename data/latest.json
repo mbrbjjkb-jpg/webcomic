@@ -1,7 +1,544 @@
 {
- "checkedAt": "2026-12-26T10:03:00+09:00",
+ "checkedAt": "2026-12-26T18:42:48+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comic-days/13933686331630536721",
+   "title": "この世界は不完全すぎる",
+   "site": "コミックDAYS",
+   "thumbFile": "data/thumbs/104565.jpg",
+   "publisherUrl": "https://comic-days.com/episode/13933686331630536721",
+   "comicNo": 104565,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983645810118"
+    },
+    {
+     "date": "2026-11-28",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040083"
+    },
+    {
+     "date": "2026-11-14",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040075"
+    },
+    {
+     "date": "2026-08-09",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421984009192210"
+    },
+    {
+     "date": "2026-08-08",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040068"
+    },
+    {
+     "date": "2026-05-30",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040059"
+    },
+    {
+     "date": "2026-05-16",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040044"
+    },
+    {
+     "date": "2026-05-12",
+     "label": "特別企画 このふかの制作現場に潜入せよ",
+     "title": "特別企画 このふかの制作現場に潜入せよ",
+     "url": "https://comic-days.com/episode/2550912964557009885",
+     "extra": true
+    },
+    {
+     "date": "2026-05-02",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040036"
+    },
+    {
+     "date": "2026-04-18",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040030"
+    },
+    {
+     "date": "2026-04-04",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040024"
+    },
+    {
+     "date": "2026-03-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040018"
+    },
+    {
+     "date": "2026-03-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2551460909859040012"
+    },
+    {
+     "date": "2026-02-21",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918819151"
+    },
+    {
+     "date": "2026-02-07",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918819142"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-26",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://comic-days.com/episode/12207421983645810118"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/pixiv-comic/11545",
+   "title": "ボーイッシュ彼女が可愛すぎる",
+   "site": "pixivコミック",
+   "thumbFile": "data/thumbs/184924.jpg",
+   "publisherUrl": "https://comic.pixiv.net/works/11545",
+   "comicNo": 184924,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "label": "2026/12/26更新",
+     "title": "2026/12/26更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-28",
+     "label": "2026/11/28更新",
+     "title": "2026/11/28更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-07",
+     "label": "2026/11/07更新",
+     "title": "2026/11/07更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-17",
+     "label": "2026/10/17更新",
+     "title": "2026/10/17更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-26",
+     "label": "2026/09/26更新",
+     "title": "2026/09/26更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-05",
+     "label": "2026/09/05更新",
+     "title": "2026/09/05更新",
+     "url": null
+    },
+    {
+     "date": "2026-08-15",
+     "label": "2026/08/15更新",
+     "title": "2026/08/15更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-25",
+     "label": "2026/07/25更新",
+     "title": "2026/07/25更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-27",
+     "label": "2026/06/27更新",
+     "title": "2026/06/27更新",
+     "url": null
+    },
+    {
+     "date": "2026-06-13",
+     "label": "2026/06/13更新",
+     "title": "2026/06/13更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-30",
+     "label": "2026/05/30更新",
+     "title": "2026/05/30更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-16",
+     "label": "2026/05/16更新",
+     "title": "2026/05/16更新",
+     "url": null
+    },
+    {
+     "date": "2026-05-02",
+     "label": "2026/05/02更新",
+     "title": "2026/05/02更新",
+     "url": null
+    },
+    {
+     "date": "2026-04-18",
+     "label": "2026/04/18更新",
+     "title": "2026/04/18更新",
+     "url": null
+    },
+    {
+     "date": "2026-04-04",
+     "label": "2026/04/04更新",
+     "title": "2026/04/04更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-26",
+    "label": "2026/12/26更新",
+    "title": "2026/12/26更新",
+    "url": null
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/pixiv-comic/5873",
+   "title": "氷属性男子とクールな同僚女子",
+   "site": "pixivコミック",
+   "thumbFile": "data/thumbs/92497.jpg",
+   "publisherUrl": "https://comic.pixiv.net/works/5873",
+   "comicNo": 92497,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "label": "2026/12/26更新",
+     "title": "2026/12/26更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-31",
+     "label": "2026/10/31更新",
+     "title": "2026/10/31更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-19",
+     "label": "2026/09/19更新",
+     "title": "2026/09/19更新",
+     "url": null
+    },
+    {
+     "date": "2026-07-11",
+     "label": "2026/07/11更新",
+     "title": "2026/07/11更新",
+     "url": null
+    },
+    {
+     "date": "2026-04-25",
+     "label": "2026/04/25更新",
+     "title": "2026/04/25更新",
+     "url": null
+    },
+    {
+     "date": "2026-03-28",
+     "label": "2026/03/28更新",
+     "title": "2026/03/28更新",
+     "url": null
+    },
+    {
+     "date": "2026-01-17",
+     "label": "2026/01/17更新",
+     "title": "2026/01/17更新",
+     "url": null
+    },
+    {
+     "date": "2025-09-20",
+     "label": "2025/09/20更新",
+     "title": "2025/09/20更新",
+     "url": null
+    },
+    {
+     "date": "2025-05-10",
+     "label": "2025/05/10更新",
+     "title": "2025/05/10更新",
+     "url": null
+    },
+    {
+     "date": "2025-03-15",
+     "label": "2025/03/15更新",
+     "title": "2025/03/15更新",
+     "url": null
+    },
+    {
+     "date": "2024-11-30",
+     "label": "2024/11/30更新",
+     "title": "2024/11/30更新",
+     "url": null
+    },
+    {
+     "date": "2024-10-05",
+     "label": "2024/10/05更新",
+     "title": "2024/10/05更新",
+     "url": null
+    },
+    {
+     "date": "2024-08-31",
+     "label": "2024/08/31更新",
+     "title": "2024/08/31更新",
+     "url": null
+    },
+    {
+     "date": "2024-08-24",
+     "label": "2024/08/24更新",
+     "title": "2024/08/24更新",
+     "url": null
+    },
+    {
+     "date": "2024-07-20",
+     "label": "2024/07/20更新",
+     "title": "2024/07/20更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-26",
+    "label": "2026/12/26更新",
+    "title": "2026/12/26更新",
+    "url": null
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/nova/isekai_ossan",
+   "title": "異世界還りのおっさんは終末世界で無双する",
+   "site": "コミックノヴァ",
+   "thumbFile": "data/thumbs/123872.jpg",
+   "publisherUrl": "https://www.123hon.com/nova/web-comic/isekai_ossan/",
+   "comicNo": 123872,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "label": "異世界還りのおっさんは終末世界で無双する 第41話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第41話",
+     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006b2b8d2a071a1_41"
+    },
+    {
+     "date": "2026-11-20",
+     "label": "異世界還りのおっさんは終末世界で無双する 第40話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第40話",
+     "url": null
+    },
+    {
+     "date": "2026-10-10",
+     "label": "異世界還りのおっさんは終末世界で無双する 第39話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第39話",
+     "url": null
+    },
+    {
+     "date": "2026-09-12",
+     "label": "異世界還りのおっさんは終末世界で無双する 第38話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第38話",
+     "url": null
+    },
+    {
+     "date": "2026-08-29",
+     "label": "異世界還りのおっさんは終末世界で無双する【連載再開イラスト】",
+     "title": "異世界還りのおっさんは終末世界で無双する【連載再開イラスト】",
+     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006a91313684eeb_saikai",
+     "extra": true
+    },
+    {
+     "date": "2026-04-18",
+     "label": "異世界還りのおっさんは終末世界で無双する 第37話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第37話",
+     "url": null
+    },
+    {
+     "date": "2026-02-07",
+     "label": "異世界還りのおっさんは終末世界で無双する 第36話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第36話",
+     "url": null
+    },
+    {
+     "date": "2025-12-13",
+     "label": "異世界還りのおっさんは終末世界で無双する 第35話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第35話",
+     "url": null
+    },
+    {
+     "date": "2025-10-17",
+     "label": "第34話 2025年10月17日更新",
+     "title": "第34話 2025年10月17日更新",
+     "url": null
+    },
+    {
+     "date": "2025-10-18",
+     "label": "異世界還りのおっさんは終末世界で無双する 第34話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第34話",
+     "url": null
+    },
+    {
+     "date": "2021-09-06",
+     "label": "第1話 2021年09月06日更新",
+     "title": "第1話 2021年09月06日更新",
+     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt00061284500911a8_01/"
+    },
+    {
+     "date": "2025-09-05",
+     "label": "第33話 2025年09月05日更新",
+     "title": "第33話 2025年09月05日更新",
+     "url": null
+    },
+    {
+     "date": "2025-09-06",
+     "label": "異世界還りのおっさんは終末世界で無双する 第33話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第33話",
+     "url": null
+    },
+    {
+     "date": "2025-08-08",
+     "label": "第32話 2025年08月08日更新",
+     "title": "第32話 2025年08月08日更新",
+     "url": null
+    },
+    {
+     "date": "2025-08-09",
+     "label": "異世界還りのおっさんは終末世界で無双する 第32話",
+     "title": "異世界還りのおっさんは終末世界で無双する 第32話",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-26",
+    "label": "異世界還りのおっさんは終末世界で無双する 第41話",
+    "title": "異世界還りのおっさんは終末世界で無双する 第41話",
+    "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006b2b8d2a071a1_41"
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/seiga/67455",
+   "title": "理想の彼女",
+   "site": "ニコニコ漫画",
+   "thumbFile": "data/thumbs/164898.jpg",
+   "publisherUrl": "https://manga.nicovideo.jp/comic/67455",
+   "comicNo": 164898,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "label": "2026/12/26 更新",
+     "title": "2026/12/26 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "2026/11/21 更新",
+     "title": "2026/11/21 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "2026/11/07 更新",
+     "title": "2026/11/07 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "2026/10/24 更新",
+     "title": "2026/10/24 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-09-26",
+     "label": "2026/09/26 更新",
+     "title": "2026/09/26 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-09-12",
+     "label": "2026/09/12 更新",
+     "title": "2026/09/12 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-08-29",
+     "label": "2026/08/29 更新",
+     "title": "2026/08/29 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-08-01",
+     "label": "2026/08/01 更新",
+     "title": "2026/08/01 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-07-18",
+     "label": "2026/07/18 更新",
+     "title": "2026/07/18 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-07-04",
+     "label": "2026/07/04 更新",
+     "title": "2026/07/04 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-06-20",
+     "label": "2026/06/20 更新",
+     "title": "2026/06/20 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-06-06",
+     "label": "2026/06/06 更新",
+     "title": "2026/06/06 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-05-23",
+     "label": "2026/05/23 更新",
+     "title": "2026/05/23 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-05-09",
+     "label": "2026/05/09 更新",
+     "title": "2026/05/09 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    },
+    {
+     "date": "2026-05-02",
+     "label": "2026/05/02 更新",
+     "title": "2026/05/02 更新",
+     "url": "https://manga.nicovideo.jp/comic/67455/new"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-26",
+    "label": "2026/12/26 更新",
+    "title": "2026/12/26 更新",
+    "url": "https://manga.nicovideo.jp/comic/67455/new"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/takecomic/4837b13228cb2",
    "title": "うめともものふつうの暮らし",
@@ -659,7 +1196,7 @@
    "comicNo": 168070,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第49話",
      "title": "第49話",
      "url": "https://comicpash.jp/episodes/1e8e19e928a4e"
@@ -750,7 +1287,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第49話",
     "title": "第49話",
     "url": "https://comicpash.jp/episodes/1e8e19e928a4e"
@@ -1087,7 +1624,7 @@
    "comicNo": 186534,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第二十二服「魔女と崩壊」後編",
      "title": "第二十二服「魔女と崩壊」後編",
      "url": "https://heros-web.com/episodes/a9d3badddc823"
@@ -1179,7 +1716,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第二十二服「魔女と崩壊」後編",
     "title": "第二十二服「魔女と崩壊」後編",
     "url": "https://heros-web.com/episodes/a9d3badddc823"
@@ -1284,7 +1821,7 @@
    "comicNo": 74341,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第84話②",
      "title": "第84話②",
      "url": "https://magcomi.com/episode/12207421984407295424"
@@ -1375,7 +1912,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第84話②",
     "title": "第84話②",
     "url": "https://magcomi.com/episode/12207421984407295424"
@@ -1391,7 +1928,7 @@
    "comicNo": 141123,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421984144011698",
@@ -1494,7 +2031,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421984144011698",
@@ -1511,7 +2048,7 @@
    "comicNo": 161462,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第31話➁",
      "title": "第31話➁",
      "url": "https://comic-walker.com/detail/KC_005278_S/episodes/KC_0052780005300021_E?episodeType=latest"
@@ -1602,7 +2139,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第31話➁",
     "title": "第31話➁",
     "url": "https://comic-walker.com/detail/KC_005278_S/episodes/KC_0052780005300021_E?episodeType=latest"
@@ -1618,7 +2155,7 @@
    "comicNo": 113349,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第61話",
      "title": "第61話",
      "url": "https://comic-walker.com/detail/KC_002798_S/episodes/KC_0027980008100011_E?episodeType=latest"
@@ -1709,7 +2246,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第61話",
     "title": "第61話",
     "url": "https://comic-walker.com/detail/KC_002798_S/episodes/KC_0027980008100011_E?episodeType=latest"
@@ -1725,7 +2262,7 @@
    "comicNo": 91666,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第61話-1",
      "title": "第61話-1",
      "url": "https://comic-walker.com/detail/KC_001643_S/episodes/KC_0016430007700011_E?episodeType=latest"
@@ -1818,7 +2355,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第61話-1",
     "title": "第61話-1",
     "url": "https://comic-walker.com/detail/KC_001643_S/episodes/KC_0016430007700011_E?episodeType=latest"
@@ -1834,7 +2371,7 @@
    "comicNo": 78261,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第83話",
      "title": "第83話",
      "url": "https://comic-walker.com/detail/KC_003631_S/episodes/KC_0036310013600011_E?episodeType=latest"
@@ -1927,7 +2464,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第83話",
     "title": "第83話",
     "url": "https://comic-walker.com/detail/KC_003631_S/episodes/KC_0036310013600011_E?episodeType=latest"
@@ -1943,7 +2480,7 @@
    "comicNo": 211866,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第22話",
      "title": "第22話",
      "url": "https://comic-walker.com/detail/KC_019052_S/episodes/KC_0190520002600011_E?episodeType=latest"
@@ -2034,7 +2571,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第22話",
     "title": "第22話",
     "url": "https://comic-walker.com/detail/KC_019052_S/episodes/KC_0190520002600011_E?episodeType=latest"
@@ -2050,7 +2587,7 @@
    "comicNo": 76045,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "第135話①",
      "title": "第135話①",
      "url": "https://comic-zenon.com/episode/12207421984607120877"
@@ -2141,7 +2678,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "第135話①",
     "title": "第135話①",
     "url": "https://comic-zenon.com/episode/12207421984607120877"
@@ -2157,7 +2694,7 @@
    "comicNo": 193078,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "12.25(金)",
      "title": "12.25(金)",
      "url": "https://tonarinoyj.jp/episode/12207421984660882062"
@@ -2248,7 +2785,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "12.25(金)",
     "title": "12.25(金)",
     "url": "https://tonarinoyj.jp/episode/12207421984660882062"
@@ -2371,7 +2908,7 @@
    "comicNo": 182683,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "更新",
      "title": "更新",
      "url": "https://kuragebunch.com/episode/12207421984443672154"
@@ -2462,7 +2999,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "更新",
     "title": "更新",
     "url": "https://kuragebunch.com/episode/12207421984443672154"
@@ -2478,7 +3015,7 @@
    "comicNo": 155718,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "更新",
      "title": "更新",
      "url": "https://kuragebunch.com/episode/12207421984539284406"
@@ -2569,7 +3106,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "更新",
     "title": "更新",
     "url": "https://kuragebunch.com/episode/12207421984539284406"
@@ -2585,7 +3122,7 @@
    "comicNo": 167257,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "最新話を読む",
      "title": "最新話を読む",
      "url": "https://comic-action.com/episode/12207421984685861661"
@@ -2676,7 +3213,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "最新話を読む",
     "title": "最新話を読む",
     "url": "https://comic-action.com/episode/12207421984685861661"
@@ -2692,7 +3229,7 @@
    "comicNo": 155523,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "最新話を読む",
      "title": "最新話を読む",
      "url": "https://comic-action.com/episode/12207421984503290837"
@@ -2783,7 +3320,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "最新話を読む",
     "title": "最新話を読む",
     "url": "https://comic-action.com/episode/12207421984503290837"
@@ -2799,7 +3336,7 @@
    "comicNo": 139523,
    "history": [
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "label": "最新話を読む",
      "title": "最新話を読む",
      "url": "https://comic-action.com/episode/12207421984566841981"
@@ -2890,7 +3427,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "label": "最新話を読む",
     "title": "最新話を読む",
     "url": "https://comic-action.com/episode/12207421984566841981"
@@ -19914,221 +20451,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comic-days/13933686331630536721",
-   "title": "この世界は不完全すぎる",
-   "site": "コミックDAYS",
-   "thumbFile": "data/thumbs/104565.jpg",
-   "publisherUrl": "https://comic-days.com/episode/13933686331630536721",
-   "comicNo": 104565,
-   "history": [
-    {
-     "date": "2026-11-28",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040083"
-    },
-    {
-     "date": "2026-11-14",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040075"
-    },
-    {
-     "date": "2026-08-09",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/12207421984009192210"
-    },
-    {
-     "date": "2026-08-08",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040068"
-    },
-    {
-     "date": "2026-05-30",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040059"
-    },
-    {
-     "date": "2026-05-16",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040044"
-    },
-    {
-     "date": "2026-05-12",
-     "label": "特別企画 このふかの制作現場に潜入せよ",
-     "title": "特別企画 このふかの制作現場に潜入せよ",
-     "url": "https://comic-days.com/episode/2550912964557009885",
-     "extra": true
-    },
-    {
-     "date": "2026-05-02",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040036"
-    },
-    {
-     "date": "2026-04-18",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040030"
-    },
-    {
-     "date": "2026-04-04",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040024"
-    },
-    {
-     "date": "2026-03-21",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040018"
-    },
-    {
-     "date": "2026-03-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2551460909859040012"
-    },
-    {
-     "date": "2026-02-21",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918819151"
-    },
-    {
-     "date": "2026-02-07",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918819142"
-    },
-    {
-     "date": "2026-01-24",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918819135"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-28",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://comic-days.com/episode/2551460909859040083"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/pixiv-comic/11545",
-   "title": "ボーイッシュ彼女が可愛すぎる",
-   "site": "pixivコミック",
-   "thumbFile": "data/thumbs/184924.jpg",
-   "publisherUrl": "https://comic.pixiv.net/works/11545",
-   "comicNo": 184924,
-   "history": [
-    {
-     "date": "2026-11-28",
-     "label": "2026/11/28更新",
-     "title": "2026/11/28更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-07",
-     "label": "2026/11/07更新",
-     "title": "2026/11/07更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-17",
-     "label": "2026/10/17更新",
-     "title": "2026/10/17更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-26",
-     "label": "2026/09/26更新",
-     "title": "2026/09/26更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-05",
-     "label": "2026/09/05更新",
-     "title": "2026/09/05更新",
-     "url": null
-    },
-    {
-     "date": "2026-08-15",
-     "label": "2026/08/15更新",
-     "title": "2026/08/15更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-25",
-     "label": "2026/07/25更新",
-     "title": "2026/07/25更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-27",
-     "label": "2026/06/27更新",
-     "title": "2026/06/27更新",
-     "url": null
-    },
-    {
-     "date": "2026-06-13",
-     "label": "2026/06/13更新",
-     "title": "2026/06/13更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-30",
-     "label": "2026/05/30更新",
-     "title": "2026/05/30更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-16",
-     "label": "2026/05/16更新",
-     "title": "2026/05/16更新",
-     "url": null
-    },
-    {
-     "date": "2026-05-02",
-     "label": "2026/05/02更新",
-     "title": "2026/05/02更新",
-     "url": null
-    },
-    {
-     "date": "2026-04-18",
-     "label": "2026/04/18更新",
-     "title": "2026/04/18更新",
-     "url": null
-    },
-    {
-     "date": "2026-04-04",
-     "label": "2026/04/04更新",
-     "title": "2026/04/04更新",
-     "url": null
-    },
-    {
-     "date": "2026-03-28",
-     "label": "2026/03/28更新",
-     "title": "2026/03/28更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-11-28",
-    "label": "2026/11/28更新",
-    "title": "2026/11/28更新",
-    "url": null
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/seiga/22885",
    "title": "異種族レビュアーズ",
    "site": "ニコニコ漫画",
@@ -21489,113 +21811,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/seiga/67455",
-   "title": "理想の彼女",
-   "site": "ニコニコ漫画",
-   "thumbFile": "data/thumbs/164898.jpg",
-   "publisherUrl": "https://manga.nicovideo.jp/comic/67455",
-   "comicNo": 164898,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "label": "2026/11/21 更新",
-     "title": "2026/11/21 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "2026/11/07 更新",
-     "title": "2026/11/07 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "2026/10/24 更新",
-     "title": "2026/10/24 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-09-26",
-     "label": "2026/09/26 更新",
-     "title": "2026/09/26 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-09-12",
-     "label": "2026/09/12 更新",
-     "title": "2026/09/12 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-08-29",
-     "label": "2026/08/29 更新",
-     "title": "2026/08/29 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-08-01",
-     "label": "2026/08/01 更新",
-     "title": "2026/08/01 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-07-18",
-     "label": "2026/07/18 更新",
-     "title": "2026/07/18 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-07-04",
-     "label": "2026/07/04 更新",
-     "title": "2026/07/04 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-06-20",
-     "label": "2026/06/20 更新",
-     "title": "2026/06/20 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-06-06",
-     "label": "2026/06/06 更新",
-     "title": "2026/06/06 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-05-23",
-     "label": "2026/05/23 更新",
-     "title": "2026/05/23 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-05-09",
-     "label": "2026/05/09 更新",
-     "title": "2026/05/09 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-05-02",
-     "label": "2026/05/02 更新",
-     "title": "2026/05/02 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    },
-    {
-     "date": "2026-04-25",
-     "label": "2026/04/25 更新",
-     "title": "2026/04/25 更新",
-     "url": "https://manga.nicovideo.jp/comic/67455/new"
-    }
-   ],
-   "latest": {
-    "date": "2026-11-21",
-    "label": "2026/11/21 更新",
-    "title": "2026/11/21 更新",
-    "url": "https://manga.nicovideo.jp/comic/67455/new"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/nova/orcsen",
    "title": "オルクセン王国史 ～野蛮なオークの国は、如何にして平和なエルフの国を焼き払うに至ったか～",
    "site": "コミックノヴァ",
@@ -21703,114 +21918,6 @@
     "label": "オルクセン王国史 第23話",
     "title": "オルクセン王国史 第23話",
     "url": "https://www.123hon.com/vw/orcsen/sv_pt0006afff51aab0cc_23"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/nova/isekai_ossan",
-   "title": "異世界還りのおっさんは終末世界で無双する",
-   "site": "コミックノヴァ",
-   "thumbFile": "data/thumbs/123872.jpg",
-   "publisherUrl": "https://www.123hon.com/nova/web-comic/isekai_ossan/",
-   "comicNo": 123872,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "label": "異世界還りのおっさんは終末世界で無双する 第40話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第40話",
-     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006af2a8e46e8f7_40"
-    },
-    {
-     "date": "2026-10-10",
-     "label": "異世界還りのおっさんは終末世界で無双する 第39話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第39話",
-     "url": null
-    },
-    {
-     "date": "2026-09-12",
-     "label": "異世界還りのおっさんは終末世界で無双する 第38話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第38話",
-     "url": null
-    },
-    {
-     "date": "2026-08-29",
-     "label": "異世界還りのおっさんは終末世界で無双する【連載再開イラスト】",
-     "title": "異世界還りのおっさんは終末世界で無双する【連載再開イラスト】",
-     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006a91313684eeb_saikai",
-     "extra": true
-    },
-    {
-     "date": "2026-04-18",
-     "label": "異世界還りのおっさんは終末世界で無双する 第37話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第37話",
-     "url": null
-    },
-    {
-     "date": "2026-02-07",
-     "label": "異世界還りのおっさんは終末世界で無双する 第36話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第36話",
-     "url": null
-    },
-    {
-     "date": "2025-12-13",
-     "label": "異世界還りのおっさんは終末世界で無双する 第35話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第35話",
-     "url": null
-    },
-    {
-     "date": "2025-10-17",
-     "label": "第34話 2025年10月17日更新",
-     "title": "第34話 2025年10月17日更新",
-     "url": null
-    },
-    {
-     "date": "2025-10-18",
-     "label": "異世界還りのおっさんは終末世界で無双する 第34話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第34話",
-     "url": null
-    },
-    {
-     "date": "2021-09-06",
-     "label": "第1話 2021年09月06日更新",
-     "title": "第1話 2021年09月06日更新",
-     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt00061284500911a8_01/"
-    },
-    {
-     "date": "2025-09-05",
-     "label": "第33話 2025年09月05日更新",
-     "title": "第33話 2025年09月05日更新",
-     "url": null
-    },
-    {
-     "date": "2025-09-06",
-     "label": "異世界還りのおっさんは終末世界で無双する 第33話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第33話",
-     "url": null
-    },
-    {
-     "date": "2025-08-08",
-     "label": "第32話 2025年08月08日更新",
-     "title": "第32話 2025年08月08日更新",
-     "url": null
-    },
-    {
-     "date": "2025-08-09",
-     "label": "異世界還りのおっさんは終末世界で無双する 第32話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第32話",
-     "url": null
-    },
-    {
-     "date": "2025-06-27",
-     "label": "異世界還りのおっさんは終末世界で無双する 第31話",
-     "title": "異世界還りのおっさんは終末世界で無双する 第31話",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-11-21",
-    "label": "異世界還りのおっさんは終末世界で無双する 第40話",
-    "title": "異世界還りのおっさんは終末世界で無双する 第40話",
-    "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006af2a8e46e8f7_40"
    },
    "error": null
   },
@@ -23777,113 +23884,6 @@
     "label": "Karte.5 僕は遭遇した",
     "title": "Karte.5 僕は遭遇した",
     "url": "https://championcross.jp/episodes/8c5f09aaf8707"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/pixiv-comic/5873",
-   "title": "氷属性男子とクールな同僚女子",
-   "site": "pixivコミック",
-   "thumbFile": "data/thumbs/92497.jpg",
-   "publisherUrl": "https://comic.pixiv.net/works/5873",
-   "comicNo": 92497,
-   "history": [
-    {
-     "date": "2026-10-31",
-     "label": "2026/10/31更新",
-     "title": "2026/10/31更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-19",
-     "label": "2026/09/19更新",
-     "title": "2026/09/19更新",
-     "url": null
-    },
-    {
-     "date": "2026-07-11",
-     "label": "2026/07/11更新",
-     "title": "2026/07/11更新",
-     "url": null
-    },
-    {
-     "date": "2026-04-25",
-     "label": "2026/04/25更新",
-     "title": "2026/04/25更新",
-     "url": null
-    },
-    {
-     "date": "2026-03-28",
-     "label": "2026/03/28更新",
-     "title": "2026/03/28更新",
-     "url": null
-    },
-    {
-     "date": "2026-01-17",
-     "label": "2026/01/17更新",
-     "title": "2026/01/17更新",
-     "url": null
-    },
-    {
-     "date": "2025-09-20",
-     "label": "2025/09/20更新",
-     "title": "2025/09/20更新",
-     "url": null
-    },
-    {
-     "date": "2025-05-10",
-     "label": "2025/05/10更新",
-     "title": "2025/05/10更新",
-     "url": null
-    },
-    {
-     "date": "2025-03-15",
-     "label": "2025/03/15更新",
-     "title": "2025/03/15更新",
-     "url": null
-    },
-    {
-     "date": "2024-11-30",
-     "label": "2024/11/30更新",
-     "title": "2024/11/30更新",
-     "url": null
-    },
-    {
-     "date": "2024-10-05",
-     "label": "2024/10/05更新",
-     "title": "2024/10/05更新",
-     "url": null
-    },
-    {
-     "date": "2024-08-31",
-     "label": "2024/08/31更新",
-     "title": "2024/08/31更新",
-     "url": null
-    },
-    {
-     "date": "2024-08-24",
-     "label": "2024/08/24更新",
-     "title": "2024/08/24更新",
-     "url": null
-    },
-    {
-     "date": "2024-07-20",
-     "label": "2024/07/20更新",
-     "title": "2024/07/20更新",
-     "url": null
-    },
-    {
-     "date": "2024-06-01",
-     "label": "2024/06/01更新",
-     "title": "2024/06/01更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-10-31",
-    "label": "2026/10/31更新",
-    "title": "2026/10/31更新",
-    "url": null
    },
    "error": null
   },
