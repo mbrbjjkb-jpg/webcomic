@@ -1,7 +1,114 @@
 {
- "checkedAt": "2026-12-26T05:29:19+09:00",
+ "checkedAt": "2026-12-26T10:03:00+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/takecomic/4837b13228cb2",
+   "title": "うめともものふつうの暮らし",
+   "site": "竹コミ‎‏‎",
+   "thumbFile": "data/thumbs/101251.jpg",
+   "publisherUrl": "https://takecomic.jp/series/4837b13228cb2",
+   "comicNo": 101251,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "label": "130話",
+     "title": "130話",
+     "url": "https://takecomic.jp/episodes/edf2c617bdf94"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "129話",
+     "title": "129話",
+     "url": "https://takecomic.jp/episodes/5ef81952a4b7f"
+    },
+    {
+     "date": "2026-11-27",
+     "label": "128話",
+     "title": "128話",
+     "url": "https://takecomic.jp/episodes/a042285fdbd6c"
+    },
+    {
+     "date": "2026-11-14",
+     "label": "127話",
+     "title": "127話",
+     "url": "https://takecomic.jp/episodes/483406050427d"
+    },
+    {
+     "date": "2026-10-30",
+     "label": "126話",
+     "title": "126話",
+     "url": "https://takecomic.jp/episodes/e170226ccf9c6"
+    },
+    {
+     "date": "2026-10-09",
+     "label": "125話",
+     "title": "125話",
+     "url": "https://takecomic.jp/episodes/3dacf803c2280"
+    },
+    {
+     "date": "2026-09-27",
+     "label": "124話",
+     "title": "124話",
+     "url": "https://takecomic.jp/episodes/a10b15f124fb9"
+    },
+    {
+     "date": "2026-08-29",
+     "label": "123話",
+     "title": "123話",
+     "url": "https://takecomic.jp/episodes/15e48cdf0bb04"
+    },
+    {
+     "date": "2026-08-15",
+     "label": "122話",
+     "title": "122話",
+     "url": "https://takecomic.jp/episodes/6a0524e6aee77"
+    },
+    {
+     "date": "2026-07-24",
+     "label": "121.5話",
+     "title": "121.5話",
+     "url": "https://takecomic.jp/episodes/632381ae83d9d"
+    },
+    {
+     "date": "2026-07-03",
+     "label": "121話",
+     "title": "121話",
+     "url": "https://takecomic.jp/episodes/79981d2466616"
+    },
+    {
+     "date": "2026-06-13",
+     "label": "120話",
+     "title": "120話",
+     "url": "https://takecomic.jp/episodes/dfec25c901acb"
+    },
+    {
+     "date": "2026-05-23",
+     "label": "119話",
+     "title": "119話",
+     "url": "https://takecomic.jp/episodes/4098ca3c50485"
+    },
+    {
+     "date": "2026-05-09",
+     "label": "118話",
+     "title": "118話",
+     "url": "https://takecomic.jp/episodes/dd72a3a21fde3"
+    },
+    {
+     "date": "2026-04-25",
+     "label": "117話",
+     "title": "117話",
+     "url": "https://takecomic.jp/episodes/625eb4938d541"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-26",
+    "label": "130話",
+    "title": "130話",
+    "url": "https://takecomic.jp/episodes/edf2c617bdf94"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/shonenjump-plus/10834108156641784254",
    "title": "魔都精兵のスレイブ",
@@ -15979,113 +16086,6 @@
     "label": "レッツゴー怪奇組おかわり 第十三話「バレンタイン男」",
     "title": "レッツゴー怪奇組おかわり 第十三話「バレンタイン男」",
     "url": "https://omocoro.jp/kiji/600877/"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/takecomic/4837b13228cb2",
-   "title": "うめともものふつうの暮らし",
-   "site": "竹コミ‎‏‎",
-   "thumbFile": "data/thumbs/101251.jpg",
-   "publisherUrl": "https://takecomic.jp/series/4837b13228cb2",
-   "comicNo": 101251,
-   "history": [
-    {
-     "date": "2026-12-12",
-     "label": "129話",
-     "title": "129話",
-     "url": "https://takecomic.jp/episodes/5ef81952a4b7f"
-    },
-    {
-     "date": "2026-11-27",
-     "label": "128話",
-     "title": "128話",
-     "url": "https://takecomic.jp/episodes/a042285fdbd6c"
-    },
-    {
-     "date": "2026-11-14",
-     "label": "127話",
-     "title": "127話",
-     "url": "https://takecomic.jp/episodes/483406050427d"
-    },
-    {
-     "date": "2026-10-30",
-     "label": "126話",
-     "title": "126話",
-     "url": "https://takecomic.jp/episodes/e170226ccf9c6"
-    },
-    {
-     "date": "2026-10-09",
-     "label": "125話",
-     "title": "125話",
-     "url": "https://takecomic.jp/episodes/3dacf803c2280"
-    },
-    {
-     "date": "2026-09-27",
-     "label": "124話",
-     "title": "124話",
-     "url": "https://takecomic.jp/episodes/a10b15f124fb9"
-    },
-    {
-     "date": "2026-08-29",
-     "label": "123話",
-     "title": "123話",
-     "url": "https://takecomic.jp/episodes/15e48cdf0bb04"
-    },
-    {
-     "date": "2026-08-15",
-     "label": "122話",
-     "title": "122話",
-     "url": "https://takecomic.jp/episodes/6a0524e6aee77"
-    },
-    {
-     "date": "2026-07-24",
-     "label": "121.5話",
-     "title": "121.5話",
-     "url": "https://takecomic.jp/episodes/632381ae83d9d"
-    },
-    {
-     "date": "2026-07-03",
-     "label": "121話",
-     "title": "121話",
-     "url": "https://takecomic.jp/episodes/79981d2466616"
-    },
-    {
-     "date": "2026-06-13",
-     "label": "120話",
-     "title": "120話",
-     "url": "https://takecomic.jp/episodes/dfec25c901acb"
-    },
-    {
-     "date": "2026-05-23",
-     "label": "119話",
-     "title": "119話",
-     "url": "https://takecomic.jp/episodes/4098ca3c50485"
-    },
-    {
-     "date": "2026-05-09",
-     "label": "118話",
-     "title": "118話",
-     "url": "https://takecomic.jp/episodes/dd72a3a21fde3"
-    },
-    {
-     "date": "2026-04-25",
-     "label": "117話",
-     "title": "117話",
-     "url": "https://takecomic.jp/episodes/625eb4938d541"
-    },
-    {
-     "date": "2026-04-12",
-     "label": "116話",
-     "title": "116話",
-     "url": "https://takecomic.jp/episodes/118db403a92fa"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-12",
-    "label": "129話",
-    "title": "129話",
-    "url": "https://takecomic.jp/episodes/5ef81952a4b7f"
    },
    "error": null
   },
