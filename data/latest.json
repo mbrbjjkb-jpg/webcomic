@@ -1,7 +1,232 @@
 {
- "checkedAt": "2026-12-27T09:33:54+09:00",
+ "checkedAt": "2026-12-27T19:02:35+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comic-days/3270296674401745275",
+   "title": "ザ・キンクス",
+   "site": "コミックDAYS",
+   "thumbFile": "data/thumbs/148685.jpg",
+   "publisherUrl": "https://comic-days.com/episode/3270296674401745275",
+   "comicNo": 148685,
+   "history": [
+    {
+     "date": "2026-12-27",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/12207421983947537693"
+    },
+    {
+     "date": "2026-11-22",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818836"
+    },
+    {
+     "date": "2026-10-25",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818817",
+     "epNo": 33,
+     "paid": true
+    },
+    {
+     "date": "2026-10-11",
+     "label": "第7話 マーサ&ザ・新生ニセモノーズ",
+     "title": "第7話 マーサ&ザ・新生ニセモノーズ",
+     "url": "https://comic-days.com/episode/3270296674401745298",
+     "epNo": 7
+    },
+    {
+     "date": "2026-09-27",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818803",
+     "epNo": 32
+    },
+    {
+     "date": "2026-08-23",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818788"
+    },
+    {
+     "date": "2026-07-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818775",
+     "epNo": 31
+    },
+    {
+     "date": "2026-06-28",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818759",
+     "epNo": 30
+    },
+    {
+     "date": "2026-05-24",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818741",
+     "epNo": 29
+    },
+    {
+     "date": "2026-04-26",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818725"
+    },
+    {
+     "date": "2026-03-22",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818710",
+     "epNo": 28
+    },
+    {
+     "date": "2026-02-22",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912965918818695",
+     "epNo": 27
+    },
+    {
+     "date": "2026-01-25",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912964849502131"
+    },
+    {
+     "date": "2025-12-28",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912964849502089"
+    },
+    {
+     "date": "2025-11-23",
+     "label": "更新",
+     "title": "更新",
+     "url": "https://comic-days.com/episode/2550912964849502054",
+     "epNo": 26
+    }
+   ],
+   "latest": {
+    "date": "2026-09-27",
+    "label": "更新",
+    "title": "更新",
+    "url": "https://comic-days.com/episode/2550912965918818803",
+    "epNo": 32
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/gaugau/5e7071c67765616ed4070000",
+   "title": "おっさん底辺治癒士と愛娘の辺境ライフ ～中年男が回復スキルに覚醒して、英雄へ成り上がる～",
+   "site": "がうがうモンスター",
+   "thumbFile": "data/thumbs/103123.jpg",
+   "publisherUrl": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000",
+   "comicNo": 103123,
+   "history": [
+    {
+     "date": "2026-12-27",
+     "label": "12/27 更新",
+     "title": "12/27 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/264"
+    },
+    {
+     "date": "2026-12-20",
+     "label": "12/20 更新",
+     "title": "12/20 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/263"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "12/13 更新",
+     "title": "12/13 更新",
+     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/262"
+    },
+    {
+     "date": "2026-12-06",
+     "label": "12/6 更新",
+     "title": "12/6 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-29",
+     "label": "11/29 更新",
+     "title": "11/29 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-22",
+     "label": "11/22 更新",
+     "title": "11/22 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-15",
+     "label": "11/15 更新",
+     "title": "11/15 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-08",
+     "label": "11/8 更新",
+     "title": "11/8 更新",
+     "url": null
+    },
+    {
+     "date": "2026-11-01",
+     "label": "11/1 更新",
+     "title": "11/1 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-25",
+     "label": "10/25 更新",
+     "title": "10/25 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-18",
+     "label": "10/18 更新",
+     "title": "10/18 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-11",
+     "label": "10/11 更新",
+     "title": "10/11 更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-04",
+     "label": "10/4 更新",
+     "title": "10/4 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-27",
+     "label": "9/27 更新",
+     "title": "9/27 更新",
+     "url": null
+    },
+    {
+     "date": "2026-09-20",
+     "label": "9/20 更新",
+     "title": "9/20 更新",
+     "url": null
+    }
+   ],
+   "latest": {
+    "date": "2026-12-27",
+    "label": "12/27 更新",
+    "title": "12/27 更新",
+    "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/264"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/younganimal/b7095b9a09c9f",
    "title": "放課後のアイドルには秘密がある",
@@ -546,7 +771,7 @@
    "comicNo": 104565,
    "history": [
     {
-     "date": "2026-12-27",
+     "date": "2026-12-26",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421983645810118"
@@ -638,7 +863,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-27",
+    "date": "2026-12-26",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983645810118"
@@ -868,10 +1093,10 @@
    "comicNo": 123872,
    "history": [
     {
-     "date": "2026-12-27",
+     "date": "2026-12-26",
      "label": "異世界還りのおっさんは終末世界で無双する 第41話",
      "title": "異世界還りのおっさんは終末世界で無双する 第41話",
-     "url": null
+     "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006b2b8d2a071a1_41"
     },
     {
      "date": "2026-11-20",
@@ -960,10 +1185,10 @@
     }
    ],
    "latest": {
-    "date": "2026-12-27",
+    "date": "2026-12-26",
     "label": "異世界還りのおっさんは終末世界で無双する 第41話",
     "title": "異世界還りのおっさんは終末世界で無双する 第41話",
-    "url": null
+    "url": "https://www.123hon.com/vw/isekai_ossan/sv_pt0006b2b8d2a071a1_41"
    },
    "error": null
   },
@@ -9353,113 +9578,6 @@
     "label": "第64話②",
     "title": "第64話②",
     "url": "https://comic-walker.com/detail/KC_004390_S/episodes/KC_0043900006600021_E?episodeType=latest"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/gaugau/5e7071c67765616ed4070000",
-   "title": "おっさん底辺治癒士と愛娘の辺境ライフ ～中年男が回復スキルに覚醒して、英雄へ成り上がる～",
-   "site": "がうがうモンスター",
-   "thumbFile": "data/thumbs/103123.jpg",
-   "publisherUrl": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000",
-   "comicNo": 103123,
-   "history": [
-    {
-     "date": "2026-12-20",
-     "label": "12/20 更新",
-     "title": "12/20 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/263"
-    },
-    {
-     "date": "2026-12-13",
-     "label": "12/13 更新",
-     "title": "12/13 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/262"
-    },
-    {
-     "date": "2026-12-06",
-     "label": "12/6 更新",
-     "title": "12/6 更新",
-     "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/261"
-    },
-    {
-     "date": "2026-11-29",
-     "label": "11/29 更新",
-     "title": "11/29 更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-22",
-     "label": "11/22 更新",
-     "title": "11/22 更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-15",
-     "label": "11/15 更新",
-     "title": "11/15 更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-08",
-     "label": "11/8 更新",
-     "title": "11/8 更新",
-     "url": null
-    },
-    {
-     "date": "2026-11-01",
-     "label": "11/1 更新",
-     "title": "11/1 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-25",
-     "label": "10/25 更新",
-     "title": "10/25 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-18",
-     "label": "10/18 更新",
-     "title": "10/18 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-11",
-     "label": "10/11 更新",
-     "title": "10/11 更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-04",
-     "label": "10/4 更新",
-     "title": "10/4 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-27",
-     "label": "9/27 更新",
-     "title": "9/27 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-20",
-     "label": "9/20 更新",
-     "title": "9/20 更新",
-     "url": null
-    },
-    {
-     "date": "2026-09-13",
-     "label": "9/13 更新",
-     "title": "9/13 更新",
-     "url": null
-    }
-   ],
-   "latest": {
-    "date": "2026-12-20",
-    "label": "12/20 更新",
-    "title": "12/20 更新",
-    "url": "https://gaugau.futabanet.jp/list/work/5e7071c67765616ed4070000/episodes/263"
    },
    "error": null
   },
@@ -21475,124 +21593,6 @@
     "label": "第43話 報せ",
     "title": "第43話 報せ",
     "url": "https://championcross.jp/episodes/039ec7042a5bb"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-days/3270296674401745275",
-   "title": "ザ・キンクス",
-   "site": "コミックDAYS",
-   "thumbFile": "data/thumbs/148685.jpg",
-   "publisherUrl": "https://comic-days.com/episode/3270296674401745275",
-   "comicNo": 148685,
-   "history": [
-    {
-     "date": "2026-11-22",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818836"
-    },
-    {
-     "date": "2026-10-25",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818817",
-     "epNo": 33
-    },
-    {
-     "date": "2026-10-11",
-     "label": "第7話 マーサ&ザ・新生ニセモノーズ",
-     "title": "第7話 マーサ&ザ・新生ニセモノーズ",
-     "url": "https://comic-days.com/episode/3270296674401745298",
-     "epNo": 7
-    },
-    {
-     "date": "2026-09-27",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818803",
-     "epNo": 32
-    },
-    {
-     "date": "2026-08-23",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818788"
-    },
-    {
-     "date": "2026-07-26",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818775",
-     "epNo": 31
-    },
-    {
-     "date": "2026-06-28",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818759",
-     "epNo": 30
-    },
-    {
-     "date": "2026-05-24",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818741",
-     "epNo": 29
-    },
-    {
-     "date": "2026-04-26",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818725"
-    },
-    {
-     "date": "2026-03-22",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818710",
-     "epNo": 28
-    },
-    {
-     "date": "2026-02-22",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912965918818695",
-     "epNo": 27
-    },
-    {
-     "date": "2026-01-25",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912964849502131"
-    },
-    {
-     "date": "2025-12-28",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912964849502089"
-    },
-    {
-     "date": "2025-11-23",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912964849502054",
-     "epNo": 26
-    },
-    {
-     "date": "2025-10-26",
-     "label": "更新",
-     "title": "更新",
-     "url": "https://comic-days.com/episode/2550912964849502021",
-     "epNo": 25
-    }
-   ],
-   "latest": {
-    "date": "2026-10-25",
-    "label": "更新",
-    "title": "更新",
-    "url": "https://comic-days.com/episode/2550912965918818817",
-    "epNo": 33
    },
    "error": null
   },
