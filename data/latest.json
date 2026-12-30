@@ -1,7 +1,237 @@
 {
- "checkedAt": "2026-12-30T19:32:01+09:00",
+ "checkedAt": "2026-12-31T08:48:42+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/comic-days/13932016480029400596",
+   "title": "サタノファニ",
+   "site": "コミックDAYS",
+   "thumbFile": "data/thumbs/107105.jpg",
+   "publisherUrl": "https://comic-days.com/episode/13932016480029400596",
+   "comicNo": 107105,
+   "history": [
+    {
+     "date": "2026-12-31",
+     "label": "第345話 「戦争」",
+     "title": "第345話 「戦争」",
+     "url": "https://comic-days.com/episode/12207421983566481778",
+     "epNo": 345
+    },
+    {
+     "date": "2026-12-17",
+     "label": "第344話 「大義のために」",
+     "title": "第344話 「大義のために」",
+     "url": "https://comic-days.com/episode/12207421983566481774",
+     "epNo": 344
+    },
+    {
+     "date": "2026-12-11",
+     "label": "第343話② 「可哀想な人」",
+     "title": "第343話② 「可哀想な人」",
+     "url": "https://comic-days.com/episode/12207421983566481770",
+     "epNo": 343
+    },
+    {
+     "date": "2026-11-12",
+     "label": "第343話① 「可哀想な人」",
+     "title": "第343話① 「可哀想な人」",
+     "url": "https://comic-days.com/episode/12207421983566481766",
+     "epNo": 343
+    },
+    {
+     "date": "2026-11-04",
+     "label": "第342話 「逸した洞察」",
+     "title": "第342話 「逸した洞察」",
+     "url": "https://comic-days.com/episode/12207421983566481761",
+     "epNo": 342
+    },
+    {
+     "date": "2026-10-29",
+     "label": "第341話 「エンペラーオブレイパー」",
+     "title": "第341話 「エンペラーオブレイパー」",
+     "url": "https://comic-days.com/episode/12207421983566481756",
+     "epNo": 341
+    },
+    {
+     "date": "2026-10-23",
+     "label": "第340話 「キングレイパー」",
+     "title": "第340話 「キングレイパー」",
+     "url": "https://comic-days.com/episode/12207421983566481752",
+     "epNo": 340
+    },
+    {
+     "date": "2026-10-17",
+     "label": "第339話② 「射銃」",
+     "title": "第339話② 「射銃」",
+     "url": "https://comic-days.com/episode/12207421983566481748",
+     "epNo": 339
+    },
+    {
+     "date": "2026-10-11",
+     "label": "第339話① 「射銃」",
+     "title": "第339話① 「射銃」",
+     "url": "https://comic-days.com/episode/12207421983566481744",
+     "epNo": 339
+    },
+    {
+     "date": "2026-10-05",
+     "label": "第338話 「発破」",
+     "title": "第338話 「発破」",
+     "url": "https://comic-days.com/episode/12207421983566481739",
+     "epNo": 338
+    },
+    {
+     "date": "2026-09-29",
+     "label": "第337話 「仇討ち」",
+     "title": "第337話 「仇討ち」",
+     "url": "https://comic-days.com/episode/12207421983566481732",
+     "epNo": 337
+    },
+    {
+     "date": "2026-09-17",
+     "label": "第336話 「人たらしめるもの」",
+     "title": "第336話 「人たらしめるもの」",
+     "url": "https://comic-days.com/episode/12207421983566481726",
+     "epNo": 336
+    },
+    {
+     "date": "2026-08-28",
+     "label": "第335話 「高IQレスラー」",
+     "title": "第335話 「高IQレスラー」",
+     "url": "https://comic-days.com/episode/12207421983566481722",
+     "epNo": 335
+    },
+    {
+     "date": "2026-08-16",
+     "label": "第334話 「身体の主導権」",
+     "title": "第334話 「身体の主導権」",
+     "url": "https://comic-days.com/episode/12207421983566481716",
+     "epNo": 334
+    },
+    {
+     "date": "2026-08-04",
+     "label": "第333話 「起死回生」",
+     "title": "第333話 「起死回生」",
+     "url": "https://comic-days.com/episode/12207421983566481712",
+     "epNo": 333
+    }
+   ],
+   "latest": {
+    "date": "2026-12-31",
+    "label": "第345話 「戦争」",
+    "title": "第345話 「戦争」",
+    "url": "https://comic-days.com/episode/12207421983566481778",
+    "epNo": 345
+   },
+   "error": null
+  },
+  {
+   "detailUrl": "https://webcomics.jp/comic-fuz/3542",
+   "title": "チハヤリスタート!",
+   "site": "COMIC FUZ",
+   "thumbFile": "data/thumbs/172771.jpg",
+   "publisherUrl": "https://comic-fuz.com/manga/3542",
+   "comicNo": 172771,
+   "history": [
+    {
+     "date": "2026-12-31",
+     "label": "2026/12/31更新",
+     "title": "2026/12/31更新",
+     "url": "https://comic-fuz.com/manga/viewer/82431"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "2026/12/24更新",
+     "title": "2026/12/24更新",
+     "url": "https://comic-fuz.com/manga/viewer/82661"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "2026/12/17更新",
+     "title": "2026/12/17更新",
+     "url": "https://comic-fuz.com/manga/viewer/82429"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "2026/12/10更新",
+     "title": "2026/12/10更新",
+     "url": "https://comic-fuz.com/manga/viewer/82258"
+    },
+    {
+     "date": "2026-12-03",
+     "label": "2026/12/03更新",
+     "title": "2026/12/03更新",
+     "url": "https://comic-fuz.com/manga/viewer/82255"
+    },
+    {
+     "date": "2026-11-19",
+     "label": "2026/11/19更新",
+     "title": "2026/11/19更新",
+     "url": "https://comic-fuz.com/manga/viewer/82000"
+    },
+    {
+     "date": "2026-11-12",
+     "label": "2026/11/12更新",
+     "title": "2026/11/12更新",
+     "url": "https://comic-fuz.com/manga/viewer/81712"
+    },
+    {
+     "date": "2026-11-05",
+     "label": "2026/11/05更新",
+     "title": "2026/11/05更新",
+     "url": "https://comic-fuz.com/manga/viewer/81709"
+    },
+    {
+     "date": "2026-10-29",
+     "label": "2026/10/29更新",
+     "title": "2026/10/29更新",
+     "url": "https://comic-fuz.com/manga/viewer/81196"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "2026/10/22更新",
+     "title": "2026/10/22更新",
+     "url": null
+    },
+    {
+     "date": "2026-10-15",
+     "label": "2026/10/15更新",
+     "title": "2026/10/15更新",
+     "url": "https://comic-fuz.com/manga/viewer/80761"
+    },
+    {
+     "date": "2026-10-08",
+     "label": "2026/10/08更新",
+     "title": "2026/10/08更新",
+     "url": "https://comic-fuz.com/manga/viewer/81151"
+    },
+    {
+     "date": "2026-10-01",
+     "label": "2026/10/01更新",
+     "title": "2026/10/01更新",
+     "url": "https://comic-fuz.com/manga/viewer/80758"
+    },
+    {
+     "date": "2026-09-24",
+     "label": "2026/09/24更新",
+     "title": "2026/09/24更新",
+     "url": "https://comic-fuz.com/manga/viewer/80638"
+    },
+    {
+     "date": "2026-09-17",
+     "label": "2026/09/17更新",
+     "title": "2026/09/17更新",
+     "url": "https://comic-fuz.com/manga/viewer/80635"
+    }
+   ],
+   "latest": {
+    "date": "2026-12-31",
+    "label": "2026/12/31更新",
+    "title": "2026/12/31更新",
+    "url": "https://comic-fuz.com/manga/viewer/82431"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/yanmaga/108P1E5B9B4E5BE8CE381ABE7B5B6E",
    "title": "108P!~1年後に絶対108Pする話~",
@@ -11,7 +241,7 @@
    "comicNo": 196102,
    "history": [
     {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "label": "第55話②",
      "title": "第55話②",
      "url": "https://yanmaga.jp/comics/108P1%E5%B9%B4%E5%BE%8C%E3%81%AB%E7%B5%B6%E5%AF%BE108P%E3%81%99%E3%82%8B%E8%A9%B1/2f3b50e4d76f3c67c90f0aa8a0f66c5d"
@@ -103,7 +333,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "label": "第55話②",
     "title": "第55話②",
     "url": "https://yanmaga.jp/comics/108P1%E5%B9%B4%E5%BE%8C%E3%81%AB%E7%B5%B6%E5%AF%BE108P%E3%81%99%E3%82%8B%E8%A9%B1/2f3b50e4d76f3c67c90f0aa8a0f66c5d"
@@ -119,7 +349,7 @@
    "comicNo": 167262,
    "history": [
     {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "label": "更新",
      "title": "更新",
      "url": "https://comic-days.com/episode/12207421984183262268",
@@ -225,7 +455,7 @@
     }
    ],
    "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "label": "更新",
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421984183262268",
@@ -9398,113 +9628,6 @@
    "error": null
   },
   {
-   "detailUrl": "https://webcomics.jp/comic-fuz/3542",
-   "title": "チハヤリスタート!",
-   "site": "COMIC FUZ",
-   "thumbFile": "data/thumbs/172771.jpg",
-   "publisherUrl": "https://comic-fuz.com/manga/3542",
-   "comicNo": 172771,
-   "history": [
-    {
-     "date": "2026-12-24",
-     "label": "2026/12/24更新",
-     "title": "2026/12/24更新",
-     "url": "https://comic-fuz.com/manga/viewer/82661"
-    },
-    {
-     "date": "2026-12-17",
-     "label": "2026/12/17更新",
-     "title": "2026/12/17更新",
-     "url": "https://comic-fuz.com/manga/viewer/82429"
-    },
-    {
-     "date": "2026-12-10",
-     "label": "2026/12/10更新",
-     "title": "2026/12/10更新",
-     "url": "https://comic-fuz.com/manga/viewer/82258"
-    },
-    {
-     "date": "2026-12-03",
-     "label": "2026/12/03更新",
-     "title": "2026/12/03更新",
-     "url": "https://comic-fuz.com/manga/viewer/82255"
-    },
-    {
-     "date": "2026-11-19",
-     "label": "2026/11/19更新",
-     "title": "2026/11/19更新",
-     "url": "https://comic-fuz.com/manga/viewer/82000"
-    },
-    {
-     "date": "2026-11-12",
-     "label": "2026/11/12更新",
-     "title": "2026/11/12更新",
-     "url": "https://comic-fuz.com/manga/viewer/81712"
-    },
-    {
-     "date": "2026-11-05",
-     "label": "2026/11/05更新",
-     "title": "2026/11/05更新",
-     "url": "https://comic-fuz.com/manga/viewer/81709"
-    },
-    {
-     "date": "2026-10-29",
-     "label": "2026/10/29更新",
-     "title": "2026/10/29更新",
-     "url": "https://comic-fuz.com/manga/viewer/81196"
-    },
-    {
-     "date": "2026-10-22",
-     "label": "2026/10/22更新",
-     "title": "2026/10/22更新",
-     "url": null
-    },
-    {
-     "date": "2026-10-15",
-     "label": "2026/10/15更新",
-     "title": "2026/10/15更新",
-     "url": "https://comic-fuz.com/manga/viewer/80761"
-    },
-    {
-     "date": "2026-10-08",
-     "label": "2026/10/08更新",
-     "title": "2026/10/08更新",
-     "url": "https://comic-fuz.com/manga/viewer/81151"
-    },
-    {
-     "date": "2026-10-01",
-     "label": "2026/10/01更新",
-     "title": "2026/10/01更新",
-     "url": "https://comic-fuz.com/manga/viewer/80758"
-    },
-    {
-     "date": "2026-09-24",
-     "label": "2026/09/24更新",
-     "title": "2026/09/24更新",
-     "url": "https://comic-fuz.com/manga/viewer/80638"
-    },
-    {
-     "date": "2026-09-17",
-     "label": "2026/09/17更新",
-     "title": "2026/09/17更新",
-     "url": "https://comic-fuz.com/manga/viewer/80635"
-    },
-    {
-     "date": "2026-09-10",
-     "label": "2026/09/10更新",
-     "title": "2026/09/10更新",
-     "url": "https://comic-fuz.com/manga/viewer/80122"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-24",
-    "label": "2026/12/24更新",
-    "title": "2026/12/24更新",
-    "url": "https://comic-fuz.com/manga/viewer/82661"
-   },
-   "error": null
-  },
-  {
    "detailUrl": "https://webcomics.jp/sunday-webry/2550912965970720742",
    "title": "ギャル神官はリザレがダルい",
    "site": "サンデーうぇぶり",
@@ -15231,129 +15354,6 @@
     "title": "更新",
     "url": "https://comic-days.com/episode/12207421983947538072",
     "epNo": 82
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/comic-days/13932016480029400596",
-   "title": "サタノファニ",
-   "site": "コミックDAYS",
-   "thumbFile": "data/thumbs/107105.jpg",
-   "publisherUrl": "https://comic-days.com/episode/13932016480029400596",
-   "comicNo": 107105,
-   "history": [
-    {
-     "date": "2026-12-17",
-     "label": "第344話 「大義のために」",
-     "title": "第344話 「大義のために」",
-     "url": "https://comic-days.com/episode/12207421983566481774",
-     "epNo": 344
-    },
-    {
-     "date": "2026-12-11",
-     "label": "第343話② 「可哀想な人」",
-     "title": "第343話② 「可哀想な人」",
-     "url": "https://comic-days.com/episode/12207421983566481770",
-     "epNo": 343
-    },
-    {
-     "date": "2026-11-12",
-     "label": "第343話① 「可哀想な人」",
-     "title": "第343話① 「可哀想な人」",
-     "url": "https://comic-days.com/episode/12207421983566481766",
-     "epNo": 343
-    },
-    {
-     "date": "2026-11-04",
-     "label": "第342話 「逸した洞察」",
-     "title": "第342話 「逸した洞察」",
-     "url": "https://comic-days.com/episode/12207421983566481761",
-     "epNo": 342
-    },
-    {
-     "date": "2026-10-29",
-     "label": "第341話 「エンペラーオブレイパー」",
-     "title": "第341話 「エンペラーオブレイパー」",
-     "url": "https://comic-days.com/episode/12207421983566481756",
-     "epNo": 341
-    },
-    {
-     "date": "2026-10-23",
-     "label": "第340話 「キングレイパー」",
-     "title": "第340話 「キングレイパー」",
-     "url": "https://comic-days.com/episode/12207421983566481752",
-     "epNo": 340
-    },
-    {
-     "date": "2026-10-17",
-     "label": "第339話② 「射銃」",
-     "title": "第339話② 「射銃」",
-     "url": "https://comic-days.com/episode/12207421983566481748",
-     "epNo": 339
-    },
-    {
-     "date": "2026-10-11",
-     "label": "第339話① 「射銃」",
-     "title": "第339話① 「射銃」",
-     "url": "https://comic-days.com/episode/12207421983566481744",
-     "epNo": 339
-    },
-    {
-     "date": "2026-10-05",
-     "label": "第338話 「発破」",
-     "title": "第338話 「発破」",
-     "url": "https://comic-days.com/episode/12207421983566481739",
-     "epNo": 338
-    },
-    {
-     "date": "2026-09-29",
-     "label": "第337話 「仇討ち」",
-     "title": "第337話 「仇討ち」",
-     "url": "https://comic-days.com/episode/12207421983566481732",
-     "epNo": 337
-    },
-    {
-     "date": "2026-09-17",
-     "label": "第336話 「人たらしめるもの」",
-     "title": "第336話 「人たらしめるもの」",
-     "url": "https://comic-days.com/episode/12207421983566481726",
-     "epNo": 336
-    },
-    {
-     "date": "2026-08-28",
-     "label": "第335話 「高IQレスラー」",
-     "title": "第335話 「高IQレスラー」",
-     "url": "https://comic-days.com/episode/12207421983566481722",
-     "epNo": 335
-    },
-    {
-     "date": "2026-08-16",
-     "label": "第334話 「身体の主導権」",
-     "title": "第334話 「身体の主導権」",
-     "url": "https://comic-days.com/episode/12207421983566481716",
-     "epNo": 334
-    },
-    {
-     "date": "2026-08-04",
-     "label": "第333話 「起死回生」",
-     "title": "第333話 「起死回生」",
-     "url": "https://comic-days.com/episode/12207421983566481712",
-     "epNo": 333
-    },
-    {
-     "date": "2026-07-22",
-     "label": "第332話 「正面突破」",
-     "title": "第332話 「正面突破」",
-     "url": "https://comic-days.com/episode/12207421983566481706",
-     "epNo": 332
-    }
-   ],
-   "latest": {
-    "date": "2026-12-17",
-    "label": "第344話 「大義のために」",
-    "title": "第344話 「大義のために」",
-    "url": "https://comic-days.com/episode/12207421983566481774",
-    "epNo": 344
    },
    "error": null
   },
@@ -28439,6 +28439,48 @@
      "label": "2025/12/31 更新",
      "title": "2025/12/31 更新",
      "url": "https://manga.nicovideo.jp/comic/55493/new"
+    },
+    {
+     "date": "2023-01-31",
+     "label": "2023/01/31 更新",
+     "title": "2023/01/31 更新",
+     "url": null
+    },
+    {
+     "date": "2022-10-29",
+     "label": "2022/10/29 更新",
+     "title": "2022/10/29 更新",
+     "url": null
+    },
+    {
+     "date": "2022-04-23",
+     "label": "2022/04/23 更新",
+     "title": "2022/04/23 更新",
+     "url": null
+    },
+    {
+     "date": "2022-03-23",
+     "label": "2022/03/23 更新",
+     "title": "2022/03/23 更新",
+     "url": null
+    },
+    {
+     "date": "2022-01-17",
+     "label": "2022/01/17 更新",
+     "title": "2022/01/17 更新",
+     "url": null
+    },
+    {
+     "date": "2021-12-31",
+     "label": "2021/12/31 更新",
+     "title": "2021/12/31 更新",
+     "url": null
+    },
+    {
+     "date": "2021-12-05",
+     "label": "2021/12/05 更新",
+     "title": "2021/12/05 更新",
+     "url": null
     }
    ],
    "latest": {
