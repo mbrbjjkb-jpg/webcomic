@@ -1,7 +1,114 @@
 {
- "checkedAt": "2027-01-01T19:54:07+09:00",
+ "checkedAt": "2027-01-02T06:39:33+09:00",
  "bookmarkUrl": "https://webcomics.jp/bookmark/3682scqd",
  "works": [
+  {
+   "detailUrl": "https://webcomics.jp/mangabox/78226",
+   "title": "俺んちに来た女騎士と田舎暮らしすることになった件",
+   "site": "マンガボックス",
+   "thumbFile": "data/thumbs/77767.jpg",
+   "publisherUrl": "https://www.mangabox.me/reader/78226/",
+   "comicNo": 77767,
+   "history": [
+    {
+     "date": "2027-01-02",
+     "label": "第188話",
+     "title": "第188話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/229215/"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "第187話",
+     "title": "第187話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/227962/"
+    },
+    {
+     "date": "2026-12-05",
+     "label": "第186話",
+     "title": "第186話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/226755/"
+    },
+    {
+     "date": "2026-11-21",
+     "label": "第185話",
+     "title": "第185話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/225638/"
+    },
+    {
+     "date": "2026-11-07",
+     "label": "第184話",
+     "title": "第184話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/224612/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第1話",
+     "title": "第1話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31374/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第2話",
+     "title": "第2話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31375/"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "第3話",
+     "title": "第3話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/31376/"
+    },
+    {
+     "date": "2026-10-24",
+     "label": "第183話",
+     "title": "第183話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/223154/"
+    },
+    {
+     "date": "2026-09-26",
+     "label": "第182話",
+     "title": "第182話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/220997/"
+    },
+    {
+     "date": "2026-09-12",
+     "label": "第181話",
+     "title": "第181話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/219010/"
+    },
+    {
+     "date": "2026-08-15",
+     "label": "第180話",
+     "title": "第180話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/216349/"
+    },
+    {
+     "date": "2026-08-01",
+     "label": "第179話",
+     "title": "第179話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/215336/"
+    },
+    {
+     "date": "2026-07-18",
+     "label": "第178話",
+     "title": "第178話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/214647/"
+    },
+    {
+     "date": "2026-07-04",
+     "label": "第177話",
+     "title": "第177話",
+     "url": "https://www.mangabox.me/reader/78226/episodes/213274/"
+    }
+   ],
+   "latest": {
+    "date": "2027-01-02",
+    "label": "第188話",
+    "title": "第188話",
+    "url": "https://www.mangabox.me/reader/78226/episodes/229215/"
+   },
+   "error": null
+  },
   {
    "detailUrl": "https://webcomics.jp/seiga/86394",
    "title": "ほんとは私がいいんでしょ?(comipo comics)",
@@ -106,7 +213,7 @@
    "comicNo": 211866,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "第23話",
      "title": "第23話",
      "url": "https://comic-walker.com/detail/KC_019052_S/episodes/KC_0190520002700011_E?episodeType=latest"
@@ -197,7 +304,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "第23話",
     "title": "第23話",
     "url": "https://comic-walker.com/detail/KC_019052_S/episodes/KC_0190520002700011_E?episodeType=latest"
@@ -213,7 +320,7 @@
    "comicNo": 161462,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "第31話③",
      "title": "第31話③",
      "url": "https://comic-walker.com/detail/KC_005278_S/episodes/KC_0052780005300031_E?episodeType=latest"
@@ -304,7 +411,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "第31話③",
     "title": "第31話③",
     "url": "https://comic-walker.com/detail/KC_005278_S/episodes/KC_0052780005300031_E?episodeType=latest"
@@ -320,7 +427,7 @@
    "comicNo": 147026,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "新年のご挨拶2027",
      "title": "新年のご挨拶2027",
      "url": "https://comic-walker.com/detail/KC_004526_S/episodes/KC_0045260006800011_E?episodeType=latest"
@@ -411,7 +518,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "新年のご挨拶2027",
     "title": "新年のご挨拶2027",
     "url": "https://comic-walker.com/detail/KC_004526_S/episodes/KC_0045260006800011_E?episodeType=latest"
@@ -427,7 +534,7 @@
    "comicNo": 111992,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "第3章[31]前半",
      "title": "第3章[31]前半",
      "url": "https://comic-walker.com/detail/KC_000336_S/episodes/KC_0003360007700011_E?episodeType=latest"
@@ -518,7 +625,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "第3章[31]前半",
     "title": "第3章[31]前半",
     "url": "https://comic-walker.com/detail/KC_000336_S/episodes/KC_0003360007700011_E?episodeType=latest"
@@ -534,7 +641,7 @@
    "comicNo": 218299,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "01.01(金)",
      "title": "01.01(金)",
      "url": "https://tonarinoyj.jp/episode/12207421984656688814"
@@ -565,7 +672,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "01.01(金)",
     "title": "01.01(金)",
     "url": "https://tonarinoyj.jp/episode/12207421984656688814"
@@ -581,7 +688,7 @@
    "comicNo": 195894,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "01.01(金)",
      "title": "01.01(金)",
      "url": "https://tonarinoyj.jp/episode/12207421984668640542"
@@ -672,7 +779,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "01.01(金)",
     "title": "01.01(金)",
     "url": "https://tonarinoyj.jp/episode/12207421984668640542"
@@ -688,7 +795,7 @@
    "comicNo": 172224,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "01.01(金)",
      "title": "01.01(金)",
      "url": "https://tonarinoyj.jp/episode/12207421984668821544"
@@ -779,7 +886,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "01.01(金)",
     "title": "01.01(金)",
     "url": "https://tonarinoyj.jp/episode/12207421984668821544"
@@ -795,7 +902,7 @@
    "comicNo": 163810,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "01.01(金)",
      "title": "01.01(金)",
      "url": "https://tonarinoyj.jp/episode/12207421984656688831"
@@ -886,7 +993,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "01.01(金)",
     "title": "01.01(金)",
     "url": "https://tonarinoyj.jp/episode/12207421984656688831"
@@ -902,7 +1009,7 @@
    "comicNo": 51593,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "01.01(金)",
      "title": "01.01(金)",
      "url": "https://tonarinoyj.jp/episode/12207421984672613100"
@@ -993,7 +1100,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "01.01(金)",
     "title": "01.01(金)",
     "url": "https://tonarinoyj.jp/episode/12207421984672613100"
@@ -1009,7 +1116,7 @@
    "comicNo": 322,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "01.01(金)",
      "title": "01.01(金)",
      "url": "https://tonarinoyj.jp/episode/12207421984664181140"
@@ -1100,7 +1207,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "01.01(金)",
     "title": "01.01(金)",
     "url": "https://tonarinoyj.jp/episode/12207421984664181140"
@@ -1116,7 +1223,7 @@
    "comicNo": 98790,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "更新",
      "title": "更新",
      "url": "https://kuragebunch.com/episode/12207421984355891554"
@@ -1207,7 +1314,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "更新",
     "title": "更新",
     "url": "https://kuragebunch.com/episode/12207421984355891554"
@@ -1223,7 +1330,7 @@
    "comicNo": 168153,
    "history": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "label": "更新",
      "title": "更新",
      "url": "https://kuragebunch.com/episode/12207421984570501981"
@@ -1314,7 +1421,7 @@
     }
    ],
    "latest": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "label": "更新",
     "title": "更新",
     "url": "https://kuragebunch.com/episode/12207421984570501981"
@@ -15026,113 +15133,6 @@
     "label": "2026/12/19 更新",
     "title": "2026/12/19 更新",
     "url": "https://manga.nicovideo.jp/comic/67976/new"
-   },
-   "error": null
-  },
-  {
-   "detailUrl": "https://webcomics.jp/mangabox/78226",
-   "title": "俺んちに来た女騎士と田舎暮らしすることになった件",
-   "site": "マンガボックス",
-   "thumbFile": "data/thumbs/77767.jpg",
-   "publisherUrl": "https://www.mangabox.me/reader/78226/",
-   "comicNo": 77767,
-   "history": [
-    {
-     "date": "2026-12-19",
-     "label": "第187話",
-     "title": "第187話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/227962/"
-    },
-    {
-     "date": "2026-12-05",
-     "label": "第186話",
-     "title": "第186話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/226755/"
-    },
-    {
-     "date": "2026-11-21",
-     "label": "第185話",
-     "title": "第185話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/225638/"
-    },
-    {
-     "date": "2026-11-07",
-     "label": "第184話",
-     "title": "第184話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/224612/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第1話",
-     "title": "第1話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31374/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第2話",
-     "title": "第2話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31375/"
-    },
-    {
-     "date": "2026-11-02",
-     "label": "第3話",
-     "title": "第3話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/31376/"
-    },
-    {
-     "date": "2026-10-24",
-     "label": "第183話",
-     "title": "第183話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/223154/"
-    },
-    {
-     "date": "2026-09-26",
-     "label": "第182話",
-     "title": "第182話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/220997/"
-    },
-    {
-     "date": "2026-09-12",
-     "label": "第181話",
-     "title": "第181話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/219010/"
-    },
-    {
-     "date": "2026-08-15",
-     "label": "第180話",
-     "title": "第180話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/216349/"
-    },
-    {
-     "date": "2026-08-01",
-     "label": "第179話",
-     "title": "第179話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/215336/"
-    },
-    {
-     "date": "2026-07-18",
-     "label": "第178話",
-     "title": "第178話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/214647/"
-    },
-    {
-     "date": "2026-07-04",
-     "label": "第177話",
-     "title": "第177話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/213274/"
-    },
-    {
-     "date": "2026-06-20",
-     "label": "第176話",
-     "title": "第176話",
-     "url": "https://www.mangabox.me/reader/78226/episodes/212151/"
-    }
-   ],
-   "latest": {
-    "date": "2026-12-19",
-    "label": "第187話",
-    "title": "第187話",
-    "url": "https://www.mangabox.me/reader/78226/episodes/227962/"
    },
    "error": null
   },
